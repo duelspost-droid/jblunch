@@ -7,7 +7,7 @@
 ## 사이트 & 저장소
 - **사이트**: https://duelspost-droid.github.io/jblunch/
 - **커스텀 도메인**: https://lunch.jbax.co.kr/ (SSL 활성 — 정상 서비스 중. github.io는 이 도메인으로 301 리다이렉트)
-- **관리자**: https://duelspost-droid.github.io/jblunch/manage-jbax.html (비번 `[REDACTED]`, 로그인 후 변경 권장)
+- **관리자**: https://duelspost-droid.github.io/jblunch/manage-jbax.html (비번은 저장소에 기록하지 않음)
 - **앱 다운로드**: /app-download.html (Android APK, 자체 업데이트)
 - **저장소**: https://github.com/duelspost-droid/jblunch
 - **Actions**: https://github.com/duelspost-droid/jblunch/actions

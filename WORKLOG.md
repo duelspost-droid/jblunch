@@ -149,7 +149,7 @@ curl -s -X POST "https://api.supabase.com/v1/projects/nrdapzgtibbusvoaceuh/datab
 
 - **접속**: **별도 페이지** https://duelspost-droid.github.io/jblunch/manage-jbax.html
   (`index.html`에서 `#admin` 접근 시 리다이렉트. `noindex` 메타로 검색 비노출)
-- **현재 비밀번호**: `[REDACTED]` (2026-06-06 재설정) → 로그인 후 "🔑 비밀번호 변경"에서 변경 권장.
+- **비밀번호**: 저장소에 기록하지 않음(별도 보관). 변경은 로그인 후 "🔑 비밀번호 변경"에서.
 
 ### 보안 (PBKDF2 + 토큰 + 잠금 + 감사) — 강화됨
 - **비번 해시**: `admin_config`에 **PBKDF2(솔트+12만회)** 저장. 레거시 SHA-256은 로그인 성공 시 자동 마이그레이션.
@@ -257,7 +257,7 @@ curl -s -X POST "https://api.supabase.com/v1/projects/nrdapzgtibbusvoaceuh/datab
 - [x] 로그 필터 **클라이언트 처리**로 전환 → 일/월/기간/전체 클릭 즉시 반영. 기본 기간 = **일**.
 - [x] **무한 스크롤**(10개씩, 내부 스크롤), 시간 표시 **KST 고정**.
 - [x] 세션 저장 **sessionStorage→localStorage** + **로그인 토큰 미발급 버그 수정**(새로고침 로그아웃 해결).
-- [x] 비번 재설정(`[REDACTED]`), 비번 최소 **6자**.
+- [x] 비번 재설정, 비번 최소 **6자**.
 - [x] 디자인 정리(카드/헤더/툴바/줄무늬/고스트 버튼), 액션별 개수 나열 제거.
 
 ### 앱/인프라
@@ -354,7 +354,7 @@ gh run view <run-id> --log | grep -E "Rate limit|JSON 파싱|❌"
 - [x] **PAT 갱신** — 옛 `jblunch-push`(07-01 만료) → 새 classic PAT `jblunch-cli`(repo+workflow)로 git remote 갱신.
 
 ### 미처리 백로그 (감사 32건 중 남은 것, 우선순위순)
-- **보안**: #3 Kakao 키 하드코딩(`af04...`) 폴백 제거·로테이션(공개저장소 노출) / #12 admin 락아웃 XFF 스푸핑 / #13 suggestion_add 스팸 무방비·pending 즉시공개 / #23 review-photos 익명 업로드 크기·타입 제한. **admin 라이브 비번 '[REDACTED]'(약함) → 관리자페이지에서 강한 값으로 변경(사용자)**.
+- **보안**: #3 Kakao 키 하드코딩(`af04...`) 폴백 제거·로테이션(공개저장소 노출) / #12 admin 락아웃 XFF 스푸핑 / #13 suggestion_add 스팸 무방비·pending 즉시공개 / #23 review-photos 익명 업로드 크기·타입 제한. **admin 비번이 공개 저장소에 노출됐었음 → 강한 값으로 교체 필요(사용자)**.
 - **테스트/CI**: #4 `lunch_utils` 단위테스트(현재 0개, WORKLOG '6종 PASS'는 미커밋) / #5 CI py_compile·pytest 게이트 / #21 assemble/rebalance/backfill 결정적 테스트.
 - **프론트 버그**: #14 내주변 검색창 포커스 유실 / #15 위치변경 시 backfill 미취소 / #16 `_introPending` 미삭제 stale / #17 confirmDelete 문자열≠숫자 고스트 / #18 generateRecommend 요청토큰 없어 연타 시 스테일 덮어씀.
 - **정리/저위험**: #24 후보 라벨 역파싱 중복→순수함수 추출 / #28 update_history 무방비 JSON 로드 / #29 update_index_html '];' 조기절단 / #30 모달 ESC·스크롤잠금·별점 a11y / #31 주가 부호 누락 / #32 저위험 하드닝 묶음.
