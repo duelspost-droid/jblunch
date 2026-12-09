@@ -1,6 +1,1206 @@
 {
   "recommendations": [
     {
+      "date": "2026-12-09",
+      "comment": "미세한 빗속의 쌀쌀한 오후, JB의 호실적 소식에 발맞춰 따뜻하고 든든한 국물 요리로 팀의 작은 축하를 나누기 좋은 날씨입니다.",
+      "message": "오늘은 영상 5~7도의 쌀쌀한 날씨로 따뜻한 국물요리를 추천드립니다. 신안홍탁의 우거지탕이나 전주식당의 돌솥비빔밥 등이 적합하며, 가벼운 식사를 원하시면 시마스시 여의도IFC몰점도 좋은 선택입니다. 한편 금융업계가 AI 금융거래 실증과 핀테크 혁신으로 활발히 움직이는 만큼, 임직원 여러분의 집중력 있는 오후 업무를 위해 충분한 점심시간을 가지시기 바랍니다.",
+      "weather": "Light drizzle 5°C (최저 4° / 최고 7°)",
+      "news": [
+        {
+          "title": "[핀테크핫이슈] AI 금융거래 실증 나선다…증안펀드 가동 초읽기",
+          "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721100",
+          "focus": true
+        },
+        {
+          "title": "케이·카카오뱅크 잇따라 외국인 금융서비스 출시…비대면 계좌부터 송...",
+          "link": "https://www.ceoscoredaily.com/page/view/2026120713533052497",
+          "focus": true
+        },
+        {
+          "title": "[2026 은행권 10대 뉴스] 4대 지주 순익 20조 눈앞....전방위 'AI 해킹' 쇼...",
+          "link": "http://www.consumernews.co.kr/news/articleView.html?idxno=769888",
+          "focus": true
+        }
+      ],
+      "restaurants": [
+        {
+          "name": "신안홍탁",
+          "cuisine": "한식",
+          "feature": "돼지국밥·육개장 · 국물 진하고 든든한",
+          "price": "보통",
+          "distance": "도보 1분 (카카오) / 도보 1분 (네이버)",
+          "id": "20261209-1",
+          "verified": true
+        },
+        {
+          "name": "블루코스트",
+          "cuisine": "일식",
+          "feature": "신선한 회 · 담백하고 가벼운 맛",
+          "price": "보통",
+          "distance": "도보 1분 (카카오) / 도보 1분 (네이버)",
+          "id": "20261209-2",
+          "verified": true
+        },
+        {
+          "name": "전주식당",
+          "cuisine": "한식",
+          "feature": "소박한 밥상 · 정성 있는 반찬과 국",
+          "price": "저렴",
+          "distance": "도보 1분 (카카오) / 도보 1분 (네이버)",
+          "id": "20261209-3",
+          "verified": true
+        },
+        {
+          "name": "시마스시 여의도IFC몰점",
+          "cuisine": "일식",
+          "feature": "신선한 초밥 · 정성스러운 초밥 코스",
+          "price": "비쌈",
+          "distance": "도보 3분 (카카오) / 도보 4분 (네이버)",
+          "id": "20261209-4",
+          "verified": true
+        },
+        {
+          "name": "스아게 동여의도점",
+          "cuisine": "일식",
+          "feature": "따뜻한 국물 우동 · 겨울에 어울리는 위로",
+          "price": "보통",
+          "distance": "도보 2분 (카카오) / 도보 2분 (네이버)",
+          "id": "20261209-5",
+          "verified": true
+        }
+      ],
+      "extras": [
+        {
+          "name": "정인면옥",
+          "cuisine": "한식",
+          "feature": "평양냉면·불고기 · 담백한 국물 명가",
+          "price": "보통",
+          "distance": "차로 3분 · 약 0.9km (카카오) / 차로 3분 · 약 0.9km (네이버)",
+          "tag": "근처유명",
+          "id": "20261209-x1",
+          "verified": true
+        },
+        {
+          "name": "진주집",
+          "cuisine": "한식",
+          "feature": "칼국수·콩국수 · 블루리본 선정 로컬 명가",
+          "price": "보통",
+          "distance": "도보 7분 (카카오) / 도보 6분 (네이버)",
+          "tag": "검색유명",
+          "id": "20261209-x2",
+          "verified": true
+        },
+        {
+          "name": "여의도 요술 오마카세",
+          "cuisine": "한식",
+          "feature": "한식 이모카세 · 2026년 신상 프리미엄",
+          "price": "비쌈",
+          "distance": "도보 8분 (카카오) / 도보 8분 (네이버)",
+          "tag": "신규맛집",
+          "id": "20261209-x3",
+          "verified": true
+        }
+      ],
+      "by_condition": {
+        "해장 필요": [
+          {
+            "name": "황태본가",
+            "cuisine": "한식",
+            "feature": "황태국 · 개운하고 진한 국물",
+            "price": "",
+            "distance": "도보 5분 (카카오) / 도보 5분 (네이버)",
+            "id": "20261209-해장-1",
+            "verified": true
+          },
+          {
+            "name": "백암순대국",
+            "cuisine": "한식",
+            "feature": "순대국 · 사골 우려낸 깊은 맛",
+            "price": "",
+            "distance": "도보 4분 (카카오) / 도보 4분 (네이버)",
+            "id": "20261209-해장-2",
+            "verified": true
+          },
+          {
+            "name": "중앙해장",
+            "cuisine": "한식",
+            "feature": "해장국 · 간단하고 든든한",
+            "price": "",
+            "distance": "도보 5분 (카카오) / 도보 5분 (네이버)",
+            "id": "20261209-해장-3",
+            "verified": true
+          },
+          {
+            "name": "고려정",
+            "cuisine": "한식",
+            "feature": "국밥류 · 소박한 집밥 분위기",
+            "price": "",
+            "distance": "도보 5분 (카카오) / 도보 5분 (네이버)",
+            "id": "20261209-해장-4",
+            "verified": true
+          },
+          {
+            "name": "설농장",
+            "cuisine": "한식",
+            "feature": "국밥·수육 · 정갈한 맛",
+            "price": "",
+            "distance": "도보 5분 (카카오) / 도보 5분 (네이버)",
+            "id": "20261209-해장-5",
+            "verified": true
+          }
+        ],
+        "매콤하게": [
+          {
+            "name": "마라공방 여의도점",
+            "cuisine": "중식",
+            "feature": "마라탕 · 얼얼한 중독성",
+            "price": "",
+            "distance": "도보 4분 (카카오) / 도보 4분 (네이버)",
+            "id": "20261209-매콤-1",
+            "verified": true
+          },
+          {
+            "name": "마라라",
+            "cuisine": "중식",
+            "feature": "마라탕·마라샹궈 · 깊고 자극적",
+            "price": "",
+            "distance": "도보 5분 (카카오) / 도보 5분 (네이버)",
+            "id": "20261209-매콤-2",
+            "verified": true
+          },
+          {
+            "name": "여의도양꼬치",
+            "cuisine": "중식",
+            "feature": "양꼬치 · 숯불의 향긋함",
+            "price": "",
+            "distance": "도보 5분 (카카오) / 도보 5분 (네이버)",
+            "id": "20261209-매콤-3",
+            "verified": true
+          },
+          {
+            "name": "완백부대찌개",
+            "cuisine": "한식",
+            "feature": "부대찌개·삼겹살 · 매콤한 국물",
+            "price": "",
+            "distance": "도보 2분 (카카오) / 도보 2분 (네이버)",
+            "id": "20261209-매콤-4",
+            "verified": true
+          },
+          {
+            "name": "가메골",
+            "cuisine": "한식",
+            "feature": "매운탕·자극적 국물",
+            "price": "",
+            "distance": "도보 2분 (카카오) / 도보 2분 (네이버)",
+            "id": "20261209-매콤-5",
+            "verified": true
+          }
+        ],
+        "가볍게": [
+          {
+            "name": "본보야지",
+            "cuisine": "양식",
+            "feature": "파스타·가벼운 양식 · 편한 분위기",
+            "price": "",
+            "distance": "도보 1분 (카카오) / 도보 1분 (네이버)",
+            "id": "20261209-가볍-1",
+            "verified": true
+          },
+          {
+            "name": "파파이스 여의도역점",
+            "cuisine": "양식",
+            "feature": "샌드위치·가벼운 양식 · 혼밥 편함",
+            "price": "",
+            "distance": "도보 1분 (카카오) / 도보 1분 (네이버)",
+            "id": "20261209-가볍-2",
+            "verified": true
+          },
+          {
+            "name": "윤잇 IFC몰점",
+            "cuisine": "샐러드",
+            "feature": "건강 샐러드 · 신선하고 깔끔",
+            "price": "",
+            "distance": "도보 3분 (카카오) / 도보 2분 (네이버)",
+            "id": "20261209-가볍-3",
+            "verified": true
+          },
+          {
+            "name": "포포유",
+            "cuisine": "아시아음식",
+            "feature": "베트남·태국 요리 · 가볍고 상큼",
+            "price": "",
+            "distance": "도보 3분 (카카오) / 도보 3분 (네이버)",
+            "id": "20261209-가볍-4",
+            "verified": true
+          },
+          {
+            "name": "콘래드서울 아트리오",
+            "cuisine": "양식",
+            "feature": "고급 양식 · 세련된 분위기",
+            "price": "",
+            "distance": "도보 3분 (카카오) / 도보 3분 (네이버)",
+            "id": "20261209-가볍-5",
+            "verified": true
+          }
+        ],
+        "든든하게": [
+          {
+            "name": "사랑채",
+            "cuisine": "한식",
+            "feature": "한정식·삶은 계란 · 든든한 한상",
+            "price": "",
+            "distance": "도보 1분 (카카오) / 도보 1분 (네이버)",
+            "id": "20261209-든든-1",
+            "verified": true
+          },
+          {
+            "name": "청기와가든 여의도점",
+            "cuisine": "한식",
+            "feature": "소불고기·곰탕 · 푸짐하고 따뜻",
+            "price": "",
+            "distance": "도보 2분 (카카오) / 도보 2분 (네이버)",
+            "id": "20261209-든든-2",
+            "verified": true
+          },
+          {
+            "name": "가메골",
+            "cuisine": "한식",
+            "feature": "국밥·탕류 · 소박한 위로",
+            "price": "",
+            "distance": "도보 2분 (카카오) / 도보 2분 (네이버)",
+            "id": "20261209-든든-3",
+            "verified": true
+          },
+          {
+            "name": "향토",
+            "cuisine": "한식",
+            "feature": "소뼈국 · 깊고 든든한 국물",
+            "price": "",
+            "distance": "도보 5분 (카카오) / 도보 4분 (네이버)",
+            "id": "20261209-든든-4",
+            "verified": true
+          },
+          {
+            "name": "골수 여의도점",
+            "cuisine": "한식",
+            "feature": "국밥류 · 진한 사골 국물",
+            "price": "",
+            "distance": "도보 5분 (카카오) / 도보 5분 (네이버)",
+            "id": "20261209-든든-5",
+            "verified": true
+          }
+        ],
+        "일식": [
+          {
+            "name": "오키보루",
+            "cuisine": "일식",
+            "feature": "일본식 국물 · 신선한 회와 국물",
+            "price": "",
+            "distance": "도보 1분 (카카오) / 도보 1분 (네이버)",
+            "id": "20261209-일식-1",
+            "verified": true
+          },
+          {
+            "name": "온멘",
+            "cuisine": "일식",
+            "feature": "따뜻한 우동 · 겨울 맞춤 국물",
+            "price": "",
+            "distance": "도보 1분 (카카오) / 도보 1분 (네이버)",
+            "id": "20261209-일식-2",
+            "verified": true
+          },
+          {
+            "name": "계도 브라이튼점",
+            "cuisine": "일식",
+            "feature": "정성스러운 초밥 · 고급 회전초밥",
+            "price": "",
+            "distance": "도보 3분 (카카오)",
+            "id": "20261209-일식-3",
+            "verified": true
+          },
+          {
+            "name": "오미식당",
+            "cuisine": "일식",
+            "feature": "오마카세·코스 · 고급 경험",
+            "price": "",
+            "distance": "도보 3분 (카카오) / 도보 3분 (네이버)",
+            "id": "20261209-일식-4",
+            "verified": true
+          },
+          {
+            "name": "본가스시 더현대서울점",
+            "cuisine": "일식",
+            "feature": "신선한 카이센동 · 한일 정취",
+            "price": "",
+            "distance": "도보 3분 (카카오) / 도보 3분 (네이버)",
+            "id": "20261209-일식-5",
+            "verified": true
+          }
+        ],
+        "한식": [
+          {
+            "name": "청식당",
+            "cuisine": "한식",
+            "feature": "정갈한 반찬 · 집밥 감성",
+            "price": "",
+            "distance": "도보 2분 (카카오) / 도보 2분 (네이버)",
+            "id": "20261209-한식-1",
+            "verified": true
+          },
+          {
+            "name": "완백부대찌개꽃삼겹",
+            "cuisine": "한식",
+            "feature": "부대찌개·삼겹 · 든든하고 매콤",
+            "price": "",
+            "distance": "도보 2분 (카카오)",
+            "id": "20261209-한식-2",
+            "verified": true
+          },
+          {
+            "name": "고슬담 여의도 브라이튼점",
+            "cuisine": "한식",
+            "feature": "전통 한식·소불고기 · 정통의 맛",
+            "price": "",
+            "distance": "도보 4분 (카카오)",
+            "id": "20261209-한식-3",
+            "verified": true
+          },
+          {
+            "name": "푸에르코 여의도파이낸스타워점",
+            "cuisine": "한식",
+            "feature": "한우 구이·정통 · 품질 있는 고기",
+            "price": "",
+            "distance": "도보 5분 (카카오)",
+            "id": "20261209-한식-4",
+            "verified": true
+          },
+          {
+            "name": "미방 여의도역점",
+            "cuisine": "한식",
+            "feature": "국밥·해장국 · 로컬 단골집",
+            "price": "",
+            "distance": "도보 5분 (카카오) / 도보 5분 (네이버)",
+            "id": "20261209-한식-5",
+            "verified": true
+          }
+        ],
+        "고기": [
+          {
+            "name": "청기와가든 여의도점",
+            "cuisine": "한식",
+            "feature": "소불고기·특 · 프리미엄 고기",
+            "price": "",
+            "distance": "도보 2분 (카카오) / 도보 2분 (네이버)",
+            "id": "20261209-고기-1",
+            "verified": true
+          },
+          {
+            "name": "육가온 여의도점",
+            "cuisine": "한식",
+            "feature": "한우 구이·정성 · 품질 있는 맛",
+            "price": "",
+            "distance": "도보 4분 (카카오)",
+            "id": "20261209-고기-2",
+            "verified": true
+          },
+          {
+            "name": "완백부대찌개꽃삼겹",
+            "cuisine": "한식",
+            "feature": "삼겹살·부대찌개 · 직화의 향",
+            "price": "",
+            "distance": "도보 2분 (카카오)",
+            "id": "20261209-고기-3",
+            "verified": true
+          },
+          {
+            "name": "푸에르코 여의도파이낸스타워점",
+            "cuisine": "한식",
+            "feature": "한우·고급 고기 · 프리미엄 경험",
+            "price": "",
+            "distance": "도보 5분 (카카오)",
+            "id": "20261209-고기-4",
+            "verified": true
+          },
+          {
+            "name": "본보야지",
+            "cuisine": "양식",
+            "feature": "스테이크·고기 · 고급 양식",
+            "price": "",
+            "distance": "도보 1분 (카카오) / 도보 1분 (네이버)",
+            "id": "20261209-고기-5",
+            "verified": true
+          }
+        ],
+        "혼밥": [
+          {
+            "name": "오늘은즉떡",
+            "cuisine": "분식",
+            "feature": "떡볶이·분식 · 빠른 한끼",
+            "price": "",
+            "distance": "도보 1분 (카카오) / 도보 1분 (네이버)",
+            "id": "20261209-혼밥-1",
+            "verified": true
+          },
+          {
+            "name": "북촌손만두 여의도IFC몰점",
+            "cuisine": "분식",
+            "feature": "만두국·만두 · 든든한 분식",
+            "price": "",
+            "distance": "도보 3분 (카카오) / 도보 3분 (네이버)",
+            "id": "20261209-혼밥-2",
+            "verified": true
+          },
+          {
+            "name": "구씨네 IFC몰점",
+            "cuisine": "분식",
+            "feature": "국밥·분식 · 간편 한끼",
+            "price": "",
+            "distance": "도보 3분 (카카오) / 도보 3분 (네이버)",
+            "id": "20261209-혼밥-3",
+            "verified": true
+          },
+          {
+            "name": "레코드피자 여의도점",
+            "cuisine": "양식",
+            "feature": "피자·테이크아웃 · 편한 한끼",
+            "price": "",
+            "distance": "도보 3분 (카카오) / 도보 4분 (네이버)",
+            "id": "20261209-혼밥-4",
+            "verified": true
+          },
+          {
+            "name": "렐란디 신송센터빌딩점",
+            "cuisine": "패스트푸드",
+            "feature": "샌드위치 · 빠르고 간편",
+            "price": "",
+            "distance": "도보 3분 (카카오)",
+            "id": "20261209-혼밥-5",
+            "verified": true
+          }
+        ],
+        "와인": [
+          {
+            "name": "콘래드서울 아트리오",
+            "cuisine": "양식",
+            "feature": "와인·고급 양식 · 프리미엄 분위기",
+            "price": "",
+            "distance": "도보 3분 (카카오) / 도보 3분 (네이버)",
+            "id": "20261209-와인-1",
+            "verified": true
+          },
+          {
+            "name": "테이스팅룸 IFC몰점",
+            "cuisine": "양식",
+            "feature": "와인 페어링 · 고급 경험",
+            "price": "",
+            "distance": "도보 3분 (카카오) / 도보 3분 (네이버)",
+            "id": "20261209-와인-2",
+            "verified": true
+          },
+          {
+            "name": "온더보더 여의도IFC점",
+            "cuisine": "양식",
+            "feature": "와인·현대 프렌치 · 세련된 맛",
+            "price": "",
+            "distance": "도보 4분 (카카오) / 도보 4분 (네이버)",
+            "id": "20261209-와인-3",
+            "verified": true
+          },
+          {
+            "name": "유방녕 더현대서울점",
+            "cuisine": "중식",
+            "feature": "고급 중식·와인 · 프리미엄",
+            "price": "",
+            "distance": "도보 4분 (카카오) / 도보 3분 (네이버)",
+            "id": "20261209-와인-4",
+            "verified": true
+          },
+          {
+            "name": "달리는커피 서울여의도더현대점",
+            "cuisine": "카페",
+            "feature": "",
+            "price": "보통",
+            "distance": "도보 3분 (카카오) / 도보 3분 (네이버)",
+            "id": "20261209-와인-5",
+            "verified": true
+          }
+        ],
+        "임원": [
+          {
+            "name": "테이스팅룸 IFC몰점",
+            "cuisine": "양식",
+            "feature": "고급 코스·조용함 · 격식 있는",
+            "price": "",
+            "distance": "도보 3분 (카카오) / 도보 3분 (네이버)",
+            "id": "20261209-임원-1",
+            "verified": true
+          },
+          {
+            "name": "유방녕 더현대서울점",
+            "cuisine": "중식",
+            "feature": "고급 중식·프라이빗 · 품격 있는",
+            "price": "",
+            "distance": "도보 4분 (카카오) / 도보 3분 (네이버)",
+            "id": "20261209-임원-2",
+            "verified": true
+          },
+          {
+            "name": "시마스시 여의도IFC몰점",
+            "cuisine": "일식",
+            "feature": "오마카세·조용함 · 고급 경험",
+            "price": "",
+            "distance": "도보 3분 (카카오) / 도보 4분 (네이버)",
+            "id": "20261209-임원-3",
+            "verified": true
+          },
+          {
+            "name": "온더보더 여의도IFC점",
+            "cuisine": "양식",
+            "feature": "세련된 프렌치 · 접대 가능",
+            "price": "",
+            "distance": "도보 4분 (카카오) / 도보 4분 (네이버)",
+            "id": "20261209-임원-4",
+            "verified": true
+          },
+          {
+            "name": "그라놀로지 여의도IFC점",
+            "cuisine": "카페",
+            "feature": "",
+            "price": "보통",
+            "distance": "도보 3분 (카카오) / 도보 3분 (네이버)",
+            "id": "20261209-임원-5",
+            "verified": true
+          }
+        ]
+      },
+      "meals": {
+        "저녁": {
+          "restaurants": [
+            {
+              "name": "신안홍탁",
+              "cuisine": "한식",
+              "feature": "구수한 국물 · 편하게 즐기는 전통 한식",
+              "price": "보통",
+              "distance": "도보 1분 (카카오) / 도보 1분 (네이버)",
+              "id": "20261209-D-1",
+              "verified": true
+            },
+            {
+              "name": "블루코스트",
+              "cuisine": "일식",
+              "feature": "싱싱한 회 · 무드 있는 카운터 일식",
+              "price": "보통",
+              "distance": "도보 1분 (카카오) / 도보 1분 (네이버)",
+              "id": "20261209-D-2",
+              "verified": true
+            },
+            {
+              "name": "본보야지",
+              "cuisine": "양식",
+              "feature": "화덕 파스타 · 따뜻한 양식의 위로",
+              "price": "보통",
+              "distance": "도보 1분 (카카오) / 도보 1분 (네이버)",
+              "id": "20261209-D-3",
+              "verified": true
+            },
+            {
+              "name": "로바 더현대서울점",
+              "cuisine": "일식",
+              "feature": "신라호텔 셰프의 세련된 고젠 · 회식 분위기",
+              "price": "비쌈",
+              "distance": "도보 3분 (카카오) / 도보 3분 (네이버)",
+              "id": "20261209-D-4",
+              "verified": true
+            },
+            {
+              "name": "구마산",
+              "cuisine": "한식",
+              "feature": "경상도식 추어탕 · 깊고 진한 국물맛",
+              "price": "보통",
+              "distance": "도보 7분 (카카오) / 도보 7분 (네이버)",
+              "id": "20261209-D-5",
+              "verified": true
+            }
+          ],
+          "extras": [
+            {
+              "name": "콩두 50",
+              "cuisine": "모던 한식 파인다이닝",
+              "feature": "FKI 타워 50층 · 한강 전망의 특별한 저녁",
+              "price": "비쌈",
+              "distance": "도보 12분 (카카오) / 도보 12분 (네이버)",
+              "tag": "근처유명",
+              "id": "20261209-D-x1",
+              "verified": true
+            },
+            {
+              "name": "쿠마",
+              "cuisine": "일식 오마카세",
+              "feature": "제철 생선 중심 · 셰프의 감식안을 담은 코스",
+              "price": "비쌈",
+              "distance": "도보 10분 (카카오) / 도보 10분 (네이버)",
+              "tag": "신규맛집",
+              "id": "20261209-D-x3",
+              "verified": true
+            }
+          ],
+          "by_condition": {
+            "해장 필요": [
+              {
+                "name": "백암순대국",
+                "cuisine": "한식",
+                "feature": "순대국 · 해장의 정석",
+                "price": "저렴",
+                "distance": "도보 4분 (카카오) / 도보 4분 (네이버)",
+                "id": "20261209-D-해장-1",
+                "verified": true
+              },
+              {
+                "name": "제주세호해장국 여의도파이낸스점",
+                "cuisine": "음식점",
+                "feature": "해장국 · 한 발짝 비움",
+                "price": "저렴",
+                "distance": "도보 5분 (카카오)",
+                "id": "20261209-D-해장-2",
+                "verified": true
+              },
+              {
+                "name": "가양칼국수버섯매운탕",
+                "cuisine": "한식",
+                "feature": "버섯매운탕 · 얼큰한 개운함",
+                "price": "보통",
+                "distance": "도보 10분 (카카오) / 도보 10분 (네이버)",
+                "id": "20261209-D-해장-3",
+                "verified": true
+              },
+              {
+                "name": "황태본가",
+                "cuisine": "한식",
+                "feature": "황태국 · 진한 감칠맛",
+                "price": "보통",
+                "distance": "도보 5분 (카카오) / 도보 5분 (네이버)",
+                "id": "20261209-D-해장-4",
+                "verified": true
+              },
+              {
+                "name": "화목순대국",
+                "cuisine": "한식",
+                "feature": "순대국밥 · 든든한 한 끼",
+                "price": "저렴",
+                "distance": "도보 11분 (카카오) / 도보 11분 (네이버)",
+                "id": "20261209-D-해장-5",
+                "verified": true
+              }
+            ],
+            "매콤하게": [
+              {
+                "name": "마라공방 여의도점",
+                "cuisine": "중식",
+                "feature": "마라탕 · 얼얼한 중독의 맛",
+                "price": "보통",
+                "distance": "도보 4분 (카카오) / 도보 4분 (네이버)",
+                "id": "20261209-D-매콤-1",
+                "verified": true
+              },
+              {
+                "name": "여의도양꼬치",
+                "cuisine": "중식",
+                "feature": "양꼬치 · 뜨거운 불맛",
+                "price": "보통",
+                "distance": "도보 5분 (카카오) / 도보 5분 (네이버)",
+                "id": "20261209-D-매콤-2",
+                "verified": true
+              },
+              {
+                "name": "마라라",
+                "cuisine": "중식",
+                "feature": "마라 · 혀끝의 경험",
+                "price": "보통",
+                "distance": "도보 5분 (카카오) / 도보 5분 (네이버)",
+                "id": "20261209-D-매콤-3",
+                "verified": true
+              },
+              {
+                "name": "서궁",
+                "cuisine": "중식",
+                "feature": "오향장육 · 정통 중화요리",
+                "price": "보통",
+                "distance": "도보 10분 (카카오) / 도보 10분 (네이버)",
+                "id": "20261209-D-매콤-4",
+                "verified": true
+              },
+              {
+                "name": "유방녕 더현대서울점",
+                "cuisine": "중식",
+                "feature": "페이징 · 매콤한 중식",
+                "price": "보통",
+                "distance": "도보 4분 (카카오) / 도보 3분 (네이버)",
+                "id": "20261209-D-매콤-5",
+                "verified": true
+              }
+            ],
+            "가볍게": [
+              {
+                "name": "블루코스트",
+                "cuisine": "일식",
+                "feature": "회 · 가볍고 싱싱한 맛",
+                "price": "보통",
+                "distance": "도보 1분 (카카오) / 도보 1분 (네이버)",
+                "id": "20261209-D-가볍-1",
+                "verified": true
+              },
+              {
+                "name": "그라놀로지 여의도IFC점",
+                "cuisine": "카페",
+                "feature": "그래놀라 · 경쾌한 한 끼",
+                "price": "보통",
+                "distance": "도보 3분 (카카오) / 도보 3분 (네이버)",
+                "id": "20261209-D-가볍-2",
+                "verified": true
+              },
+              {
+                "name": "유주키친",
+                "cuisine": "일식",
+                "feature": "브런치 · 정갈한 일식",
+                "price": "보통",
+                "distance": "도보 3분 (카카오) / 도보 3분 (네이버)",
+                "id": "20261209-D-가볍-3",
+                "verified": true
+              },
+              {
+                "name": "윤잇 IFC몰점",
+                "cuisine": "샐러드",
+                "feature": "샐러드 · 신선하고 건강한",
+                "price": "보통",
+                "distance": "도보 3분 (카카오) / 도보 2분 (네이버)",
+                "id": "20261209-D-가볍-4",
+                "verified": true
+              },
+              {
+                "name": "브레드피트",
+                "cuisine": "카페",
+                "feature": "브런치 · 직장인의 한 끼",
+                "price": "보통",
+                "distance": "도보 10분 (카카오) / 도보 11분 (네이버)",
+                "id": "20261209-D-가볍-5",
+                "verified": true
+              }
+            ],
+            "든든하게": [
+              {
+                "name": "신안홍탁",
+                "cuisine": "한식",
+                "feature": "국밥 · 따뜻한 국물",
+                "price": "보통",
+                "distance": "도보 1분 (카카오) / 도보 1분 (네이버)",
+                "id": "20261209-D-든든-1",
+                "verified": true
+              },
+              {
+                "name": "구마산",
+                "cuisine": "한식",
+                "feature": "추어탕 · 깊은 국맛",
+                "price": "보통",
+                "distance": "도보 7분 (카카오) / 도보 7분 (네이버)",
+                "id": "20261209-D-든든-2",
+                "verified": true
+              },
+              {
+                "name": "향토",
+                "cuisine": "한식",
+                "feature": "한상 · 든든한 밥상",
+                "price": "보통",
+                "distance": "도보 5분 (카카오) / 도보 4분 (네이버)",
+                "id": "20261209-D-든든-3",
+                "verified": true
+              },
+              {
+                "name": "가양칼국수버섯매운탕",
+                "cuisine": "한식",
+                "feature": "칼국수 · 푸짐한 양",
+                "price": "보통",
+                "distance": "도보 10분 (카카오) / 도보 10분 (네이버)",
+                "id": "20261209-D-든든-4",
+                "verified": true
+              },
+              {
+                "name": "희정식당",
+                "cuisine": "한식",
+                "feature": "국물 · 노포의 정성",
+                "price": "보통",
+                "distance": "도보 7분 (카카오) / 도보 7분 (네이버)",
+                "id": "20261209-D-든든-5",
+                "verified": true
+              }
+            ],
+            "일식": [
+              {
+                "name": "온멘",
+                "cuisine": "일식",
+                "feature": "우동 · 따뜻한 국물",
+                "price": "보통",
+                "distance": "도보 1분 (카카오) / 도보 1분 (네이버)",
+                "id": "20261209-D-일식-1",
+                "verified": true
+              },
+              {
+                "name": "로바 더현대서울점",
+                "cuisine": "일식",
+                "feature": "고젠 · 세련된 코스",
+                "price": "비쌈",
+                "distance": "도보 3분 (카카오) / 도보 3분 (네이버)",
+                "id": "20261209-D-일식-2",
+                "verified": true
+              },
+              {
+                "name": "쿠마",
+                "cuisine": "일식",
+                "feature": "오마카세 · 셰프의 선택",
+                "price": "비쌈",
+                "distance": "도보 10분 (카카오) / 도보 10분 (네이버)",
+                "id": "20261209-D-일식-3",
+                "verified": true
+              },
+              {
+                "name": "오미식당",
+                "cuisine": "일식",
+                "feature": "초밥 · 정통 일식",
+                "price": "보통",
+                "distance": "도보 3분 (카카오) / 도보 3분 (네이버)",
+                "id": "20261209-D-일식-4",
+                "verified": true
+              },
+              {
+                "name": "오키보루",
+                "cuisine": "일식",
+                "feature": "",
+                "price": "보통",
+                "distance": "도보 1분 (카카오) / 도보 1분 (네이버)",
+                "id": "20261209-D-일식-5",
+                "verified": true
+              }
+            ],
+            "한식": [
+              {
+                "name": "사랑채",
+                "cuisine": "한식",
+                "feature": "한정식 · 정성 한 끼",
+                "price": "보통",
+                "distance": "도보 1분 (카카오) / 도보 1분 (네이버)",
+                "id": "20261209-D-한식-1",
+                "verified": true
+              },
+              {
+                "name": "전주식당",
+                "cuisine": "한식",
+                "feature": "비빔밥 · 향긋한 맛",
+                "price": "보통",
+                "distance": "도보 1분 (카카오) / 도보 1분 (네이버)",
+                "id": "20261209-D-한식-2",
+                "verified": true
+              },
+              {
+                "name": "청기와가든 여의도점",
+                "cuisine": "한식",
+                "feature": "고기 · 품질 좋은 한우",
+                "price": "비쌈",
+                "distance": "도보 2분 (카카오) / 도보 2분 (네이버)",
+                "id": "20261209-D-한식-3",
+                "verified": true
+              },
+              {
+                "name": "향토",
+                "cuisine": "한식",
+                "feature": "한상 · 술상 풍성",
+                "price": "보통",
+                "distance": "도보 5분 (카카오) / 도보 4분 (네이버)",
+                "id": "20261209-D-한식-4",
+                "verified": true
+              },
+              {
+                "name": "오늘은즉떡",
+                "cuisine": "분식",
+                "feature": "",
+                "price": "보통",
+                "distance": "도보 1분 (카카오) / 도보 1분 (네이버)",
+                "id": "20261209-D-한식-5",
+                "verified": true
+              }
+            ],
+            "고기": [
+              {
+                "name": "완백부대찌개꽃삼겹",
+                "cuisine": "한식",
+                "feature": "부대찌개 · 얼큰한 맛",
+                "price": "보통",
+                "distance": "도보 2분 (카카오)",
+                "id": "20261209-D-고기-1",
+                "verified": true
+              },
+              {
+                "name": "청기와가든 여의도점",
+                "cuisine": "한식",
+                "feature": "한우 · 풍미 가득",
+                "price": "비쌈",
+                "distance": "도보 2분 (카카오) / 도보 2분 (네이버)",
+                "id": "20261209-D-고기-2",
+                "verified": true
+              },
+              {
+                "name": "육가온 여의도점",
+                "cuisine": "한식",
+                "feature": "고기구이 · 따뜻한 불",
+                "price": "비쌈",
+                "distance": "도보 4분 (카카오)",
+                "id": "20261209-D-고기-3",
+                "verified": true
+              },
+              {
+                "name": "고슬담 여의도 브라이튼점",
+                "cuisine": "한식",
+                "feature": "한우 · 품질 좋은",
+                "price": "비쌈",
+                "distance": "도보 4분 (카카오)",
+                "id": "20261209-D-고기-4",
+                "verified": true
+              },
+              {
+                "name": "푸에르코 여의도파이낸스타워점",
+                "cuisine": "한식",
+                "feature": "돼지고기 · 고소한 맛",
+                "price": "보통",
+                "distance": "도보 5분 (카카오)",
+                "id": "20261209-D-고기-5",
+                "verified": true
+              }
+            ],
+            "혼밥": [
+              {
+                "name": "파파이스 여의도역점",
+                "cuisine": "양식",
+                "feature": "패스타 · 간단히",
+                "price": "보통",
+                "distance": "도보 1분 (카카오) / 도보 1분 (네이버)",
+                "id": "20261209-D-혼밥-1",
+                "verified": true
+              },
+              {
+                "name": "온멘",
+                "cuisine": "일식",
+                "feature": "우동 · 혼밥 편함",
+                "price": "저렴",
+                "distance": "도보 1분 (카카오) / 도보 1분 (네이버)",
+                "id": "20261209-D-혼밥-2",
+                "verified": true
+              },
+              {
+                "name": "스아게 동여의도점",
+                "cuisine": "일식",
+                "feature": "돈가스 · 빠른 한 끼",
+                "price": "보통",
+                "distance": "도보 2분 (카카오) / 도보 2분 (네이버)",
+                "id": "20261209-D-혼밥-3",
+                "verified": true
+              },
+              {
+                "name": "그라놀로지 여의도IFC점",
+                "cuisine": "카페",
+                "feature": "그래놀라 · 혼자 편함",
+                "price": "보통",
+                "distance": "도보 3분 (카카오) / 도보 3분 (네이버)",
+                "id": "20261209-D-혼밥-4",
+                "verified": true
+              },
+              {
+                "name": "청식당",
+                "cuisine": "한식",
+                "feature": "",
+                "price": "보통",
+                "distance": "도보 2분 (카카오) / 도보 2분 (네이버)",
+                "id": "20261209-D-혼밥-5",
+                "verified": true
+              }
+            ],
+            "와인": [
+              {
+                "name": "올리페페 여의도 IFC몰점",
+                "cuisine": "양식",
+                "feature": "피자 · 와인 페어링",
+                "price": "비쌈",
+                "distance": "거리 미확인",
+                "id": "20261209-D-와인-1",
+                "verified": false
+              },
+              {
+                "name": "본보야지",
+                "cuisine": "양식",
+                "feature": "파스타 · 와인과 함께",
+                "price": "보통",
+                "distance": "도보 1분 (카카오) / 도보 1분 (네이버)",
+                "id": "20261209-D-와인-2",
+                "verified": true
+              },
+              {
+                "name": "테이스팅룸 IFC몰점",
+                "cuisine": "양식",
+                "feature": "파인다이닝 · 와인 선택지 많음",
+                "price": "비쌈",
+                "distance": "도보 3분 (카카오) / 도보 3분 (네이버)",
+                "id": "20261209-D-와인-3",
+                "verified": true
+              },
+              {
+                "name": "콘래드서울 아트리오",
+                "cuisine": "양식",
+                "feature": "파스타 · 고급스러운 분위기",
+                "price": "비쌈",
+                "distance": "도보 3분 (카카오) / 도보 3분 (네이버)",
+                "id": "20261209-D-와인-4",
+                "verified": true
+              },
+              {
+                "name": "무월 여의도점",
+                "cuisine": "와인바",
+                "feature": "와인 · 전문점의 위엄",
+                "price": "비쌈",
+                "distance": "도보 5분 (카카오)",
+                "id": "20261209-D-와인-5",
+                "verified": true
+              }
+            ],
+            "임원": [
+              {
+                "name": "콩두 50",
+                "cuisine": "모던한식",
+                "feature": "파인다이닝 · 최고의 접대",
+                "price": "비쌈",
+                "distance": "도보 12분 (카카오) / 도보 12분 (네이버)",
+                "id": "20261209-D-임원-1",
+                "verified": true
+              },
+              {
+                "name": "쿠마",
+                "cuisine": "일식",
+                "feature": "오마카세 · 프라이빗 룸",
+                "price": "비쌈",
+                "distance": "도보 10분 (카카오) / 도보 10분 (네이버)",
+                "id": "20261209-D-임원-2",
+                "verified": true
+              },
+              {
+                "name": "모담 ifc몰여의도점",
+                "cuisine": "한식",
+                "feature": "한식 · 조용한 분위기",
+                "price": "비쌈",
+                "distance": "도보 4분 (카카오)",
+                "id": "20261209-D-임원-3",
+                "verified": true
+              },
+              {
+                "name": "성하",
+                "cuisine": "한식",
+                "feature": "한식 · 격식 있는 대접",
+                "price": "비쌈",
+                "distance": "도보 5분 (카카오)",
+                "id": "20261209-D-임원-4",
+                "verified": true
+              },
+              {
+                "name": "가메골",
+                "cuisine": "한식",
+                "feature": "",
+                "price": "보통",
+                "distance": "도보 2분 (카카오) / 도보 2분 (네이버)",
+                "id": "20261209-D-임원-5",
+                "verified": true
+              }
+            ]
+          }
+        },
+        "술집": {
+          "restaurants": [
+            {
+              "name": "블루코스트",
+              "cuisine": "일식·술집",
+              "feature": "신선한 회·해산물 · 와인·소주 페어링 · 세련된 분위기",
+              "price": "보통",
+              "distance": "도보 1분 (카카오) / 도보 1분 (네이버)",
+              "id": "20261209-B-1",
+              "verified": true
+            },
+            {
+              "name": "본보야지",
+              "cuisine": "양식·와인바",
+              "feature": "화이트·레드 와인 · 치즈·육포 · 캐주얼한 분위기",
+              "price": "보통",
+              "distance": "도보 1분 (카카오) / 도보 1분 (네이버)",
+              "id": "20261209-B-2",
+              "verified": true
+            },
+            {
+              "name": "스아게 동여의도점",
+              "cuisine": "일식·이자카야",
+              "feature": "생선구이·야끼토리 · 사케·하이볼 · 프라이빗 룸",
+              "price": "보통",
+              "distance": "도보 2분 (카카오) / 도보 2분 (네이버)",
+              "id": "20261209-B-3",
+              "verified": true
+            },
+            {
+              "name": "진가와 여의도점",
+              "cuisine": "일식·오마카세",
+              "feature": "고급 사시미·생카키 · 프리미엄 사케 · 세련된 룸",
+              "price": "비쌈",
+              "distance": "도보 2분 (카카오) / 도보 2분 (네이버)",
+              "id": "20261209-B-4",
+              "verified": true
+            },
+            {
+              "name": "탭퍼블릭 여의도점",
+              "cuisine": "맥주·수제맥주",
+              "feature": "다양한 크래프트 맥주 · 맥주 페어링 · 힙한 분위기",
+              "price": "보통",
+              "distance": "도보 6분 (카카오) / 도보 6분 (네이버)",
+              "id": "20261209-B-5",
+              "verified": true
+            }
+          ],
+          "extras": [
+            {
+              "name": "야마야 여의도",
+              "cuisine": "이자카야",
+              "feature": "모츠나베·야끼토리 · 무료주차 · 콜키지 가능 · 데이트 추천",
+              "price": "보통",
+              "distance": "도보 6분 (카카오) / 도보 5분 (네이버)",
+              "tag": "근처유명",
+              "id": "20261209-B-x1",
+              "verified": true
+            },
+            {
+              "name": "여의녘 여의도",
+              "cuisine": "요리주점·아롱사태",
+              "feature": "고급 한우·소 요리 · 테라스 · 평점 4.8 · 분위기 최고",
+              "price": "비쌈",
+              "distance": "도보 11분 (카카오) / 도보 11분 (네이버)",
+              "tag": "검색유명",
+              "id": "20261209-B-x2",
+              "verified": true
+            },
+            {
+              "name": "여의도 요정",
+              "cuisine": "한식·주점",
+              "feature": "한상 세트·전통 안주 · 15일 전 예약제 · 고급진 분위기",
+              "price": "비쌈",
+              "distance": "도보 5분 (카카오) / 도보 5분 (네이버)",
+              "tag": "신규맛집",
+              "id": "20261209-B-x3",
+              "verified": true
+            }
+          ]
+        }
+      }
+    },
+    {
       "date": "2026-12-08",
       "comment": "쌀쌀한 가을날씨에 회사 호재까지 겹쳐, 든든하고 따뜻하면서도 조금 특별한 메뉴로 기분 좋은 점심을 보내실 수 있을 것 같습니다.",
       "message": "오늘은 기온이 7도로 쌀쌀하고 비가 내릴 예정이오니, 따뜻한 국물 요리인 남부시장 콩나물국밥이나 지리산명가의 음식을 추천드립니다. 한편 당사 그룹은 AI 금융거래 실증에 나서며 디지털 금융 혁신을 선도하고 있으니, 푸근한 한끼로 충전하신 후 오후 업무에 집중하시기 바랍니다. ☔",
