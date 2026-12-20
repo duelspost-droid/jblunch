@@ -1,6 +1,1196 @@
 {
   "recommendations": [
     {
+      "date": "2026-12-21",
+      "comment": "추운 겨울 아침 하늘이 흐려도, 따뜻한 국물로 하루를 시작하고 금융 혁신의 움직임처럼 활기찬 오후를 맞이해보세요.",
+      "message": "오늘은 영하의 날씨가 계속되겠으니, 따뜻한 국물 요리인 새반도정의 소고기국밥이나 진식당의 매운탕을 추천드립니다. 한편 당사 그룹에서는 디지털 금융 혁신과 보안 인력 확충에 적극 나서고 있으니, 임직원 여러분의 많은 관심과 참여를 부탁드립니다.",
+      "weather": "맑음 -2°C (최저 -3° / 최고 6°)",
+      "news": [
+        {
+          "title": "김태한 경남은행장, 디지털로 포용금융 강화···금융소비자보호 '고삐...",
+          "link": "https://www.fntimes.com/html/view.php?ud=20261220214841457b4a7c6999c_18",
+          "focus": true
+        },
+        {
+          "title": "금융권, 산학협력 강화…AI 인재 양성 나선다",
+          "link": "https://www.lcnews.co.kr/news/articleView.html?idxno=213384",
+          "focus": true
+        },
+        {
+          "title": "화이트해커부터 관제 전문가까지…보안 인력 확충 나선 은행권",
+          "link": "https://www.mt.co.kr/finance/2026/12/21/2026121814095331355",
+          "focus": false
+        }
+      ],
+      "restaurants": [
+        {
+          "name": "새반도정",
+          "cuisine": "한식",
+          "feature": "국물 요리 명가 · 깊고 깔끔한 국맛",
+          "price": "보통",
+          "distance": "도보 3분 (카카오) / 도보 3분 (네이버)",
+          "id": "20261221-1",
+          "verified": true
+        },
+        {
+          "name": "진식당",
+          "cuisine": "한식",
+          "feature": "정직한 집밥 · 쌀쌀한 날씨에 따뜻함",
+          "price": "보통",
+          "distance": "도보 3분 (카카오) / 도보 8분 (네이버)",
+          "id": "20261221-2",
+          "verified": true
+        },
+        {
+          "name": "깐깐한족발 계림점",
+          "cuisine": "한식",
+          "feature": "쫄깃한 족발 · 겨울에 어울리는 고소한 맛",
+          "price": "보통",
+          "distance": "도보 3분 (카카오) / 도보 3분 (네이버)",
+          "id": "20261221-3",
+          "verified": true
+        },
+        {
+          "name": "예향정 광주계림점",
+          "cuisine": "한식",
+          "feature": "불맛 두루치기 · 무한 쌈 채소로 가볍고 푸짐",
+          "price": "보통",
+          "distance": "도보 4분 (카카오) / 도보 4분 (네이버)",
+          "id": "20261221-4",
+          "verified": true
+        },
+        {
+          "name": "반디식당",
+          "cuisine": "한식",
+          "feature": "따뜻한 국밥 · 추운 날씨 위로 메뉴",
+          "price": "저렴",
+          "distance": "차로 9분 · 약 3.2km (카카오) / 도보 10분 (네이버)",
+          "id": "20261221-5",
+          "verified": true
+        }
+      ],
+      "extras": [
+        {
+          "name": "금수식당",
+          "cuisine": "한식",
+          "feature": "계림동 단골 맛집 · 격식있는 한끼",
+          "price": "보통",
+          "distance": "도보 10분 (카카오) / 도보 10분 (네이버)",
+          "tag": "근처유명",
+          "id": "20261221-x1",
+          "verified": true
+        },
+        {
+          "name": "북동가든",
+          "cuisine": "한식",
+          "feature": "임원급 한정식 · 호재 분위기의 특별함",
+          "price": "비쌈",
+          "distance": "도보 5분 (카카오) / 도보 5분 (네이버)",
+          "tag": "검색유명",
+          "id": "20261221-x2",
+          "verified": true
+        },
+        {
+          "name": "스텔라떡볶이 광주계림점",
+          "cuisine": "분식",
+          "feature": "별튀김 떡볶이 · 신상 콘셉트",
+          "price": "저렴",
+          "distance": "도보 6분 (카카오)",
+          "tag": "신규맛집",
+          "id": "20261221-x3",
+          "verified": true
+        }
+      ],
+      "by_condition": {
+        "해장 필요": [
+          {
+            "name": "맛이만나",
+            "cuisine": "한식",
+            "feature": "따뜻한 국물 · 해장 명가",
+            "price": "보통",
+            "distance": "도보 7분 (카카오) / 도보 7분 (네이버)",
+            "id": "20261221-해장-1",
+            "verified": true
+          },
+          {
+            "name": "명지원",
+            "cuisine": "한식",
+            "feature": "고소한 국밥 · 든든함",
+            "price": "보통",
+            "distance": "도보 9분 (카카오) / 도보 9분 (네이버)",
+            "id": "20261221-해장-2",
+            "verified": true
+          },
+          {
+            "name": "청진동해장국",
+            "cuisine": "한식",
+            "feature": "시원한 국맛 · 깊은 풍미",
+            "price": "보통",
+            "distance": "차로 5분 · 약 1.6km (카카오) / 차로 5분 · 약 1.6km (네이버)",
+            "id": "20261221-해장-3",
+            "verified": true
+          },
+          {
+            "name": "본전머리국밥",
+            "cuisine": "한식",
+            "feature": "쫄깃한 국밥 · 정통 맛",
+            "price": "저렴",
+            "distance": "도보 6분 (카카오)",
+            "id": "20261221-해장-4",
+            "verified": true
+          },
+          {
+            "name": "일품양평해장국 계림점",
+            "cuisine": "한식",
+            "feature": "끓인 국물 · 속풀이에 최고",
+            "price": "저렴",
+            "distance": "도보 5분 (카카오) / 도보 5분 (네이버)",
+            "id": "20261221-해장-5",
+            "verified": true
+          }
+        ],
+        "매콤하게": [
+          {
+            "name": "제일반점",
+            "cuisine": "중식",
+            "feature": "정통 짜장면 · 콕 집어진 맛",
+            "price": "저렴",
+            "distance": "도보 6분 (카카오) / 도보 6분 (네이버)",
+            "id": "20261221-매콤-1",
+            "verified": true
+          },
+          {
+            "name": "마라키친 치평점",
+            "cuisine": "중식",
+            "feature": "화끈한 마라탕 · 중독성 있는 맛",
+            "price": "보통",
+            "distance": "차로 17분 · 약 5.9km (카카오)",
+            "id": "20261221-매콤-2",
+            "verified": true
+          },
+          {
+            "name": "지존마라탕",
+            "cuisine": "중식",
+            "feature": "알알이 맺힌 마라 · 짜릿한 맛",
+            "price": "보통",
+            "distance": "차로 2분 · 약 0.9km (카카오) / 차로 2분 · 약 0.9km (네이버)",
+            "id": "20261221-매콤-3",
+            "verified": true
+          },
+          {
+            "name": "애상마라탕 충장3호점",
+            "cuisine": "중식",
+            "feature": "리얼 마라 · 입안 따끔거림",
+            "price": "보통",
+            "distance": "차로 3분 · 약 0.9km (카카오) / 차로 3분 · 약 0.9km (네이버)",
+            "id": "20261221-매콤-4",
+            "verified": true
+          },
+          {
+            "name": "마선생",
+            "cuisine": "중식",
+            "feature": "매운맛 조절 가능 · 취향대로",
+            "price": "보통",
+            "distance": "차로 3분 · 약 0.9km (카카오) / 차로 3분 · 약 0.9km (네이버)",
+            "id": "20261221-매콤-5",
+            "verified": true
+          }
+        ],
+        "가볍게": [
+          {
+            "name": "니니아카이브",
+            "cuisine": "카페",
+            "feature": "세련된 카페 · 가벼운 한끼",
+            "price": "보통",
+            "distance": "도보 3분 (카카오) / 도보 3분 (네이버)",
+            "id": "20261221-가볍-1",
+            "verified": true
+          },
+          {
+            "name": "포케올데이 광주금남점",
+            "cuisine": "양식",
+            "feature": "신선한 포케 · 건강한 맛",
+            "price": "보통",
+            "distance": "도보 4분 (카카오)",
+            "id": "20261221-가볍-2",
+            "verified": true
+          },
+          {
+            "name": "계동치킨 대인점",
+            "cuisine": "한식",
+            "feature": "바삭한 치킨 · 가볍고 담백",
+            "price": "보통",
+            "distance": "도보 3분 (카카오) / 도보 3분 (네이버)",
+            "id": "20261221-가볍-3",
+            "verified": true
+          },
+          {
+            "name": "채선당도시락&샐러드 광주계림점",
+            "cuisine": "한식",
+            "feature": "깔끔한 도시락 · 가볍고 맑은 맛",
+            "price": "저렴",
+            "distance": "도보 5분 (카카오) / 도보 5분 (네이버)",
+            "id": "20261221-가볍-4",
+            "verified": true
+          },
+          {
+            "name": "투오브어스카페",
+            "cuisine": "카페",
+            "feature": "조용한 카페 · 편안한 분위기",
+            "price": "보통",
+            "distance": "도보 9분 (카카오) / 도보 9분 (네이버)",
+            "id": "20261221-가볍-5",
+            "verified": true
+          }
+        ],
+        "든든하게": [
+          {
+            "name": "새반도정",
+            "cuisine": "한식",
+            "feature": "국물 푸짐한 국밥 · 따뜻함",
+            "price": "보통",
+            "distance": "도보 3분 (카카오) / 도보 3분 (네이버)",
+            "id": "20261221-든든-1",
+            "verified": true
+          },
+          {
+            "name": "금탑소머리국밥",
+            "cuisine": "한식",
+            "feature": "고소한 국밥 · 든든한 한끼",
+            "price": "저렴",
+            "distance": "도보 2분 (카카오) / 도보 2분 (네이버)",
+            "id": "20261221-든든-2",
+            "verified": true
+          },
+          {
+            "name": "본전머리국밥",
+            "cuisine": "한식",
+            "feature": "쫄깃하고 든든함 · 정통 맛",
+            "price": "저렴",
+            "distance": "도보 6분 (카카오)",
+            "id": "20261221-든든-3",
+            "verified": true
+          },
+          {
+            "name": "청진동해장국",
+            "cuisine": "한식",
+            "feature": "고소한 국물 · 든든한 국물",
+            "price": "보통",
+            "distance": "차로 5분 · 약 1.6km (카카오) / 차로 5분 · 약 1.6km (네이버)",
+            "id": "20261221-든든-4",
+            "verified": true
+          },
+          {
+            "name": "남도쌈밥 롯데백화점 광주점",
+            "cuisine": "한식",
+            "feature": "풍성한 한상 · 든든한 쌈밥",
+            "price": "보통",
+            "distance": "도보 1분 (카카오) / 도보 1분 (네이버)",
+            "id": "20261221-든든-5",
+            "verified": true
+          }
+        ],
+        "일식": [
+          {
+            "name": "간코 롯데백화점 광주점",
+            "cuisine": "일식",
+            "feature": "오마카세 · 프리미엄 일식",
+            "price": "비쌈",
+            "distance": "도보 1분 (카카오) / 도보 1분 (네이버)",
+            "id": "20261221-일식-1",
+            "verified": true
+          },
+          {
+            "name": "하루엔소쿠 그랜드센트럴점",
+            "cuisine": "일식",
+            "feature": "돈가스 · 튀김 황금빛 국물",
+            "price": "보통",
+            "distance": "도보 6분 (카카오) / 도보 6분 (네이버)",
+            "id": "20261221-일식-2",
+            "verified": true
+          },
+          {
+            "name": "정참치&초밥",
+            "cuisine": "일식",
+            "feature": "신선한 참치 · 깔끔한 초밥",
+            "price": "보통",
+            "distance": "도보 1분 (카카오)",
+            "id": "20261221-일식-3",
+            "verified": true
+          },
+          {
+            "name": "스시오 광주점",
+            "cuisine": "일식",
+            "feature": "세련된 초밥 · 정통 맛",
+            "price": "비쌈",
+            "distance": "도보 11분 (카카오)",
+            "id": "20261221-일식-4",
+            "verified": true
+          },
+          {
+            "name": "멘무샤 충장NC웨이브점",
+            "cuisine": "일식",
+            "feature": "진한 국물 라면 · 일본의 맛",
+            "price": "보통",
+            "distance": "도보 11분 (카카오) / 도보 11분 (네이버)",
+            "id": "20261221-일식-5",
+            "verified": true
+          }
+        ],
+        "한식": [
+          {
+            "name": "진식당",
+            "cuisine": "한식",
+            "feature": "정직한 집밥 · 따뜻한 한끼",
+            "price": "보통",
+            "distance": "도보 3분 (카카오) / 도보 8분 (네이버)",
+            "id": "20261221-한식-1",
+            "verified": true
+          },
+          {
+            "name": "밥풀릭스 계림점",
+            "cuisine": "한식",
+            "feature": "건강한 밥 · 가볍고 맑은 맛",
+            "price": "보통",
+            "distance": "도보 3분 (카카오) / 도보 3분 (네이버)",
+            "id": "20261221-한식-2",
+            "verified": true
+          },
+          {
+            "name": "금탑소머리국밥",
+            "cuisine": "한식",
+            "feature": "고소한 국밥 · 정통 맛",
+            "price": "저렴",
+            "distance": "도보 2분 (카카오) / 도보 2분 (네이버)",
+            "id": "20261221-한식-3",
+            "verified": true
+          },
+          {
+            "name": "도토리편백집 롯데백화점 광주점",
+            "cuisine": "한식",
+            "feature": "도토리 메뉴 · 색다른 한식",
+            "price": "보통",
+            "distance": "도보 1분 (카카오)",
+            "id": "20261221-한식-4",
+            "verified": true
+          },
+          {
+            "name": "바칼 롯데백화점 광주점",
+            "cuisine": "한식",
+            "feature": "",
+            "price": "보통",
+            "distance": "도보 1분 (카카오) / 도보 1분 (네이버)",
+            "id": "20261221-한식-5",
+            "verified": true
+          }
+        ],
+        "고기": [
+          {
+            "name": "깐깐한족발 계림점",
+            "cuisine": "한식",
+            "feature": "쫄깃한 족발 · 맛있는 국물",
+            "price": "보통",
+            "distance": "도보 3분 (카카오) / 도보 3분 (네이버)",
+            "id": "20261221-고기-1",
+            "verified": true
+          },
+          {
+            "name": "예향정 광주계림점",
+            "cuisine": "한식",
+            "feature": "불맛 두루치기 · 고소한 맛",
+            "price": "보통",
+            "distance": "도보 4분 (카카오) / 도보 4분 (네이버)",
+            "id": "20261221-고기-2",
+            "verified": true
+          },
+          {
+            "name": "다미정",
+            "cuisine": "한식",
+            "feature": "임원급 고기 · 질 좋은 맛",
+            "price": "비쌈",
+            "distance": "도보 4분 (카카오)",
+            "id": "20261221-고기-3",
+            "verified": true
+          },
+          {
+            "name": "금성식당",
+            "cuisine": "한식",
+            "feature": "돼지고기 · 정통 한식",
+            "price": "보통",
+            "distance": "도보 2분 (카카오) / 도보 2분 (네이버)",
+            "id": "20261221-고기-4",
+            "verified": true
+          },
+          {
+            "name": "한돈조 본점",
+            "cuisine": "한식",
+            "feature": "한우 · 프리미엄 고기",
+            "price": "비쌈",
+            "distance": "도보 4분 (카카오)",
+            "id": "20261221-고기-5",
+            "verified": true
+          }
+        ],
+        "혼밥": [
+          {
+            "name": "남도쌈밥 롯데백화점 광주점",
+            "cuisine": "한식",
+            "feature": "혼밥 편의성 · 한상 풍성",
+            "price": "보통",
+            "distance": "도보 1분 (카카오) / 도보 1분 (네이버)",
+            "id": "20261221-혼밥-1",
+            "verified": true
+          },
+          {
+            "name": "포케올데이 광주금남점",
+            "cuisine": "양식",
+            "feature": "한 명이 편한 · 세련된 맛",
+            "price": "보통",
+            "distance": "도보 4분 (카카오)",
+            "id": "20261221-혼밥-2",
+            "verified": true
+          },
+          {
+            "name": "국수나무 광주계림센트럴점",
+            "cuisine": "한식",
+            "feature": "면요리 · 혼밥 최고",
+            "price": "보통",
+            "distance": "도보 5분 (카카오)",
+            "id": "20261221-혼밥-3",
+            "verified": true
+          },
+          {
+            "name": "금남분식",
+            "cuisine": "분식",
+            "feature": "빠른 조리 · 간편한 식사",
+            "price": "저렴",
+            "distance": "도보 5분 (카카오) / 도보 5분 (네이버)",
+            "id": "20261221-혼밥-4",
+            "verified": true
+          },
+          {
+            "name": "만복식당",
+            "cuisine": "한식",
+            "feature": "깔끔한 반찬 · 혼밥 편의",
+            "price": "보통",
+            "distance": "도보 6분 (카카오) / 도보 6분 (네이버)",
+            "id": "20261221-혼밥-5",
+            "verified": true
+          }
+        ],
+        "와인": [
+          {
+            "name": "식목일바틀",
+            "cuisine": "술집",
+            "feature": "와인 & 술 · 무드 있는 공간",
+            "price": "보통",
+            "distance": "도보 8분 (카카오) / 도보 8분 (네이버)",
+            "id": "20261221-와인-1",
+            "verified": true
+          },
+          {
+            "name": "조글조글",
+            "cuisine": "와인바",
+            "feature": "소규모 와인 · 따뜻한 분위기",
+            "price": "보통",
+            "distance": "차로 3분 · 약 1.1km (카카오) / 차로 3분 · 약 1.1km (네이버)",
+            "id": "20261221-와인-2",
+            "verified": true
+          },
+          {
+            "name": "원스인어블루문",
+            "cuisine": "와인바",
+            "feature": "감성 와인바 · 고급스러운 맛",
+            "price": "비쌈",
+            "distance": "차로 3분 · 약 1.2km (카카오) / 차로 3분 · 약 1.2km (네이버)",
+            "id": "20261221-와인-3",
+            "verified": true
+          },
+          {
+            "name": "메종조이초이",
+            "cuisine": "양식",
+            "feature": "와인 페어링 · 세련된 맛",
+            "price": "비쌈",
+            "distance": "도보 7분 (카카오) / 도보 6분 (네이버)",
+            "id": "20261221-와인-4",
+            "verified": true
+          },
+          {
+            "name": "노지",
+            "cuisine": "와인바",
+            "feature": "자연와인 · 감성적 한끼",
+            "price": "비쌈",
+            "distance": "차로 3분 · 약 1.1km (카카오) / 차로 3분 · 약 1.1km (네이버)",
+            "id": "20261221-와인-5",
+            "verified": true
+          }
+        ],
+        "임원": [
+          {
+            "name": "북동가든",
+            "cuisine": "한식",
+            "feature": "조용한 한정식 · 임원 접대",
+            "price": "비쌈",
+            "distance": "도보 5분 (카카오) / 도보 5분 (네이버)",
+            "id": "20261221-임원-1",
+            "verified": true
+          },
+          {
+            "name": "금수식당",
+            "cuisine": "한식",
+            "feature": "격식있는 집밥 · 차분한 분위기",
+            "price": "비쌈",
+            "distance": "도보 10분 (카카오) / 도보 10분 (네이버)",
+            "id": "20261221-임원-2",
+            "verified": true
+          },
+          {
+            "name": "다미정",
+            "cuisine": "한식",
+            "feature": "고급 고기 · 프리미엄 한끼",
+            "price": "비쌈",
+            "distance": "도보 4분 (카카오)",
+            "id": "20261221-임원-3",
+            "verified": true
+          },
+          {
+            "name": "길목",
+            "cuisine": "한식",
+            "feature": "조용한 한정식 · 임원급 맛",
+            "price": "비쌈",
+            "distance": "차로 3분 · 약 1.1km (카카오) / 차로 3분 · 약 1.1km (네이버)",
+            "id": "20261221-임원-4",
+            "verified": true
+          },
+          {
+            "name": "아리랑하우스",
+            "cuisine": "한식",
+            "feature": "격식있는 접대 · 차분함",
+            "price": "비쌈",
+            "distance": "차로 3분 · 약 1.0km (카카오) / 차로 3분 · 약 1.0km (네이버)",
+            "id": "20261221-임원-5",
+            "verified": true
+          }
+        ]
+      },
+      "meals": {
+        "저녁": {
+          "restaurants": [
+            {
+              "name": "종착역 금남점",
+              "cuisine": "고기",
+              "feature": "신선한 마블링의 고기와 직접 구워주는 서비스 · 감각적 인테리어",
+              "price": "보통",
+              "distance": "도보 3분 (카카오) / 도보 3분 (네이버)",
+              "id": "20261221-D-1",
+              "verified": true
+            },
+            {
+              "name": "새반도정",
+              "cuisine": "한식",
+              "feature": "전통 남도식 정성 가득한 밥상 · 든든한 가정식",
+              "price": "보통",
+              "distance": "도보 3분 (카카오) / 도보 3분 (네이버)",
+              "id": "20261221-D-2",
+              "verified": true
+            },
+            {
+              "name": "예향정 광주계림점",
+              "cuisine": "한식",
+              "feature": "건강한 콩밥과 무한 쌈채소 · 김치찌개와 두루치기",
+              "price": "보통",
+              "distance": "도보 4분 (카카오) / 도보 4분 (네이버)",
+              "id": "20261221-D-3",
+              "verified": true
+            },
+            {
+              "name": "진도회관",
+              "cuisine": "한식",
+              "feature": "남해 싱싱한 회 코스 · 고급스러운 한정식",
+              "price": "비쌈",
+              "distance": "도보 4분 (카카오) / 도보 4분 (네이버)",
+              "id": "20261221-D-4",
+              "verified": true
+            },
+            {
+              "name": "하루엔소쿠 그랜드센트럴점",
+              "cuisine": "일식",
+              "feature": "신선한 돈까스와 초밥 · 정갈한 일식 다이닝",
+              "price": "보통",
+              "distance": "도보 6분 (카카오) / 도보 6분 (네이버)",
+              "id": "20261221-D-5",
+              "verified": true
+            }
+          ],
+          "extras": [
+            {
+              "name": "미미원",
+              "cuisine": "한정식",
+              "feature": "광주 한식 대표주자 · 품격 있는 접대 가능",
+              "price": "비쌈",
+              "distance": "차로 4분 · 약 1.5km (카카오) / 차로 4분 · 약 1.5km (네이버)",
+              "tag": "근처유명",
+              "id": "20261221-D-x1",
+              "verified": true
+            },
+            {
+              "name": "관가",
+              "cuisine": "오리요리",
+              "feature": "깊고 진한 국물 · 보양 명가",
+              "price": "보통",
+              "distance": "차로 10분 · 약 3.6km (카카오) / 차로 10분 · 약 3.5km (네이버)",
+              "tag": "검색유명",
+              "id": "20261221-D-x2",
+              "verified": true
+            },
+            {
+              "name": "에브르인테라스",
+              "cuisine": "카페/디저트",
+              "feature": "이국적 테라스 · 신상 대형 디저트 카페",
+              "price": "보통",
+              "distance": "차로 3분 · 약 1.1km (카카오) / 차로 3분 · 약 1.1km (네이버)",
+              "tag": "신규맛집",
+              "id": "20261221-D-x3",
+              "verified": true
+            }
+          ],
+          "by_condition": {
+            "해장 필요": [
+              {
+                "name": "맛이만나",
+                "cuisine": "한식",
+                "feature": "속풀이 국밥 · 든든한",
+                "distance": "도보 7분 (카카오) / 도보 7분 (네이버)",
+                "price": "",
+                "id": "20261221-D-해장-1",
+                "verified": true
+              },
+              {
+                "name": "본전머리국밥",
+                "cuisine": "한식",
+                "feature": "진한 국물 · 해장용",
+                "distance": "도보 6분 (카카오)",
+                "price": "",
+                "id": "20261221-D-해장-2",
+                "verified": true
+              },
+              {
+                "name": "청진동해장국",
+                "cuisine": "한식",
+                "feature": "소 머리 국물 · 깔끔한",
+                "distance": "차로 5분 · 약 1.6km (카카오) / 차로 5분 · 약 1.6km (네이버)",
+                "price": "",
+                "id": "20261221-D-해장-3",
+                "verified": true
+              },
+              {
+                "name": "명지원",
+                "cuisine": "한식",
+                "feature": "국밥 명가 · 아침부터",
+                "distance": "도보 9분 (카카오) / 도보 9분 (네이버)",
+                "price": "",
+                "id": "20261221-D-해장-4",
+                "verified": true
+              },
+              {
+                "name": "은하식당",
+                "cuisine": "한식",
+                "feature": "소박한 집밥 · 편안한",
+                "distance": "도보 4분 (카카오) / 도보 4분 (네이버)",
+                "price": "",
+                "id": "20261221-D-해장-5",
+                "verified": true
+              }
+            ],
+            "매콤하게": [
+              {
+                "name": "제일반점",
+                "cuisine": "중식",
+                "feature": "쌀쌀한 날씨에 짜장",
+                "distance": "도보 6분 (카카오) / 도보 6분 (네이버)",
+                "price": "",
+                "id": "20261221-D-매콤-1",
+                "verified": true
+              },
+              {
+                "name": "짜이짜이",
+                "cuisine": "마라탕",
+                "feature": "자극적인 마라 국물",
+                "distance": "도보 11분 (카카오) / 도보 11분 (네이버)",
+                "price": "",
+                "id": "20261221-D-매콤-2",
+                "verified": true
+              },
+              {
+                "name": "애상마라탕",
+                "cuisine": "마라탕",
+                "feature": "얼큰한 국물 · 매운맛",
+                "distance": "도보 12분 (카카오) / 도보 14분 (네이버)",
+                "price": "",
+                "id": "20261221-D-매콤-3",
+                "verified": true
+              },
+              {
+                "name": "다홍치마",
+                "cuisine": "한식",
+                "feature": "입맛 사로잡는 양념",
+                "distance": "도보 4분 (카카오) / 도보 4분 (네이버)",
+                "price": "",
+                "id": "20261221-D-매콤-4",
+                "verified": true
+              },
+              {
+                "name": "깐깐한족발 계림점",
+                "cuisine": "한식",
+                "feature": "쫀득한 족발 · 얼큰한",
+                "distance": "도보 3분 (카카오) / 도보 3분 (네이버)",
+                "price": "",
+                "id": "20261221-D-매콤-5",
+                "verified": true
+              }
+            ],
+            "가볍게": [
+              {
+                "name": "니니아카이브",
+                "cuisine": "카페",
+                "feature": "감성 카페 · 편안한",
+                "distance": "도보 3분 (카카오) / 도보 3분 (네이버)",
+                "price": "",
+                "id": "20261221-D-가볍-1",
+                "verified": true
+              },
+              {
+                "name": "투썸플레이스 광주계림그랜드센트럴점",
+                "cuisine": "카페",
+                "feature": "커피와 간식 · 휴식",
+                "distance": "도보 4분 (카카오) / 도보 4분 (네이버)",
+                "price": "",
+                "id": "20261221-D-가볍-2",
+                "verified": true
+              },
+              {
+                "name": "김밥OK",
+                "cuisine": "분식",
+                "feature": "간편한 한끼 · 빠른",
+                "distance": "도보 2분 (카카오) / 도보 2분 (네이버)",
+                "price": "",
+                "id": "20261221-D-가볍-3",
+                "verified": true
+              },
+              {
+                "name": "금남분식",
+                "cuisine": "분식",
+                "feature": "떡볶이와 순대 · 가벼운",
+                "distance": "도보 5분 (카카오) / 도보 5분 (네이버)",
+                "price": "",
+                "id": "20261221-D-가볍-4",
+                "verified": true
+              },
+              {
+                "name": "도미노피자 광주금남로점",
+                "cuisine": "양식",
+                "feature": "피자 · 편하게",
+                "distance": "도보 9분 (카카오) / 도보 9분 (네이버)",
+                "price": "",
+                "id": "20261221-D-가볍-5",
+                "verified": true
+              }
+            ],
+            "든든하게": [
+              {
+                "name": "본전머리국밥",
+                "cuisine": "한식",
+                "feature": "소머리 국밥 · 보양",
+                "distance": "도보 6분 (카카오)",
+                "price": "",
+                "id": "20261221-D-든든-1",
+                "verified": true
+              },
+              {
+                "name": "은하식당",
+                "cuisine": "한식",
+                "feature": "푸근한 가정식 · 든든",
+                "distance": "도보 4분 (카카오) / 도보 4분 (네이버)",
+                "price": "",
+                "id": "20261221-D-든든-2",
+                "verified": true
+              },
+              {
+                "name": "예향정 광주계림점",
+                "cuisine": "한식",
+                "feature": "건강 밥상 · 채소풍부",
+                "distance": "도보 4분 (카카오) / 도보 4분 (네이버)",
+                "price": "",
+                "id": "20261221-D-든든-3",
+                "verified": true
+              },
+              {
+                "name": "일품양평해장국 계림점",
+                "cuisine": "한식",
+                "feature": "국물 요리 · 푸짐한",
+                "distance": "도보 5분 (카카오) / 도보 5분 (네이버)",
+                "price": "",
+                "id": "20261221-D-든든-4",
+                "verified": true
+              },
+              {
+                "name": "가나다",
+                "cuisine": "한식",
+                "feature": "정성스러운 밥 · 넉넉한",
+                "distance": "도보 6분 (카카오) / 도보 6분 (네이버)",
+                "price": "",
+                "id": "20261221-D-든든-5",
+                "verified": true
+              }
+            ],
+            "일식": [
+              {
+                "name": "간코 롯데백화점 광주점",
+                "cuisine": "일식",
+                "feature": "신선한 회 · 프리미엄",
+                "distance": "도보 1분 (카카오) / 도보 1분 (네이버)",
+                "price": "",
+                "id": "20261221-D-일식-1",
+                "verified": true
+              },
+              {
+                "name": "하루엔소쿠 그랜드센트럴점",
+                "cuisine": "일식",
+                "feature": "돈까스 · 초밥 명가",
+                "distance": "도보 6분 (카카오) / 도보 6분 (네이버)",
+                "price": "",
+                "id": "20261221-D-일식-2",
+                "verified": true
+              },
+              {
+                "name": "정참치&초밥",
+                "cuisine": "일식",
+                "feature": "참치 오마카세 · 신선",
+                "distance": "도보 1분 (카카오)",
+                "price": "",
+                "id": "20261221-D-일식-3",
+                "verified": true
+              },
+              {
+                "name": "스시오 광주점",
+                "cuisine": "일식",
+                "feature": "정갈한 초밥 · 모던",
+                "distance": "도보 11분 (카카오)",
+                "price": "",
+                "id": "20261221-D-일식-4",
+                "verified": true
+              },
+              {
+                "name": "소야",
+                "cuisine": "일식",
+                "feature": "소박한 일식 · 감성",
+                "distance": "도보 11분 (카카오) / 도보 11분 (네이버)",
+                "price": "",
+                "id": "20261221-D-일식-5",
+                "verified": true
+              }
+            ],
+            "한식": [
+              {
+                "name": "남도쌈밥 롯데백화점 광주점",
+                "cuisine": "한식",
+                "feature": "남도식 쌈밥 · 간편",
+                "distance": "도보 1분 (카카오) / 도보 1분 (네이버)",
+                "price": "",
+                "id": "20261221-D-한식-1",
+                "verified": true
+              },
+              {
+                "name": "밥풀릭스 계림점",
+                "cuisine": "한식",
+                "feature": "정성 밥 · 반찬풍부",
+                "distance": "도보 3분 (카카오) / 도보 3분 (네이버)",
+                "price": "",
+                "id": "20261221-D-한식-2",
+                "verified": true
+              },
+              {
+                "name": "진식당",
+                "cuisine": "한식",
+                "feature": "오징어찌개 · 소박한",
+                "distance": "도보 3분 (카카오) / 도보 8분 (네이버)",
+                "price": "",
+                "id": "20261221-D-한식-3",
+                "verified": true
+              },
+              {
+                "name": "북동가든",
+                "cuisine": "한식",
+                "feature": "한정식 · 고급스러운",
+                "distance": "도보 5분 (카카오) / 도보 5분 (네이버)",
+                "price": "",
+                "id": "20261221-D-한식-4",
+                "verified": true
+              },
+              {
+                "name": "바칼 롯데백화점 광주점",
+                "cuisine": "한식",
+                "feature": "",
+                "price": "보통",
+                "distance": "도보 1분 (카카오) / 도보 1분 (네이버)",
+                "id": "20261221-D-한식-5",
+                "verified": true
+              }
+            ],
+            "고기": [
+              {
+                "name": "종착역 금남점",
+                "cuisine": "고기",
+                "feature": "마블링 삼겹살 · 직구",
+                "distance": "도보 3분 (카카오) / 도보 3분 (네이버)",
+                "price": "",
+                "id": "20261221-D-고기-1",
+                "verified": true
+              },
+              {
+                "name": "깐깐한족발 계림점",
+                "cuisine": "한식",
+                "feature": "쫀득한 족발 · 명가",
+                "distance": "도보 3분 (카카오) / 도보 3분 (네이버)",
+                "price": "",
+                "id": "20261221-D-고기-2",
+                "verified": true
+              },
+              {
+                "name": "백탄돈구이 계림직영점",
+                "cuisine": "한식",
+                "feature": "돼지 구이 · 숯향",
+                "distance": "도보 3분 (카카오)",
+                "price": "",
+                "id": "20261221-D-고기-3",
+                "verified": true
+              },
+              {
+                "name": "다홍치마",
+                "cuisine": "한식",
+                "feature": "양념 고기 · 자극적",
+                "distance": "도보 4분 (카카오) / 도보 4분 (네이버)",
+                "price": "",
+                "id": "20261221-D-고기-4",
+                "verified": true
+              },
+              {
+                "name": "자연산회포장마차",
+                "cuisine": "한식",
+                "feature": "",
+                "price": "보통",
+                "distance": "도보 4분 (카카오) / 도보 4분 (네이버)",
+                "id": "20261221-D-고기-5",
+                "verified": true
+              }
+            ],
+            "혼밥": [
+              {
+                "name": "김밥OK",
+                "cuisine": "분식",
+                "feature": "간편한 김밥 · 빠른",
+                "distance": "도보 2분 (카카오) / 도보 2분 (네이버)",
+                "price": "",
+                "id": "20261221-D-혼밥-1",
+                "verified": true
+              },
+              {
+                "name": "남도쌈밥 롯데백화점 광주점",
+                "cuisine": "한식",
+                "feature": "한 끼 쌈밥 · 혼밥 OK",
+                "distance": "도보 1분 (카카오) / 도보 1분 (네이버)",
+                "price": "",
+                "id": "20261221-D-혼밥-2",
+                "verified": true
+              },
+              {
+                "name": "국수나무 광주계림센트럴점",
+                "cuisine": "한식",
+                "feature": "국수 · 한 끼",
+                "distance": "도보 5분 (카카오)",
+                "price": "",
+                "id": "20261221-D-혼밥-3",
+                "verified": true
+              },
+              {
+                "name": "투썸플레이스 광주계림그랜드센트럴점",
+                "cuisine": "카페",
+                "feature": "커피 · 혼카 좋은",
+                "distance": "도보 4분 (카카오) / 도보 4분 (네이버)",
+                "price": "",
+                "id": "20261221-D-혼밥-4",
+                "verified": true
+              },
+              {
+                "name": "한국별관 본점",
+                "cuisine": "한식",
+                "feature": "",
+                "price": "보통",
+                "distance": "도보 5분 (카카오) / 도보 4분 (네이버)",
+                "id": "20261221-D-혼밥-5",
+                "verified": true
+              }
+            ],
+            "와인": [
+              {
+                "name": "식목일바틀",
+                "cuisine": "술집",
+                "feature": "와인 · 분위기 좋은",
+                "distance": "도보 8분 (카카오) / 도보 8분 (네이버)",
+                "price": "",
+                "id": "20261221-D-와인-1",
+                "verified": true
+              },
+              {
+                "name": "메종조이초이",
+                "cuisine": "양식",
+                "feature": "와인 페어링 · 고급",
+                "distance": "도보 7분 (카카오) / 도보 6분 (네이버)",
+                "price": "",
+                "id": "20261221-D-와인-2",
+                "verified": true
+              },
+              {
+                "name": "자연산회포장마차",
+                "cuisine": "한식",
+                "feature": "회 · 소주/맥주",
+                "distance": "도보 4분 (카카오) / 도보 4분 (네이버)",
+                "price": "",
+                "id": "20261221-D-와인-3",
+                "verified": true
+              },
+              {
+                "name": "유명회관",
+                "cuisine": "한식",
+                "feature": "",
+                "price": "보통",
+                "distance": "도보 5분 (카카오) / 도보 5분 (네이버)",
+                "id": "20261221-D-와인-4",
+                "verified": true
+              },
+              {
+                "name": "연탄불고기&닭발",
+                "cuisine": "한식",
+                "feature": "",
+                "price": "보통",
+                "distance": "도보 6분 (카카오)",
+                "id": "20261221-D-와인-5",
+                "verified": true
+              }
+            ],
+            "임원": [
+              {
+                "name": "진도회관",
+                "cuisine": "한식",
+                "feature": "고급 회 코스 · 접대",
+                "distance": "도보 4분 (카카오) / 도보 4분 (네이버)",
+                "price": "",
+                "id": "20261221-D-임원-1",
+                "verified": true
+              },
+              {
+                "name": "미미원",
+                "cuisine": "한정식",
+                "feature": "정갈한 한정식 · 임원",
+                "distance": "차로 4분 · 약 1.5km (카카오) / 차로 4분 · 약 1.5km (네이버)",
+                "price": "",
+                "id": "20261221-D-임원-2",
+                "verified": true
+              },
+              {
+                "name": "북동가든",
+                "cuisine": "한식",
+                "feature": "한정식 · 프라이빗",
+                "distance": "도보 5분 (카카오) / 도보 5분 (네이버)",
+                "price": "",
+                "id": "20261221-D-임원-3",
+                "verified": true
+              },
+              {
+                "name": "금수식당",
+                "cuisine": "한식",
+                "feature": "고급 반찬 · 접대 OK",
+                "distance": "도보 10분 (카카오) / 도보 10분 (네이버)",
+                "price": "",
+                "id": "20261221-D-임원-4",
+                "verified": true
+              },
+              {
+                "name": "만복식당",
+                "cuisine": "한식",
+                "feature": "",
+                "price": "보통",
+                "distance": "도보 6분 (카카오) / 도보 6분 (네이버)",
+                "id": "20261221-D-임원-5",
+                "verified": true
+              }
+            ]
+          }
+        },
+        "술집": {
+          "restaurants": [
+            {
+              "name": "야키토리 도요",
+              "cuisine": "이자카야·야키토리",
+              "feature": "원시구이 꼬치, 신선한 소재, 다다미 감성",
+              "price": "보통",
+              "distance": "차로 4분 · 약 1.3km (카카오) / 차로 4분 · 약 1.3km (네이버)",
+              "id": "20261221-B-1",
+              "verified": true
+            },
+            {
+              "name": "홍빈당",
+              "cuisine": "술집·요리주점",
+              "feature": "가라아게 튀김, 넓은 테라스, 붉은 감성 인테리어",
+              "price": "보통",
+              "distance": "차로 3분 · 약 1.1km (네이버)",
+              "id": "20261221-B-2",
+              "verified": true
+            },
+            {
+              "name": "관지리",
+              "cuisine": "술집·나베",
+              "feature": "주식회 나베, 한옥 감성, 데이트 명소",
+              "price": "보통",
+              "distance": "차로 164분 · 약 57.5km (카카오) / 차로 4분 · 약 1.2km (네이버)",
+              "id": "20261221-B-3",
+              "verified": true
+            },
+            {
+              "name": "온전한실내",
+              "cuisine": "술집·한식주점",
+              "feature": "다양한 주류, 쾌적한 실내, 편안한 분위기",
+              "price": "보통",
+              "distance": "차로 3분 · 약 1.2km (카카오) / 차로 3분 · 약 1.2km (네이버)",
+              "id": "20261221-B-4",
+              "verified": true
+            },
+            {
+              "name": "홋코리 광주",
+              "cuisine": "호프·야키토리",
+              "feature": "가성비 꼬치, 하이볼, 도쿄 뒷골목 감성",
+              "price": "저렴",
+              "distance": "차로 3분 · 약 1.1km (카카오) / 차로 3분 · 약 1.1km (네이버)",
+              "id": "20261221-B-5",
+              "verified": true
+            }
+          ],
+          "extras": [
+            {
+              "name": "퀴비",
+              "cuisine": "와인바·이탈리안",
+              "feature": "뇨끼, 소믈리에 추천 와인, 세련된 공간",
+              "price": "비쌈",
+              "distance": "차로 3분 · 약 1.1km (카카오) / 차로 3분 · 약 1.1km (네이버)",
+              "tag": "검색유명",
+              "id": "20261221-B-x2",
+              "verified": true
+            }
+          ]
+        }
+      }
+    },
+    {
       "date": "2026-12-18",
       "comment": "쌀쌀한 오전이 지나고 오후부터 흐려질 예정인 날씨, JB금융의 미래 기술 전략이 긍정적으로 전개되는 만큼 든든하면서도 여유있는 점심 자리를 추천합니다.",
       "message": "오늘은 아침 기온이 영하 근처로 떨어져 있으니 따뜻한 국밥이나 한정식으로 몸을 녹이시기 바랍니다. 시골국밥이나 무등한정식을 추천드리며, 최근 본사가 GIST와 금융·AI 인재 양성을 위한 산학협력을 체결한 만큼 미래 금융 기술 발전을 함께 응원하시기 바랍니다. 편한 점심시간 되시길 바랍니다.",
