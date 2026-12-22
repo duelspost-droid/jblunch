@@ -1,6 +1,615 @@
 {
   "recommendations": [
     {
+      "date": "2026-12-22",
+      "comment": "쌀쌀한 겨울날씨, 주가 약세 속 따뜻한 국물과 든든한 한끼로 마음까지 녹여보세요.",
+      "message": "오늘은 영하에 가까운 추운 날씨이니 따뜻한 국물 요리로 몸을 녹이시기 바랍니다. 올데이우동의 담백한 우동이나 두배곱창의 부대찌개를 추천드리며, JB금융그룹의 계열사들이 AI 혁신과 금융 지원 사업으로 좋은 성과를 거두고 있으니 함께 응원하는 마음으로 활기찬 오후 보내시기 바랍니다.",
+      "weather": "부분적으로 흐림 2°C (최저 -1° / 최고 8°)",
+      "news": [
+        {
+          "title": "[금융권 이모저모]한국산업은행, 생성형 AI 업무혁신 과제 3건 대상 선정...",
+          "link": "https://www.businessplus.kr/news/articleView.html?idxno=121845",
+          "focus": true
+        },
+        {
+          "title": "전북은행, 외국인 금융 지원 브라보 코리아!",
+          "link": "http://www.jjn.co.kr/news/articleView.html?idxno=1060723",
+          "focus": true
+        },
+        {
+          "title": "[THE CEO] 김기홍 JB금융지주 회장",
+          "link": "http://www.the-biz.co.kr/news/articleView.html?idxno=732466",
+          "focus": false
+        }
+      ],
+      "restaurants": [
+        {
+          "name": "올데이우동 동명점",
+          "cuisine": "일식",
+          "feature": "신선한 재료의 정통 우동 · 따뜻한 국물",
+          "price": "보통",
+          "distance": "차로 4분 · 약 1.4km (네이버)",
+          "id": "20261222-1",
+          "verified": true
+        },
+        {
+          "name": "두배곱창 부대찌개",
+          "cuisine": "한식",
+          "feature": "광주은행 건너편 · 얼큰한 부대찌개와 뼈해장국",
+          "price": "보통",
+          "distance": "도보 2분 (네이버)",
+          "id": "20261222-2",
+          "verified": true
+        },
+        {
+          "name": "오감탄 본점",
+          "cuisine": "한식",
+          "feature": "정갈한 반찬 · 따뜻한 불고기한상 정식",
+          "price": "보통",
+          "distance": "거리 미확인",
+          "id": "20261222-3",
+          "verified": false
+        },
+        {
+          "name": "정희 동명점",
+          "cuisine": "한식/퓨전",
+          "feature": "따뜻한 집밥 · 육회김밥과 꼬막비빔밥",
+          "price": "보통",
+          "distance": "차로 4분 · 약 1.2km (네이버)",
+          "id": "20261222-4",
+          "verified": true
+        },
+        {
+          "name": "목하식당",
+          "cuisine": "일식",
+          "feature": "감성 있는 분위기 · 정갈한 일식 정식",
+          "price": "보통",
+          "distance": "차로 3분 · 약 1.0km (네이버)",
+          "id": "20261222-5",
+          "verified": true
+        }
+      ],
+      "extras": [
+        {
+          "name": "ACC회참치",
+          "cuisine": "일식/회",
+          "feature": "신선한 회·참치 · 고급스러운 분위기",
+          "price": "비쌈",
+          "distance": "도보 13분 (네이버)",
+          "tag": "검색유명",
+          "id": "20261222-x2",
+          "verified": true
+        },
+        {
+          "name": "구룡포 과메기",
+          "cuisine": "해산물",
+          "feature": "정통 과메기 · 겨울 별미 · 최근 산수동 오픈",
+          "price": "보통",
+          "distance": "차로 5분 · 약 1.8km (네이버)",
+          "tag": "신규맛집",
+          "id": "20261222-x3",
+          "verified": true
+        }
+      ],
+      "by_condition": {
+        "해장 필요": [
+          {
+            "name": "두배곱창 부대찌개",
+            "cuisine": "한식",
+            "feature": "뼈해장국 전문 · 시원한 국물",
+            "price": "보통",
+            "distance": "도보 2분 (네이버)",
+            "id": "20261222-해장-1",
+            "verified": true
+          },
+          {
+            "name": "목하식당",
+            "cuisine": "일식",
+            "feature": "정갈한 국물요리 · 담백한 맛",
+            "price": "보통",
+            "distance": "차로 3분 · 약 1.0km (네이버)",
+            "id": "20261222-해장-2",
+            "verified": true
+          },
+          {
+            "name": "정희 동명점",
+            "cuisine": "한식",
+            "feature": "따뜻한 집밥 · 든든한 정식",
+            "price": "보통",
+            "distance": "차로 4분 · 약 1.2km (네이버)",
+            "id": "20261222-해장-3",
+            "verified": true
+          },
+          {
+            "name": "올데이우동 동명점",
+            "cuisine": "일식",
+            "feature": "부드러운 우동 · 맑은 국물",
+            "price": "보통",
+            "distance": "차로 4분 · 약 1.4km (네이버)",
+            "id": "20261222-해장-4",
+            "verified": true
+          },
+          {
+            "name": "화궁방마라탕 첨단본점",
+            "cuisine": "중식",
+            "feature": "개운한 마라국물 · 중독성",
+            "price": "저렴",
+            "distance": "거리 미확인",
+            "id": "20261222-해장-5",
+            "verified": false
+          }
+        ],
+        "매콤하게": [
+          {
+            "name": "화궁방마라탕 첨단본점",
+            "cuisine": "중식",
+            "feature": "진한 마라 국물 · 중독성",
+            "price": "저렴",
+            "distance": "거리 미확인",
+            "id": "20261222-매콤-1",
+            "verified": false
+          },
+          {
+            "name": "엄마네 돼지찌개",
+            "cuisine": "한식",
+            "feature": "청양고추 풍부 · 얼큰한 돼지찌개",
+            "price": "저렴",
+            "distance": "차로 4분 · 약 1.3km (네이버)",
+            "id": "20261222-매콤-2",
+            "verified": true
+          },
+          {
+            "name": "오감탄 본점",
+            "cuisine": "한식",
+            "feature": "따뜻한 국물 · 집밥 감성",
+            "price": "보통",
+            "distance": "거리 미확인",
+            "id": "20261222-매콤-3",
+            "verified": false
+          }
+        ],
+        "가볍게": [
+          {
+            "name": "소코아 동명본점",
+            "cuisine": "양식",
+            "feature": "부드러운 카레 · 맑은 맛",
+            "price": "보통",
+            "distance": "차로 3분 · 약 1.1km (네이버)",
+            "id": "20261222-가볍-1",
+            "verified": true
+          },
+          {
+            "name": "본투비버거 동명본점",
+            "cuisine": "양식",
+            "feature": "신선한 버거 · 혼밥 가능",
+            "price": "보통",
+            "distance": "차로 3분 · 약 1.1km (네이버)",
+            "id": "20261222-가볍-2",
+            "verified": true
+          }
+        ],
+        "든든하게": [
+          {
+            "name": "엄마네 돼지찌개",
+            "cuisine": "한식",
+            "feature": "한 그릇 배부름 · 가성비",
+            "price": "저렴",
+            "distance": "차로 4분 · 약 1.3km (네이버)",
+            "id": "20261222-든든-1",
+            "verified": true
+          }
+        ],
+        "일식": [
+          {
+            "name": "ACC회참치",
+            "cuisine": "일식",
+            "feature": "신선한 회 · 고급 분위기",
+            "price": "비쌈",
+            "distance": "도보 13분 (네이버)",
+            "id": "20261222-일식-1",
+            "verified": true
+          },
+          {
+            "name": "백식",
+            "cuisine": "일식",
+            "feature": "독창적 메뉴 · 신선 재료",
+            "price": "보통",
+            "distance": "차로 4분 · 약 1.2km (네이버)",
+            "id": "20261222-일식-2",
+            "verified": true
+          },
+          {
+            "name": "소코아 동명본점",
+            "cuisine": "양식/일식카레",
+            "feature": "부드러운 카레 · 가볍게",
+            "price": "보통",
+            "distance": "차로 3분 · 약 1.1km (네이버)",
+            "id": "20261222-일식-3",
+            "verified": true
+          }
+        ],
+        "한식": [
+          {
+            "name": "무등돈 동명점",
+            "cuisine": "한식",
+            "feature": "고품격 돼지고기 · 한식",
+            "price": "보통",
+            "distance": "차로 3분 · 약 1.1km (네이버)",
+            "id": "20261222-한식-1",
+            "verified": true
+          }
+        ],
+        "고기": [
+          {
+            "name": "무등돈 동명점",
+            "cuisine": "한식",
+            "feature": "고품격 돼지고기 · 국내산",
+            "price": "보통",
+            "distance": "차로 3분 · 약 1.1km (네이버)",
+            "id": "20261222-고기-1",
+            "verified": true
+          },
+          {
+            "name": "본투비버거 동명본점",
+            "cuisine": "양식",
+            "feature": "수제 버거 · 신선한 패티",
+            "price": "보통",
+            "distance": "차로 3분 · 약 1.1km (네이버)",
+            "id": "20261222-고기-2",
+            "verified": true
+          },
+          {
+            "name": "마초스테이크 광주동명점",
+            "cuisine": "양식",
+            "feature": "육즙가득 스테이크 · 특별함",
+            "price": "비쌈",
+            "distance": "차로 4분 · 약 1.5km (네이버)",
+            "id": "20261222-고기-3",
+            "verified": true
+          }
+        ],
+        "혼밥": [],
+        "와인": [
+          {
+            "name": "ACC회참치",
+            "cuisine": "일식",
+            "feature": "고급 분위기 · 와인",
+            "price": "비쌈",
+            "distance": "도보 13분 (네이버)",
+            "id": "20261222-와인-1",
+            "verified": true
+          },
+          {
+            "name": "마초스테이크 광주동명점",
+            "cuisine": "양식",
+            "feature": "스테이크 · 와인 페어링",
+            "price": "비쌈",
+            "distance": "차로 4분 · 약 1.5km (네이버)",
+            "id": "20261222-와인-2",
+            "verified": true
+          },
+          {
+            "name": "피스풀하우스",
+            "cuisine": "양식",
+            "feature": "감성있는 · 와인",
+            "price": "보통",
+            "distance": "차로 3분 · 약 1.2km (네이버)",
+            "id": "20261222-와인-3",
+            "verified": true
+          }
+        ],
+        "임원": []
+      },
+      "meals": {
+        "저녁": {
+          "restaurants": [
+            {
+              "name": "올데이우동 동명점",
+              "cuisine": "일식",
+              "feature": "신선한 우동과 오마카세 · 깔끔한 국물",
+              "price": "보통",
+              "distance": "차로 4분 · 약 1.4km (네이버)",
+              "id": "20261222-D-1",
+              "verified": true
+            },
+            {
+              "name": "두배곱창 부대찌개",
+              "cuisine": "한식",
+              "feature": "광주은행 맞은편 · 깊은 국물맛 · 해장국",
+              "price": "저렴",
+              "distance": "도보 2분 (네이버)",
+              "id": "20261222-D-2",
+              "verified": true
+            },
+            {
+              "name": "목하식당",
+              "cuisine": "일식",
+              "feature": "감성적 분위기 · 정갈한 일식 · 파스타",
+              "price": "보통",
+              "distance": "차로 3분 · 약 1.0km (네이버)",
+              "id": "20261222-D-3",
+              "verified": true
+            },
+            {
+              "name": "마한지",
+              "cuisine": "한식",
+              "feature": "고급 한식 · 회식·모임 최적 · 조용한 분위기",
+              "price": "비쌈",
+              "distance": "차로 3분 · 약 1.1km (네이버)",
+              "id": "20261222-D-4",
+              "verified": true
+            },
+            {
+              "name": "솔밭솥밥",
+              "cuisine": "한식",
+              "feature": "건강한 솥밥 · 나물 풍성 · 편안한 맛",
+              "price": "보통",
+              "distance": "차로 3분 · 약 1.0km (네이버)",
+              "id": "20261222-D-5",
+              "verified": true
+            }
+          ],
+          "extras": [
+            {
+              "name": "베비에르 문화전당점",
+              "cuisine": "양식",
+              "feature": "모던 인테리어 · 트러플 크림 파스타 · SNS명소",
+              "price": "비쌈",
+              "distance": "차로 3분 · 약 1.1km (네이버)",
+              "tag": "근처유명",
+              "id": "20261222-D-x1",
+              "verified": true
+            },
+            {
+              "name": "ACC회참치",
+              "cuisine": "일식",
+              "feature": "고급 호텔식 회참치 · 접대용 · ACC디자인호텔",
+              "price": "비쌈",
+              "distance": "도보 13분 (네이버)",
+              "tag": "검색유명",
+              "id": "20261222-D-x2",
+              "verified": true
+            },
+            {
+              "name": "구룡포 과메기",
+              "cuisine": "한식",
+              "feature": "신상 맛집 · 정통 과메기 · 겨울별미",
+              "price": "보통",
+              "distance": "차로 5분 · 약 1.8km (네이버)",
+              "tag": "신규맛집",
+              "id": "20261222-D-x3",
+              "verified": true
+            }
+          ],
+          "by_condition": {
+            "해장 필요": [
+              {
+                "name": "두배곱창 부대찌개",
+                "feature": "뼈해장국 · 얼큰한 국물",
+                "cuisine": "",
+                "price": "",
+                "distance": "도보 2분 (네이버)",
+                "id": "20261222-D-해장-1",
+                "verified": true
+              },
+              {
+                "name": "마한지",
+                "feature": "한우 국물 요리",
+                "cuisine": "",
+                "price": "",
+                "distance": "차로 3분 · 약 1.1km (네이버)",
+                "id": "20261222-D-해장-2",
+                "verified": true
+              },
+              {
+                "name": "솔밭솥밥",
+                "feature": "따뜻한 한상 · 무침류",
+                "cuisine": "",
+                "price": "",
+                "distance": "차로 3분 · 약 1.0km (네이버)",
+                "id": "20261222-D-해장-3",
+                "verified": true
+              },
+              {
+                "name": "화궁방마라탕 첨단본점",
+                "cuisine": "중식당",
+                "feature": "",
+                "price": "보통",
+                "distance": "거리 미확인",
+                "id": "20261222-D-해장-4",
+                "verified": false
+              },
+              {
+                "name": "올데이우동 동명점",
+                "cuisine": "일식",
+                "feature": "",
+                "price": "보통",
+                "distance": "차로 4분 · 약 1.4km (네이버)",
+                "id": "20261222-D-해장-5",
+                "verified": true
+              }
+            ],
+            "매콤하게": [
+              {
+                "name": "화궁방마라탕 첨단본점",
+                "feature": "마라탕 본연의 맛",
+                "cuisine": "",
+                "price": "",
+                "distance": "거리 미확인",
+                "id": "20261222-D-매콤-1",
+                "verified": false
+              },
+              {
+                "name": "엄마네 돼지찌개",
+                "feature": "청양고추 얼큰한 맛",
+                "cuisine": "",
+                "price": "",
+                "distance": "차로 4분 · 약 1.3km (네이버)",
+                "id": "20261222-D-매콤-2",
+                "verified": true
+              }
+            ],
+            "가볍게": [
+              {
+                "name": "소코아 동명본점",
+                "feature": "부드러운 카레",
+                "cuisine": "",
+                "price": "",
+                "distance": "차로 3분 · 약 1.1km (네이버)",
+                "id": "20261222-D-가볍-1",
+                "verified": true
+              },
+              {
+                "name": "목하식당",
+                "feature": "깔끔한 일식 플레이팅",
+                "cuisine": "",
+                "price": "",
+                "distance": "차로 3분 · 약 1.0km (네이버)",
+                "id": "20261222-D-가볍-2",
+                "verified": true
+              }
+            ],
+            "든든하게": [],
+            "일식": [
+              {
+                "name": "소코아 동명본점",
+                "feature": "깊은 카레 맛",
+                "cuisine": "",
+                "price": "",
+                "distance": "차로 3분 · 약 1.1km (네이버)",
+                "id": "20261222-D-일식-1",
+                "verified": true
+              },
+              {
+                "name": "ACC회참치",
+                "feature": "고급 회참치",
+                "cuisine": "",
+                "price": "",
+                "distance": "도보 13분 (네이버)",
+                "id": "20261222-D-일식-2",
+                "verified": true
+              }
+            ],
+            "한식": [
+              {
+                "name": "구룡포 과메기",
+                "feature": "정통 겨울 별미",
+                "cuisine": "",
+                "price": "",
+                "distance": "차로 5분 · 약 1.8km (네이버)",
+                "id": "20261222-D-한식-1",
+                "verified": true
+              }
+            ],
+            "고기": [],
+            "혼밥": [],
+            "와인": [
+              {
+                "name": "베비에르 문화전당점",
+                "feature": "양식 · 와인 페어링",
+                "cuisine": "",
+                "price": "",
+                "distance": "차로 3분 · 약 1.1km (네이버)",
+                "id": "20261222-D-와인-1",
+                "verified": true
+              }
+            ],
+            "임원": [
+              {
+                "name": "ACC회참치",
+                "feature": "호텔식 고급스러운",
+                "cuisine": "",
+                "price": "",
+                "distance": "도보 13분 (네이버)",
+                "id": "20261222-D-임원-1",
+                "verified": true
+              },
+              {
+                "name": "베비에르 문화전당점",
+                "feature": "세련된 양식 문화전당",
+                "cuisine": "",
+                "price": "",
+                "distance": "차로 3분 · 약 1.1km (네이버)",
+                "id": "20261222-D-임원-2",
+                "verified": true
+              }
+            ]
+          }
+        },
+        "술집": {
+          "restaurants": [
+            {
+              "name": "공명 금남점",
+              "cuisine": "이자카야",
+              "feature": "알코올 풍미 살린 창작 이자카야 요리, 신선한 해산물 중심",
+              "price": "보통",
+              "distance": "차로 3분 · 약 0.9km (네이버)",
+              "id": "20261222-B-1",
+              "verified": true
+            },
+            {
+              "name": "오메",
+              "cuisine": "이자카야",
+              "feature": "일식 감성의 정통 이자카야, 다양한 꼬치와 한 접시 요리",
+              "price": "보통",
+              "distance": "차로 4분 · 약 1.3km (네이버)",
+              "id": "20261222-B-2",
+              "verified": true
+            },
+            {
+              "name": "육값어치",
+              "cuisine": "요리주점",
+              "feature": "고기 기반 아테, 소주·맥주 페어링에 최적화된 메뉴",
+              "price": "보통",
+              "distance": "차로 4분 · 약 1.3km (네이버)",
+              "id": "20261222-B-3",
+              "verified": true
+            },
+            {
+              "name": "타코초",
+              "cuisine": "이자카야",
+              "feature": "스타일리시한 분위기, 창작 이자카야 요리와 멋진 음악",
+              "price": "보통",
+              "distance": "도보 13분 (네이버)",
+              "id": "20261222-B-4",
+              "verified": true
+            },
+            {
+              "name": "비원라운지",
+              "cuisine": "칵테일바/위스키바",
+              "feature": "아지트 감성의 로우라이트 바, 위스키·칵테일 전문",
+              "price": "보통",
+              "distance": "차로 3분 · 약 1.1km (네이버)",
+              "id": "20261222-B-5",
+              "verified": true
+            }
+          ],
+          "extras": [
+            {
+              "name": "사랑과평화 광주동명동",
+              "cuisine": "술집/이자카야",
+              "feature": "깔끔한 분위기의 동명동 단골 술집, 가성비 좋은 안주",
+              "price": "저렴",
+              "distance": "차로 5분 · 약 1.6km (네이버)",
+              "tag": "근처유명",
+              "id": "20261222-B-x1",
+              "verified": true
+            },
+            {
+              "name": "산등무 광주동명동",
+              "cuisine": "낙지볶음/이자카야",
+              "feature": "가성비 최고 평점, 낙지볶음과 각종 술 요리 전문",
+              "price": "보통",
+              "distance": "차로 3분 · 약 1.1km (네이버)",
+              "tag": "검색유명",
+              "id": "20261222-B-x2",
+              "verified": true
+            }
+          ]
+        }
+      }
+    },
+    {
       "date": "2026-12-21",
       "comment": "추운 겨울 아침 하늘이 흐려도, 따뜻한 국물로 하루를 시작하고 금융 혁신의 움직임처럼 활기찬 오후를 맞이해보세요.",
       "message": "오늘은 영하의 날씨가 계속되겠으니, 따뜻한 국물 요리인 새반도정의 소고기국밥이나 진식당의 매운탕을 추천드립니다. 한편 당사 그룹에서는 디지털 금융 혁신과 보안 인력 확충에 적극 나서고 있으니, 임직원 여러분의 많은 관심과 참여를 부탁드립니다.",

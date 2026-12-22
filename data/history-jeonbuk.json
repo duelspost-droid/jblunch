@@ -1,6 +1,995 @@
 {
   "recommendations": [
     {
+      "date": "2026-12-22",
+      "comment": "쌀쌀한 겨울 날씨, 주가 약보합 흐름이라 따뜻한 국물과 함께 위로가 되는 한 끼가 어울릴 듯합니다.",
+      "message": "오늘은 영하의 날씨로 쌀쌀하니 따뜻한 국물 요리를 추천드립니다. 멘야케이 금암본점의 라면이나 부대찌개대사관 전주전북대점의 푸짐한 국물 요리로 추위를 녹여내시기 바랍니다. 이번 주 그룹 소식으로 한국산업은행의 생성형 AI 업무혁신이 선정되었으니, 혁신의 흐름 속에서 활기찬 한 끼 되시길 바랍니다. 🍜",
+      "weather": "부분적으로 흐림 1°C (최저 -0° / 최고 7°)",
+      "news": [
+        {
+          "title": "[금융권 이모저모]한국산업은행, 생성형 AI 업무혁신 과제 3건 대상 선정...",
+          "link": "https://www.businessplus.kr/news/articleView.html?idxno=121845",
+          "focus": true
+        },
+        {
+          "title": "전북은행, 외국인 금융 지원 브라보 코리아!",
+          "link": "http://www.jjn.co.kr/news/articleView.html?idxno=1060723",
+          "focus": true
+        },
+        {
+          "title": "[THE CEO] 김기홍 JB금융지주 회장",
+          "link": "http://www.the-biz.co.kr/news/articleView.html?idxno=732466",
+          "focus": false
+        }
+      ],
+      "restaurants": [
+        {
+          "name": "멘야케이 금암본점",
+          "cuisine": "일본식라면",
+          "feature": "진한 국물에 쫄깃한 면 · 따뜻함이 필요한 날",
+          "price": "보통",
+          "distance": "도보 5분 (네이버)",
+          "id": "20261222-1",
+          "verified": true
+        },
+        {
+          "name": "코츠모",
+          "cuisine": "요리주점",
+          "feature": "소품으로 즐기는 따뜻한 요리 · 가볍고 편함",
+          "price": "보통",
+          "distance": "도보 7분 (네이버)",
+          "id": "20261222-2",
+          "verified": true
+        },
+        {
+          "name": "통집",
+          "cuisine": "한식",
+          "feature": "정성스러운 한 끼 · 든든한 국물 메뉴",
+          "price": "보통",
+          "distance": "도보 8분 (네이버)",
+          "id": "20261222-3",
+          "verified": true
+        },
+        {
+          "name": "상무초밥 전주송천점",
+          "cuisine": "초밥·롤",
+          "feature": "신선한 해산물 · 겨울에도 가볍게",
+          "price": "보통",
+          "distance": "차로 9분 · 약 3.1km (네이버)",
+          "id": "20261222-4",
+          "verified": true
+        },
+        {
+          "name": "부대찌개대사관 전주전북대점",
+          "cuisine": "부대찌개·전골",
+          "feature": "알싸한 국물 · 직장 분위기 맞는 편안함",
+          "price": "저렴",
+          "distance": "도보 8분 (네이버)",
+          "id": "20261222-5",
+          "verified": true
+        }
+      ],
+      "extras": [
+        {
+          "name": "늘채움",
+          "cuisine": "한정식",
+          "feature": "지역 식재료 한정식 · 격식 있고 조용함",
+          "price": "비쌈",
+          "distance": "차로 4분 · 약 1.2km (네이버)",
+          "tag": "근처유명",
+          "id": "20261222-x1",
+          "verified": true
+        },
+        {
+          "name": "고궁 전주본점",
+          "cuisine": "비빔밥",
+          "feature": "전주 비빔밥의 정석 · 현지인 최고 평가",
+          "price": "보통",
+          "distance": "차로 5분 · 약 1.6km (네이버)",
+          "tag": "검색유명",
+          "id": "20261222-x2",
+          "verified": true
+        },
+        {
+          "name": "진안로컬푸드 전주호성점",
+          "cuisine": "한우·명품관",
+          "feature": "신규 오픈 한우 명품관 · 프리미엄 한우",
+          "price": "비쌈",
+          "distance": "차로 10분 · 약 3.4km (네이버)",
+          "tag": "신규맛집",
+          "id": "20261222-x3",
+          "verified": true
+        }
+      ],
+      "by_condition": {
+        "해장 필요": [
+          {
+            "name": "부대찌개대사관 전주전북대점",
+            "feature": "알싸한 국물로 속풀이",
+            "cuisine": "",
+            "price": "",
+            "distance": "도보 8분 (네이버)",
+            "id": "20261222-해장-1",
+            "verified": true
+          },
+          {
+            "name": "족보설렁탕",
+            "feature": "깊고 진한 국물 국밥",
+            "cuisine": "",
+            "price": "",
+            "distance": "차로 4분 · 약 1.5km (네이버)",
+            "id": "20261222-해장-2",
+            "verified": true
+          },
+          {
+            "name": "멘야케이 금암본점",
+            "feature": "라면국물로 따뜻하게",
+            "cuisine": "",
+            "price": "",
+            "distance": "도보 5분 (네이버)",
+            "id": "20261222-해장-3",
+            "verified": true
+          },
+          {
+            "name": "도야짬뽕",
+            "feature": "얼큰한 국수 국물",
+            "cuisine": "",
+            "price": "",
+            "distance": "도보 9분 (네이버)",
+            "id": "20261222-해장-4",
+            "verified": true
+          },
+          {
+            "name": "두거리우신탕 본점",
+            "feature": "우신탕 깊은 국물맛",
+            "cuisine": "",
+            "price": "",
+            "distance": "차로 10분 · 약 3.4km (네이버)",
+            "id": "20261222-해장-5",
+            "verified": true
+          }
+        ],
+        "매콤하게": [
+          {
+            "name": "도야짬뽕",
+            "feature": "매운 국물 중식당",
+            "cuisine": "",
+            "price": "",
+            "distance": "도보 9분 (네이버)",
+            "id": "20261222-매콤-1",
+            "verified": true
+          },
+          {
+            "name": "어은골 쌍다리회관",
+            "feature": "양념족발 매콤한 맛",
+            "cuisine": "",
+            "price": "",
+            "distance": "차로 5분 · 약 1.8km (네이버)",
+            "id": "20261222-매콤-2",
+            "verified": true
+          },
+          {
+            "name": "불난쭈꾸미삼겹살",
+            "feature": "쭈꾸미 매운 반찬",
+            "cuisine": "",
+            "price": "",
+            "distance": "거리 미확인",
+            "id": "20261222-매콤-3",
+            "verified": false
+          },
+          {
+            "name": "고깃리88번지 전주덕진점",
+            "feature": "초벌 고기 쌈장 맛",
+            "cuisine": "",
+            "price": "",
+            "distance": "차로 5분 · 약 1.9km (네이버)",
+            "id": "20261222-매콤-4",
+            "verified": true
+          },
+          {
+            "name": "만만 전북대점",
+            "cuisine": "요리주점",
+            "feature": "",
+            "price": "보통",
+            "distance": "도보 7분 (네이버)",
+            "id": "20261222-매콤-5",
+            "verified": true
+          }
+        ],
+        "가볍게": [
+          {
+            "name": "코츠모",
+            "feature": "소품 요리 아늑함",
+            "cuisine": "",
+            "price": "",
+            "distance": "도보 7분 (네이버)",
+            "id": "20261222-가볍-1",
+            "verified": true
+          },
+          {
+            "name": "상무초밥",
+            "feature": "신선한 초밥·롤",
+            "cuisine": "",
+            "price": "",
+            "distance": "차로 9분 · 약 3.1km (네이버)",
+            "id": "20261222-가볍-2",
+            "verified": true
+          },
+          {
+            "name": "치히로 전북대점",
+            "feature": "담백한 일식",
+            "cuisine": "",
+            "price": "",
+            "distance": "도보 8분 (네이버)",
+            "id": "20261222-가볍-3",
+            "verified": true
+          },
+          {
+            "name": "금암소바",
+            "feature": "메밀향 소바·냉면",
+            "cuisine": "",
+            "price": "",
+            "distance": "도보 4분 (네이버)",
+            "id": "20261222-가볍-4",
+            "verified": true
+          },
+          {
+            "name": "백소정 전북대점",
+            "cuisine": "돈가스",
+            "feature": "",
+            "price": "보통",
+            "distance": "도보 8분 (네이버)",
+            "id": "20261222-가볍-5",
+            "verified": true
+          }
+        ],
+        "든든하게": [
+          {
+            "name": "통집",
+            "feature": "푸짐한 한식 정식",
+            "cuisine": "",
+            "price": "",
+            "distance": "도보 8분 (네이버)",
+            "id": "20261222-든든-1",
+            "verified": true
+          },
+          {
+            "name": "어은골 쌍다리회관",
+            "feature": "백반·찌개 든든함",
+            "cuisine": "",
+            "price": "",
+            "distance": "차로 5분 · 약 1.8km (네이버)",
+            "id": "20261222-든든-2",
+            "verified": true
+          },
+          {
+            "name": "경성금돼지 전주본점",
+            "feature": "고기 푸짐한 구이",
+            "cuisine": "",
+            "price": "",
+            "distance": "차로 8분 · 약 2.8km (네이버)",
+            "id": "20261222-든든-3",
+            "verified": true
+          },
+          {
+            "name": "완산벌연탄집",
+            "feature": "돼지고기 초벌 넉넉함",
+            "cuisine": "",
+            "price": "",
+            "distance": "차로 8분 · 약 2.7km (네이버)",
+            "id": "20261222-든든-4",
+            "verified": true
+          },
+          {
+            "name": "들턱",
+            "cuisine": "요리주점",
+            "feature": "",
+            "price": "보통",
+            "distance": "도보 8분 (네이버)",
+            "id": "20261222-든든-5",
+            "verified": true
+          }
+        ],
+        "일식": [
+          {
+            "name": "상무초밥",
+            "feature": "신선한 초밥·롤",
+            "cuisine": "",
+            "price": "",
+            "distance": "차로 9분 · 약 3.1km (네이버)",
+            "id": "20261222-일식-1",
+            "verified": true
+          },
+          {
+            "name": "치히로 전북대점",
+            "feature": "정성스러운 일식",
+            "cuisine": "",
+            "price": "",
+            "distance": "도보 8분 (네이버)",
+            "id": "20261222-일식-2",
+            "verified": true
+          },
+          {
+            "name": "스시아시타 송천",
+            "feature": "신선도 높은 초밥",
+            "cuisine": "",
+            "price": "",
+            "distance": "차로 10분 · 약 3.4km (네이버)",
+            "id": "20261222-일식-3",
+            "verified": true
+          },
+          {
+            "name": "백소정 전북대점",
+            "feature": "담백한 돈가스",
+            "cuisine": "",
+            "price": "",
+            "distance": "도보 8분 (네이버)",
+            "id": "20261222-일식-4",
+            "verified": true
+          },
+          {
+            "name": "도야짬뽕 전북대점",
+            "cuisine": "중식당",
+            "feature": "",
+            "price": "보통",
+            "distance": "도보 9분 (네이버)",
+            "id": "20261222-일식-5",
+            "verified": true
+          }
+        ],
+        "한식": [
+          {
+            "name": "경성금돼지 전주본점",
+            "feature": "한돈 고기 구이",
+            "cuisine": "",
+            "price": "",
+            "distance": "차로 8분 · 약 2.8km (네이버)",
+            "id": "20261222-한식-1",
+            "verified": true
+          },
+          {
+            "name": "한국관 본점",
+            "feature": "전주 비빔밥 정석",
+            "cuisine": "",
+            "price": "",
+            "distance": "도보 3분 (네이버)",
+            "id": "20261222-한식-2",
+            "verified": true
+          },
+          {
+            "name": "완산벌연탄집",
+            "feature": "연탄 초벌 돼지고기",
+            "cuisine": "",
+            "price": "",
+            "distance": "차로 8분 · 약 2.7km (네이버)",
+            "id": "20261222-한식-3",
+            "verified": true
+          },
+          {
+            "name": "평화와평화, 산책종점",
+            "cuisine": "카페",
+            "feature": "",
+            "price": "보통",
+            "distance": "차로 9분 · 약 3.0km (네이버)",
+            "id": "20261222-한식-4",
+            "verified": true
+          },
+          {
+            "name": "두루미밥상",
+            "cuisine": "한식",
+            "feature": "",
+            "price": "보통",
+            "distance": "차로 10분 · 약 3.5km (네이버)",
+            "id": "20261222-한식-5",
+            "verified": true
+          }
+        ],
+        "고기": [
+          {
+            "name": "고깃리88번지 전주덕진점",
+            "feature": "초벌 삼겹살 모둠",
+            "cuisine": "",
+            "price": "",
+            "distance": "차로 5분 · 약 1.9km (네이버)",
+            "id": "20261222-고기-1",
+            "verified": true
+          },
+          {
+            "name": "고궁 전주본점",
+            "feature": "한우로 만드는 비빔밥",
+            "cuisine": "",
+            "price": "",
+            "distance": "차로 5분 · 약 1.6km (네이버)",
+            "id": "20261222-고기-2",
+            "verified": true
+          },
+          {
+            "name": "진안로컬푸드 전주호성점",
+            "feature": "프리미엄 한우 요리",
+            "cuisine": "",
+            "price": "",
+            "distance": "차로 10분 · 약 3.4km (네이버)",
+            "id": "20261222-고기-3",
+            "verified": true
+          },
+          {
+            "name": "전라도음식이야기",
+            "cuisine": "한정식",
+            "feature": "",
+            "price": "보통",
+            "distance": "차로 11분 · 약 3.8km (네이버)",
+            "id": "20261222-고기-4",
+            "verified": true
+          },
+          {
+            "name": "기찻길옆오막살이 전주아중리본점",
+            "cuisine": "한식",
+            "feature": "",
+            "price": "보통",
+            "distance": "차로 12분 · 약 4.1km (네이버)",
+            "id": "20261222-고기-5",
+            "verified": true
+          }
+        ],
+        "혼밥": [
+          {
+            "name": "금암소바",
+            "feature": "혼밥 편한 국수",
+            "cuisine": "",
+            "price": "",
+            "distance": "도보 4분 (네이버)",
+            "id": "20261222-혼밥-1",
+            "verified": true
+          },
+          {
+            "name": "만만 전북대점",
+            "cuisine": "요리주점",
+            "feature": "",
+            "price": "보통",
+            "distance": "도보 7분 (네이버)",
+            "id": "20261222-혼밥-2",
+            "verified": true
+          },
+          {
+            "name": "들턱",
+            "cuisine": "요리주점",
+            "feature": "",
+            "price": "보통",
+            "distance": "도보 8분 (네이버)",
+            "id": "20261222-혼밥-3",
+            "verified": true
+          },
+          {
+            "name": "도야짬뽕 전북대점",
+            "cuisine": "중식당",
+            "feature": "",
+            "price": "보통",
+            "distance": "도보 9분 (네이버)",
+            "id": "20261222-혼밥-4",
+            "verified": true
+          },
+          {
+            "name": "평화와평화, 산책종점",
+            "cuisine": "카페",
+            "feature": "",
+            "price": "보통",
+            "distance": "차로 9분 · 약 3.0km (네이버)",
+            "id": "20261222-혼밥-5",
+            "verified": true
+          }
+        ],
+        "와인": [
+          {
+            "name": "늘채움",
+            "feature": "한정식과 와인 페어링",
+            "cuisine": "",
+            "price": "",
+            "distance": "차로 4분 · 약 1.2km (네이버)",
+            "id": "20261222-와인-1",
+            "verified": true
+          },
+          {
+            "name": "고궁 전주본점",
+            "feature": "고급스러운 분위기",
+            "cuisine": "",
+            "price": "",
+            "distance": "차로 5분 · 약 1.6km (네이버)",
+            "id": "20261222-와인-2",
+            "verified": true
+          },
+          {
+            "name": "진안로컬푸드 전주호성점",
+            "feature": "프리미엄 한우와 와인",
+            "cuisine": "",
+            "price": "",
+            "distance": "차로 10분 · 약 3.4km (네이버)",
+            "id": "20261222-와인-3",
+            "verified": true
+          },
+          {
+            "name": "상무초밥 전주송천점",
+            "cuisine": "초밥",
+            "feature": "",
+            "price": "보통",
+            "distance": "차로 9분 · 약 3.1km (네이버)",
+            "id": "20261222-와인-4",
+            "verified": true
+          },
+          {
+            "name": "두거리우신탕 본점",
+            "cuisine": "찌개",
+            "feature": "",
+            "price": "보통",
+            "distance": "차로 10분 · 약 3.4km (네이버)",
+            "id": "20261222-와인-5",
+            "verified": true
+          }
+        ],
+        "임원": [
+          {
+            "name": "늘채움",
+            "feature": "격식 있는 한정식 접대",
+            "cuisine": "",
+            "price": "",
+            "distance": "차로 4분 · 약 1.2km (네이버)",
+            "id": "20261222-임원-1",
+            "verified": true
+          },
+          {
+            "name": "스시아시타 송천",
+            "cuisine": "초밥",
+            "feature": "",
+            "price": "보통",
+            "distance": "차로 10분 · 약 3.4km (네이버)",
+            "id": "20261222-임원-2",
+            "verified": true
+          },
+          {
+            "name": "두루미밥상",
+            "cuisine": "한식",
+            "feature": "",
+            "price": "보통",
+            "distance": "차로 10분 · 약 3.5km (네이버)",
+            "id": "20261222-임원-3",
+            "verified": true
+          },
+          {
+            "name": "전라도음식이야기",
+            "cuisine": "한정식",
+            "feature": "",
+            "price": "보통",
+            "distance": "차로 11분 · 약 3.8km (네이버)",
+            "id": "20261222-임원-4",
+            "verified": true
+          },
+          {
+            "name": "기찻길옆오막살이 전주아중리본점",
+            "cuisine": "한식",
+            "feature": "",
+            "price": "보통",
+            "distance": "차로 12분 · 약 4.1km (네이버)",
+            "id": "20261222-임원-5",
+            "verified": true
+          }
+        ]
+      },
+      "meals": {
+        "저녁": {
+          "restaurants": [
+            {
+              "name": "도야짬뽕 전북대점",
+              "cuisine": "중식(짬뽕·탕면)",
+              "feature": "해산물 듬뿍 · 국물이 진하고 개운한 짬뽕",
+              "price": "보통",
+              "distance": "도보 9분 (네이버)",
+              "id": "20261222-D-1",
+              "verified": true
+            },
+            {
+              "name": "백소정 전북대점",
+              "cuisine": "일식(돈가스·항스)",
+              "feature": "식감 바삭한 돈가스 · 준비된 반찬 풍부",
+              "price": "보통",
+              "distance": "도보 8분 (네이버)",
+              "id": "20261222-D-2",
+              "verified": true
+            },
+            {
+              "name": "경성금돼지 전주본점",
+              "cuisine": "고기구이(돼지고기·삼겹살)",
+              "feature": "숯불 향 · 고기 질 좋은 돼지구이 맛집",
+              "price": "보통",
+              "distance": "차로 8분 · 약 2.8km (네이버)",
+              "id": "20261222-D-3",
+              "verified": true
+            },
+            {
+              "name": "두거리우신탕 본점",
+              "cuisine": "한식(찌개·전골·탕)",
+              "feature": "뜨끈한 국물 · 겨울 보양식 우신탕",
+              "price": "보통",
+              "distance": "차로 10분 · 약 3.4km (네이버)",
+              "id": "20261222-D-4",
+              "verified": true
+            },
+            {
+              "name": "전라도음식이야기",
+              "cuisine": "한식(한정식·정식)",
+              "feature": "전라도식 정갈함 · 계절 반찬 풍성",
+              "price": "비쌈",
+              "distance": "차로 11분 · 약 3.8km (네이버)",
+              "id": "20261222-D-5",
+              "verified": true
+            }
+          ],
+          "extras": [
+            {
+              "name": "경성금돼지 전주본점",
+              "cuisine": "고기구이",
+              "feature": "회식·모임 분위기 좋은 고급 돼지고기",
+              "price": "보통",
+              "distance": "차로 8분 · 약 2.8km (네이버)",
+              "tag": "근처유명",
+              "id": "20261222-D-x1",
+              "verified": true
+            },
+            {
+              "name": "샤브한상 전주혁신점",
+              "cuisine": "샤브샤브·전골(무한리필)",
+              "feature": "2026년 신규오픈 · 가족 모임 최적의 셰어링",
+              "price": "보통",
+              "distance": "차로 14분 · 약 4.9km (네이버)",
+              "tag": "검색유명",
+              "id": "20261222-D-x2",
+              "verified": true
+            }
+          ],
+          "by_condition": {
+            "해장 필요": [
+              {
+                "name": "도야짬뽕 전북대점",
+                "cuisine": "중식(짬뽕)",
+                "feature": "속을 풀어주는 뜨거운 국물",
+                "price": "",
+                "distance": "도보 9분 (네이버)",
+                "id": "20261222-D-해장-1",
+                "verified": true
+              },
+              {
+                "name": "두거리우신탕 본점",
+                "cuisine": "한식(우신탕)",
+                "feature": "감칠맛 진한 보양 국물",
+                "price": "",
+                "distance": "차로 10분 · 약 3.4km (네이버)",
+                "id": "20261222-D-해장-2",
+                "verified": true
+              },
+              {
+                "name": "상무초밥 전주송천점",
+                "cuisine": "일식(초밥·회)",
+                "feature": "신선한 회로 속 정화",
+                "price": "",
+                "distance": "차로 9분 · 약 3.1km (네이버)",
+                "id": "20261222-D-해장-3",
+                "verified": true
+              },
+              {
+                "name": "멘야케이 금암본점",
+                "cuisine": "일본식라면",
+                "feature": "",
+                "price": "보통",
+                "distance": "도보 5분 (네이버)",
+                "id": "20261222-D-해장-4",
+                "verified": true
+              },
+              {
+                "name": "만만 전북대점",
+                "cuisine": "요리주점",
+                "feature": "",
+                "price": "보통",
+                "distance": "도보 7분 (네이버)",
+                "id": "20261222-D-해장-5",
+                "verified": true
+              }
+            ],
+            "매콤하게": [
+              {
+                "name": "코츠모",
+                "cuisine": "요리주점",
+                "feature": "",
+                "price": "보통",
+                "distance": "도보 7분 (네이버)",
+                "id": "20261222-D-매콤-1",
+                "verified": true
+              },
+              {
+                "name": "들턱",
+                "cuisine": "요리주점",
+                "feature": "",
+                "price": "보통",
+                "distance": "도보 8분 (네이버)",
+                "id": "20261222-D-매콤-2",
+                "verified": true
+              },
+              {
+                "name": "통집",
+                "cuisine": "한식",
+                "feature": "",
+                "price": "보통",
+                "distance": "도보 8분 (네이버)",
+                "id": "20261222-D-매콤-3",
+                "verified": true
+              },
+              {
+                "name": "치히로 전북대점",
+                "cuisine": "일식당",
+                "feature": "",
+                "price": "보통",
+                "distance": "도보 8분 (네이버)",
+                "id": "20261222-D-매콤-4",
+                "verified": true
+              },
+              {
+                "name": "평화와평화, 산책종점",
+                "cuisine": "카페",
+                "feature": "",
+                "price": "보통",
+                "distance": "차로 9분 · 약 3.0km (네이버)",
+                "id": "20261222-D-매콤-5",
+                "verified": true
+              }
+            ],
+            "가볍게": [
+              {
+                "name": "치히로 전북대점",
+                "cuisine": "일식(텐동·초밥)",
+                "feature": "담백한 일식의 정갈함",
+                "price": "",
+                "distance": "도보 8분 (네이버)",
+                "id": "20261222-D-가볍-1",
+                "verified": true
+              },
+              {
+                "name": "상무초밥 전주송천점",
+                "cuisine": "일식(초밥·롤)",
+                "feature": "신선한 회의 가벼운 맛",
+                "price": "",
+                "distance": "차로 9분 · 약 3.1km (네이버)",
+                "id": "20261222-D-가볍-2",
+                "verified": true
+              },
+              {
+                "name": "스시아시타 송천",
+                "cuisine": "초밥",
+                "feature": "",
+                "price": "보통",
+                "distance": "차로 10분 · 약 3.4km (네이버)",
+                "id": "20261222-D-가볍-3",
+                "verified": true
+              },
+              {
+                "name": "두루미밥상",
+                "cuisine": "한식",
+                "feature": "",
+                "price": "보통",
+                "distance": "차로 10분 · 약 3.5km (네이버)",
+                "id": "20261222-D-가볍-4",
+                "verified": true
+              },
+              {
+                "name": "기찻길옆오막살이 전주아중리본점",
+                "cuisine": "한식",
+                "feature": "",
+                "price": "보통",
+                "distance": "차로 12분 · 약 4.1km (네이버)",
+                "id": "20261222-D-가볍-5",
+                "verified": true
+              }
+            ],
+            "든든하게": [
+              {
+                "name": "백소정 전북대점",
+                "cuisine": "일식(돈가스)",
+                "feature": "푸짐한 돈가스 한 끼",
+                "price": "",
+                "distance": "도보 8분 (네이버)",
+                "id": "20261222-D-든든-1",
+                "verified": true
+              },
+              {
+                "name": "경성금돼지 전주본점",
+                "cuisine": "고기구이(삼겹살)",
+                "feature": "고기의 푸짐한 양",
+                "price": "",
+                "distance": "차로 8분 · 약 2.8km (네이버)",
+                "id": "20261222-D-든든-2",
+                "verified": true
+              },
+              {
+                "name": "전라도음식이야기",
+                "cuisine": "한식(정식)",
+                "feature": "정갈한 한끼 정식",
+                "price": "",
+                "distance": "차로 11분 · 약 3.8km (네이버)",
+                "id": "20261222-D-든든-3",
+                "verified": true
+              },
+              {
+                "name": "멘야케이 금암본점",
+                "cuisine": "일본식라면",
+                "feature": "",
+                "price": "보통",
+                "distance": "도보 5분 (네이버)",
+                "id": "20261222-D-든든-4",
+                "verified": true
+              },
+              {
+                "name": "만만 전북대점",
+                "cuisine": "요리주점",
+                "feature": "",
+                "price": "보통",
+                "distance": "도보 7분 (네이버)",
+                "id": "20261222-D-든든-5",
+                "verified": true
+              }
+            ],
+            "일식": [
+              {
+                "name": "코츠모",
+                "cuisine": "요리주점",
+                "feature": "",
+                "price": "보통",
+                "distance": "도보 7분 (네이버)",
+                "id": "20261222-D-일식-1",
+                "verified": true
+              },
+              {
+                "name": "들턱",
+                "cuisine": "요리주점",
+                "feature": "",
+                "price": "보통",
+                "distance": "도보 8분 (네이버)",
+                "id": "20261222-D-일식-2",
+                "verified": true
+              },
+              {
+                "name": "통집",
+                "cuisine": "한식",
+                "feature": "",
+                "price": "보통",
+                "distance": "도보 8분 (네이버)",
+                "id": "20261222-D-일식-3",
+                "verified": true
+              },
+              {
+                "name": "평화와평화, 산책종점",
+                "cuisine": "카페",
+                "feature": "",
+                "price": "보통",
+                "distance": "차로 9분 · 약 3.0km (네이버)",
+                "id": "20261222-D-일식-4",
+                "verified": true
+              },
+              {
+                "name": "스시아시타 송천",
+                "cuisine": "초밥",
+                "feature": "",
+                "price": "보통",
+                "distance": "차로 10분 · 약 3.4km (네이버)",
+                "id": "20261222-D-일식-5",
+                "verified": true
+              }
+            ],
+            "한식": [
+              {
+                "name": "두루미밥상",
+                "cuisine": "한식",
+                "feature": "",
+                "price": "보통",
+                "distance": "차로 10분 · 약 3.5km (네이버)",
+                "id": "20261222-D-한식-1",
+                "verified": true
+              },
+              {
+                "name": "기찻길옆오막살이 전주아중리본점",
+                "cuisine": "한식",
+                "feature": "",
+                "price": "보통",
+                "distance": "차로 12분 · 약 4.1km (네이버)",
+                "id": "20261222-D-한식-2",
+                "verified": true
+              }
+            ],
+            "고기": [],
+            "혼밥": [],
+            "와인": [],
+            "임원": []
+          }
+        },
+        "술집": {
+          "restaurants": [
+            {
+              "name": "만만 전북대점",
+              "cuisine": "요리주점",
+              "feature": "신선한 계절 식재로 만든 일본식 요리, 술 안주로 최고",
+              "price": "보통",
+              "distance": "도보 7분 (네이버)",
+              "id": "20261222-B-1",
+              "verified": true
+            },
+            {
+              "name": "코츠모",
+              "cuisine": "요리주점",
+              "feature": "정통 일식 오마카세 스타일, 프리미엄 안주 조합",
+              "price": "비쌈",
+              "distance": "도보 7분 (네이버)",
+              "id": "20261222-B-2",
+              "verified": true
+            },
+            {
+              "name": "치히로 전북대점",
+              "cuisine": "일식당",
+              "feature": "신선한 회와 일식 요리, 술과 어울리는 섬세한 맛",
+              "price": "보통",
+              "distance": "도보 8분 (네이버)",
+              "id": "20261222-B-3",
+              "verified": true
+            },
+            {
+              "name": "상무초밥 전주송천점",
+              "cuisine": "초밥·롤",
+              "feature": "신선한 초밥과 롤, 가성비 좋은 프리미엄 술 안주",
+              "price": "보통",
+              "distance": "차로 9분 · 약 3.1km (네이버)",
+              "id": "20261222-B-4",
+              "verified": true
+            },
+            {
+              "name": "경성금돼지 전주본점",
+              "cuisine": "돼지고기구이",
+              "feature": "상질 돼지고기 숯불구이, 한잔의 묵직한 맛",
+              "price": "보통",
+              "distance": "차로 8분 · 약 2.8km (네이버)",
+              "id": "20261222-B-5",
+              "verified": true
+            }
+          ],
+          "extras": [
+            {
+              "name": "들턱",
+              "cuisine": "요리주점",
+              "feature": "창작 한일식 융합 요리, 소주·맥주와 잘 어울림",
+              "price": "보통",
+              "distance": "도보 8분 (네이버)",
+              "tag": "근처유명",
+              "id": "20261222-B-x1",
+              "verified": true
+            },
+            {
+              "name": "전라도음식이야기",
+              "cuisine": "한정식",
+              "feature": "전주식 정통 한정식, 한 잔에 어울리는 고급 반찬",
+              "price": "비쌈",
+              "distance": "차로 11분 · 약 3.8km (네이버)",
+              "tag": "검색유명",
+              "id": "20261222-B-x2",
+              "verified": true
+            },
+            {
+              "name": "기찻길옆오막살이 전주아중리본점",
+              "cuisine": "한식",
+              "feature": "향수 어린 한정식·족발 조합, 술 문화의 중심",
+              "price": "보통",
+              "distance": "차로 12분 · 약 4.1km (네이버)",
+              "tag": "신규맛집",
+              "id": "20261222-B-x3",
+              "verified": true
+            }
+          ]
+        }
+      }
+    },
+    {
       "date": "2026-12-21",
       "comment": "흐리고 쌀쌀한 겨울 날씨에 금융권의 긍정적 뉴스(디지털화·인재양성)가 어우러져, 따뜻한 국물로 마음과 몸을 녹이기 좋은 날입니다.",
       "message": "오늘은 영하의 추운 날씨이니 국면당 전주금암본점의 따뜻한 국수나 금암피순대로 몸을 녹이시기 바랍니다. 최근 금융권에서 AI 인재 양성과 보안 인력 확충에 나서고 있는 만큼, 점심 시간에 여유를 가지시고 오후 업무에 집중하시기를 추천드립니다.",

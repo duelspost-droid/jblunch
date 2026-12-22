@@ -1,6 +1,1196 @@
 {
   "recommendations": [
     {
+      "date": "2026-12-22",
+      "comment": "쌀쌀한 동지 날씨에 주가는 조금 뒷걸음이지만, AI 혁신 소식으로 미래는 밝다—따뜻한 국물과 고급스러운 맛으로 위로받으며 점심을 채워보세요.",
+      "message": "오늘은 영하 근처의 추운 날씨이니 따뜻한 국물 요리로 몸과 마음을 녹이시기 바랍니다. 진중 우육면관이나 명동교자에서 정성 있는 한끼를 하시거나, 비스트로사랑방의 아늑한 분위기에서 여유로운 점심시간을 보내시길 추천드립니다. 한편 그룹의 계열사들도 AI 혁신과 금융 지원 사업 등으로 열심히 활동하고 있으니 함께 응원하는 마음으로 오후도 힘내시기 바랍니다.",
+      "weather": "Smoky haze 2°C (최저 0° / 최고 6°)",
+      "news": [
+        {
+          "title": "[금융권 이모저모]한국산업은행, 생성형 AI 업무혁신 과제 3건 대상 선정...",
+          "link": "https://www.businessplus.kr/news/articleView.html?idxno=121845",
+          "focus": true
+        },
+        {
+          "title": "전북은행, 외국인 금융 지원 브라보 코리아!",
+          "link": "http://www.jjn.co.kr/news/articleView.html?idxno=1060723",
+          "focus": true
+        },
+        {
+          "title": "[THE CEO] 김기홍 JB금융지주 회장",
+          "link": "http://www.the-biz.co.kr/news/articleView.html?idxno=732466",
+          "focus": false
+        }
+      ],
+      "restaurants": [
+        {
+          "name": "비스트로사랑방",
+          "cuisine": "양식",
+          "feature": "클래식 프렌치의 따뜻함 · 겨울 점심의 품격",
+          "price": "보통",
+          "distance": "차로 8분 · 약 2.8km (네이버)",
+          "id": "20261222-1",
+          "verified": true
+        },
+        {
+          "name": "명동교자 본점",
+          "cuisine": "칼국수·만두",
+          "feature": "역사 깊은 국수 명가 · 국물로 따뜻함 채우기",
+          "price": "저렴",
+          "distance": "거리 미확인",
+          "id": "20261222-2",
+          "verified": false
+        },
+        {
+          "name": "미쁘동 본점",
+          "cuisine": "일식",
+          "feature": "고급스러운 차분함 · 신선한 제철 미각",
+          "price": "비쌈",
+          "distance": "거리 미확인",
+          "id": "20261222-3",
+          "verified": false
+        },
+        {
+          "name": "트라가 삼성점",
+          "cuisine": "스페인음식",
+          "feature": "타파스와 와인 · 조금 특별한 오후",
+          "price": "보통",
+          "distance": "거리 미확인",
+          "id": "20261222-4",
+          "verified": false
+        },
+        {
+          "name": "진중 우육면관 본점",
+          "cuisine": "아시아음식",
+          "feature": "진정성 있는 중식면 · 혼밥 편한 아늑함",
+          "price": "저렴",
+          "distance": "거리 미확인",
+          "id": "20261222-5",
+          "verified": false
+        }
+      ],
+      "extras": [
+        {
+          "name": "올리페페 여의도점",
+          "cuisine": "이탈리안",
+          "feature": "화덕피자와 와인 · 2026 신규 핫플",
+          "price": "보통",
+          "distance": "도보 4분 (네이버)",
+          "tag": "검색유명",
+          "id": "20261222-x2",
+          "verified": true
+        },
+        {
+          "name": "CONGDU 50",
+          "cuisine": "한식(모던코리안)",
+          "feature": "FKI 타워 50층 · 25년 명가의 새로운 경험",
+          "price": "비쌈",
+          "distance": "도보 12분 (네이버)",
+          "tag": "신규맛집",
+          "id": "20261222-x3",
+          "verified": true
+        }
+      ],
+      "by_condition": {
+        "해장 필요": [
+          {
+            "name": "명동교자 본점",
+            "feature": "깔끔한 국물 국수",
+            "cuisine": "",
+            "price": "",
+            "distance": "거리 미확인",
+            "id": "20261222-해장-1",
+            "verified": false
+          },
+          {
+            "name": "진중 우육면관 본점",
+            "feature": "든든한 쇠고기 국수",
+            "cuisine": "",
+            "price": "",
+            "distance": "거리 미확인",
+            "id": "20261222-해장-2",
+            "verified": false
+          },
+          {
+            "name": "순대실록 대학로본점",
+            "feature": "정통 해장 국밥",
+            "cuisine": "",
+            "price": "",
+            "distance": "거리 미확인",
+            "id": "20261222-해장-3",
+            "verified": false
+          },
+          {
+            "name": "홍대 육지",
+            "cuisine": "육류",
+            "feature": "",
+            "price": "보통",
+            "distance": "차로 9분 · 약 3.0km (네이버)",
+            "id": "20261222-해장-4",
+            "verified": true
+          },
+          {
+            "name": "츠케루",
+            "cuisine": "일식",
+            "feature": "",
+            "price": "보통",
+            "distance": "차로 8분 · 약 2.8km (네이버)",
+            "id": "20261222-해장-5",
+            "verified": true
+          }
+        ],
+        "매콤하게": [
+          {
+            "name": "무탄 코엑스점",
+            "feature": "마라 요리의 정취",
+            "cuisine": "",
+            "price": "",
+            "distance": "거리 미확인",
+            "id": "20261222-매콤-1",
+            "verified": false
+          },
+          {
+            "name": "마라붐 성신여대점",
+            "feature": "매콤한 국물의 맛",
+            "cuisine": "",
+            "price": "",
+            "distance": "거리 미확인",
+            "id": "20261222-매콤-2",
+            "verified": false
+          },
+          {
+            "name": "트라가 삼성점",
+            "feature": "스페인 매운맛의 향",
+            "cuisine": "",
+            "price": "",
+            "distance": "거리 미확인",
+            "id": "20261222-매콤-3",
+            "verified": false
+          },
+          {
+            "name": "모힝 비스트로",
+            "cuisine": "이탈리아음식",
+            "feature": "",
+            "price": "보통",
+            "distance": "거리 미확인",
+            "id": "20261222-매콤-4",
+            "verified": false
+          },
+          {
+            "name": "솥내음 종로인사동점",
+            "cuisine": "한식",
+            "feature": "",
+            "price": "보통",
+            "distance": "거리 미확인",
+            "id": "20261222-매콤-5",
+            "verified": false
+          }
+        ],
+        "가볍게": [
+          {
+            "name": "핏제리아오 대학로 본점",
+            "feature": "가벼운 화덕피자",
+            "cuisine": "",
+            "price": "",
+            "distance": "거리 미확인",
+            "id": "20261222-가볍-1",
+            "verified": false
+          },
+          {
+            "name": "올리페페 여의도점",
+            "feature": "신선한 이탈리안",
+            "cuisine": "",
+            "price": "",
+            "distance": "도보 4분 (네이버)",
+            "id": "20261222-가볍-2",
+            "verified": true
+          },
+          {
+            "name": "트라가 가로수길점",
+            "cuisine": "스페인음식",
+            "feature": "",
+            "price": "보통",
+            "distance": "거리 미확인",
+            "id": "20261222-가볍-3",
+            "verified": false
+          },
+          {
+            "name": "탐라도야지 교대역본점",
+            "cuisine": "육류",
+            "feature": "",
+            "price": "보통",
+            "distance": "거리 미확인",
+            "id": "20261222-가볍-4",
+            "verified": false
+          },
+          {
+            "name": "트라가 강남역점",
+            "cuisine": "스페인음식",
+            "feature": "",
+            "price": "보통",
+            "distance": "거리 미확인",
+            "id": "20261222-가볍-5",
+            "verified": false
+          }
+        ],
+        "든든하게": [
+          {
+            "name": "여수게장 낭만별식",
+            "feature": "풍미 있는 한식 한상",
+            "cuisine": "",
+            "price": "",
+            "distance": "거리 미확인",
+            "id": "20261222-든든-1",
+            "verified": false
+          },
+          {
+            "name": "미쁘동 본점",
+            "feature": "정성 담은 일식 코스",
+            "cuisine": "",
+            "price": "",
+            "distance": "거리 미확인",
+            "id": "20261222-든든-2",
+            "verified": false
+          },
+          {
+            "name": "장인닭갈비 강남점",
+            "cuisine": "닭갈비",
+            "feature": "",
+            "price": "보통",
+            "distance": "거리 미확인",
+            "id": "20261222-든든-3",
+            "verified": false
+          },
+          {
+            "name": "서울 오마카세 우미마토 마곡본점",
+            "cuisine": "일식",
+            "feature": "",
+            "price": "보통",
+            "distance": "거리 미확인",
+            "id": "20261222-든든-4",
+            "verified": false
+          },
+          {
+            "name": "트라가 역삼점",
+            "cuisine": "스페인음식",
+            "feature": "",
+            "price": "보통",
+            "distance": "거리 미확인",
+            "id": "20261222-든든-5",
+            "verified": false
+          }
+        ],
+        "일식": [
+          {
+            "name": "스시도쿠 왕십리본점",
+            "feature": "신선함의 극대화",
+            "cuisine": "",
+            "price": "",
+            "distance": "거리 미확인",
+            "id": "20261222-일식-1",
+            "verified": false
+          },
+          {
+            "name": "야나기일식집 초밥스시 청담역점",
+            "feature": "차분한 오마카세",
+            "cuisine": "",
+            "price": "",
+            "distance": "거리 미확인",
+            "id": "20261222-일식-2",
+            "verified": false
+          },
+          {
+            "name": "이태리국시 성수",
+            "cuisine": "양식",
+            "feature": "",
+            "price": "보통",
+            "distance": "거리 미확인",
+            "id": "20261222-일식-3",
+            "verified": false
+          },
+          {
+            "name": "솥내음 스타필드 코엑스몰점",
+            "cuisine": "한식",
+            "feature": "",
+            "price": "보통",
+            "distance": "거리 미확인",
+            "id": "20261222-일식-4",
+            "verified": false
+          },
+          {
+            "name": "더플레이스 스타필드 코엑스점",
+            "cuisine": "이탈리아음식",
+            "feature": "",
+            "price": "보통",
+            "distance": "거리 미확인",
+            "id": "20261222-일식-5",
+            "verified": false
+          }
+        ],
+        "한식": [
+          {
+            "name": "여수게장 낭만별식",
+            "feature": "계절감 있는 한식",
+            "cuisine": "",
+            "price": "",
+            "distance": "거리 미확인",
+            "id": "20261222-한식-1",
+            "verified": false
+          },
+          {
+            "name": "솥내음 종로인사동점",
+            "feature": "집밥의 정감",
+            "cuisine": "",
+            "price": "",
+            "distance": "거리 미확인",
+            "id": "20261222-한식-2",
+            "verified": false
+          },
+          {
+            "name": "백소정 부천역점",
+            "cuisine": "일식",
+            "feature": "",
+            "price": "보통",
+            "distance": "거리 미확인",
+            "id": "20261222-한식-3",
+            "verified": false
+          },
+          {
+            "name": "비스트로사랑방",
+            "cuisine": "양식",
+            "feature": "",
+            "price": "보통",
+            "distance": "차로 8분 · 약 2.8km (네이버)",
+            "id": "20261222-한식-4",
+            "verified": true
+          },
+          {
+            "name": "홍대 육지",
+            "cuisine": "육류",
+            "feature": "",
+            "price": "보통",
+            "distance": "차로 9분 · 약 3.0km (네이버)",
+            "id": "20261222-한식-5",
+            "verified": true
+          }
+        ],
+        "고기": [
+          {
+            "name": "장인닭갈비 강남점",
+            "feature": "숯불 닭갈비의 풍미",
+            "cuisine": "",
+            "price": "",
+            "distance": "거리 미확인",
+            "id": "20261222-고기-1",
+            "verified": false
+          },
+          {
+            "name": "솥내음 스타필드 코엑스몰점",
+            "feature": "한식 고기 요리",
+            "cuisine": "",
+            "price": "",
+            "distance": "거리 미확인",
+            "id": "20261222-고기-2",
+            "verified": false
+          },
+          {
+            "name": "츠케루",
+            "cuisine": "일식",
+            "feature": "",
+            "price": "보통",
+            "distance": "차로 8분 · 약 2.8km (네이버)",
+            "id": "20261222-고기-3",
+            "verified": true
+          },
+          {
+            "name": "모힝 비스트로",
+            "cuisine": "이탈리아음식",
+            "feature": "",
+            "price": "보통",
+            "distance": "거리 미확인",
+            "id": "20261222-고기-4",
+            "verified": false
+          },
+          {
+            "name": "트라가 가로수길점",
+            "cuisine": "스페인음식",
+            "feature": "",
+            "price": "보통",
+            "distance": "거리 미확인",
+            "id": "20261222-고기-5",
+            "verified": false
+          }
+        ],
+        "혼밥": [
+          {
+            "name": "백소정 부천역점",
+            "feature": "일식의 프라이빗함",
+            "cuisine": "",
+            "price": "",
+            "distance": "거리 미확인",
+            "id": "20261222-혼밥-1",
+            "verified": false
+          },
+          {
+            "name": "탐라도야지 교대역본점",
+            "cuisine": "육류",
+            "feature": "",
+            "price": "보통",
+            "distance": "거리 미확인",
+            "id": "20261222-혼밥-2",
+            "verified": false
+          },
+          {
+            "name": "트라가 강남역점",
+            "cuisine": "스페인음식",
+            "feature": "",
+            "price": "보통",
+            "distance": "거리 미확인",
+            "id": "20261222-혼밥-3",
+            "verified": false
+          },
+          {
+            "name": "서울 오마카세 우미마토 마곡본점",
+            "cuisine": "일식",
+            "feature": "",
+            "price": "보통",
+            "distance": "거리 미확인",
+            "id": "20261222-혼밥-4",
+            "verified": false
+          },
+          {
+            "name": "핏제리아오 대학로 본점",
+            "cuisine": "피자",
+            "feature": "",
+            "price": "보통",
+            "distance": "거리 미확인",
+            "id": "20261222-혼밥-5",
+            "verified": false
+          }
+        ],
+        "와인": [
+          {
+            "name": "올리페페 여의도점",
+            "feature": "피자와 이탈리안 와인",
+            "cuisine": "",
+            "price": "",
+            "distance": "도보 4분 (네이버)",
+            "id": "20261222-와인-1",
+            "verified": true
+          },
+          {
+            "name": "순대실록 대학로본점",
+            "cuisine": "순대",
+            "feature": "",
+            "price": "보통",
+            "distance": "거리 미확인",
+            "id": "20261222-와인-2",
+            "verified": false
+          },
+          {
+            "name": "트라가 역삼점",
+            "cuisine": "스페인음식",
+            "feature": "",
+            "price": "보통",
+            "distance": "거리 미확인",
+            "id": "20261222-와인-3",
+            "verified": false
+          },
+          {
+            "name": "스시도쿠 왕십리본점",
+            "cuisine": "일식",
+            "feature": "",
+            "price": "보통",
+            "distance": "거리 미확인",
+            "id": "20261222-와인-4",
+            "verified": false
+          },
+          {
+            "name": "이태리국시 성수",
+            "cuisine": "양식",
+            "feature": "",
+            "price": "보통",
+            "distance": "거리 미확인",
+            "id": "20261222-와인-5",
+            "verified": false
+          }
+        ],
+        "임원": [
+          {
+            "name": "CONGDU 50",
+            "feature": "최고급 한식 접대 공간",
+            "cuisine": "",
+            "price": "",
+            "distance": "도보 12분 (네이버)",
+            "id": "20261222-임원-1",
+            "verified": true
+          },
+          {
+            "name": "마라붐 성신여대점",
+            "cuisine": "마라탕",
+            "feature": "",
+            "price": "보통",
+            "distance": "거리 미확인",
+            "id": "20261222-임원-2",
+            "verified": false
+          },
+          {
+            "name": "야나기일식집 초밥스시 청담역점",
+            "cuisine": "일식",
+            "feature": "",
+            "price": "보통",
+            "distance": "거리 미확인",
+            "id": "20261222-임원-3",
+            "verified": false
+          },
+          {
+            "name": "무탄 코엑스점",
+            "cuisine": "중식당",
+            "feature": "",
+            "price": "보통",
+            "distance": "거리 미확인",
+            "id": "20261222-임원-4",
+            "verified": false
+          },
+          {
+            "name": "더플레이스 스타필드 코엑스점",
+            "cuisine": "이탈리아음식",
+            "feature": "",
+            "price": "보통",
+            "distance": "거리 미확인",
+            "id": "20261222-임원-5",
+            "verified": false
+          }
+        ]
+      },
+      "meals": {
+        "저녁": {
+          "restaurants": [
+            {
+              "name": "비스트로사랑방",
+              "cuisine": "양식",
+              "feature": "친숙한 양식 · 편안한 분위기",
+              "price": "보통",
+              "distance": "차로 8분 · 약 2.8km (네이버)",
+              "id": "20261222-D-1",
+              "verified": true
+            },
+            {
+              "name": "츠케루",
+              "cuisine": "일식",
+              "feature": "신선한 회 · 따뜻한 국물 요리",
+              "price": "보통",
+              "distance": "차로 8분 · 약 2.8km (네이버)",
+              "id": "20261222-D-2",
+              "verified": true
+            },
+            {
+              "name": "무탄 코엑스점",
+              "cuisine": "중식당",
+              "feature": "매콤 중국식 · 든든한 국물",
+              "price": "저렴",
+              "distance": "거리 미확인",
+              "id": "20261222-D-3",
+              "verified": false
+            },
+            {
+              "name": "솥내음 스타필드 코엑스몰점",
+              "cuisine": "한식",
+              "feature": "정갈한 국밥 · 깔끔한 반찬",
+              "price": "보통",
+              "distance": "거리 미확인",
+              "id": "20261222-D-4",
+              "verified": false
+            },
+            {
+              "name": "여수게장 낭만별식",
+              "cuisine": "한식",
+              "feature": "고급 한정식 · 분위기 있는",
+              "price": "비쌈",
+              "distance": "거리 미확인",
+              "id": "20261222-D-5",
+              "verified": false
+            }
+          ],
+          "extras": [
+            {
+              "name": "고방채 동여의도 본점",
+              "cuisine": "한식",
+              "feature": "24개 프라이빗 룸 · 접대 명가",
+              "price": "비쌈",
+              "distance": "도보 8분 (네이버)",
+              "tag": "근처유명",
+              "id": "20261222-D-x1",
+              "verified": true
+            },
+            {
+              "name": "고우가 여의도점",
+              "cuisine": "한우오마카세",
+              "feature": "고급 한우 코스 · 프라이빗 룸",
+              "price": "비쌈",
+              "distance": "도보 12분 (네이버)",
+              "tag": "검색유명",
+              "id": "20261222-D-x2",
+              "verified": true
+            },
+            {
+              "name": "여의도 요정",
+              "cuisine": "한식",
+              "feature": "제철 한상 · 술과 어울리는 분위기",
+              "price": "비쌈",
+              "distance": "도보 5분 (네이버)",
+              "tag": "신규맛집",
+              "id": "20261222-D-x3",
+              "verified": true
+            }
+          ],
+          "by_condition": {
+            "해장 필요": [
+              {
+                "name": "순대실록 대학로본점",
+                "cuisine": "순대·순댓국",
+                "feature": "든든한 순댓국",
+                "price": "",
+                "distance": "거리 미확인",
+                "id": "20261222-D-해장-1",
+                "verified": false
+              },
+              {
+                "name": "무탄 코엑스점",
+                "cuisine": "중식당",
+                "feature": "자극적인 마라탕",
+                "price": "",
+                "distance": "거리 미확인",
+                "id": "20261222-D-해장-2",
+                "verified": false
+              },
+              {
+                "name": "여수게장 낭만별식",
+                "cuisine": "한식",
+                "feature": "깊은 국맛",
+                "price": "",
+                "distance": "거리 미확인",
+                "id": "20261222-D-해장-3",
+                "verified": false
+              },
+              {
+                "name": "솥내음 스타필드 코엑스몰점",
+                "cuisine": "한식",
+                "feature": "정갈한 국밥",
+                "price": "",
+                "distance": "거리 미확인",
+                "id": "20261222-D-해장-4",
+                "verified": false
+              },
+              {
+                "name": "명동교자 본점",
+                "cuisine": "칼국수·만두",
+                "feature": "따뜻한 국물 국수",
+                "price": "",
+                "distance": "거리 미확인",
+                "id": "20261222-D-해장-5",
+                "verified": false
+              }
+            ],
+            "매콤하게": [
+              {
+                "name": "마라붐 성신여대점",
+                "cuisine": "마라탕",
+                "feature": "자극적 맛",
+                "price": "",
+                "distance": "거리 미확인",
+                "id": "20261222-D-매콤-1",
+                "verified": false
+              },
+              {
+                "name": "장인닭갈비 강남점",
+                "cuisine": "닭갈비",
+                "feature": "양념 닭갈비",
+                "price": "",
+                "distance": "거리 미확인",
+                "id": "20261222-D-매콤-2",
+                "verified": false
+              },
+              {
+                "name": "홍대 육지",
+                "cuisine": "고기요리",
+                "feature": "숯불 고기",
+                "price": "",
+                "distance": "차로 9분 · 약 3.0km (네이버)",
+                "id": "20261222-D-매콤-3",
+                "verified": true
+              },
+              {
+                "name": "미쁘동 본점",
+                "cuisine": "일식",
+                "feature": "매콤 회덮밥",
+                "price": "",
+                "distance": "거리 미확인",
+                "id": "20261222-D-매콤-4",
+                "verified": false
+              },
+              {
+                "name": "모힝 비스트로",
+                "cuisine": "이탈리아음식",
+                "feature": "",
+                "price": "보통",
+                "distance": "거리 미확인",
+                "id": "20261222-D-매콤-5",
+                "verified": false
+              }
+            ],
+            "가볍게": [
+              {
+                "name": "핏제리아오 대학로 본점",
+                "cuisine": "피자",
+                "feature": "가벼운 피자",
+                "price": "",
+                "distance": "거리 미확인",
+                "id": "20261222-D-가볍-1",
+                "verified": false
+              },
+              {
+                "name": "명동교자 본점",
+                "cuisine": "칼국수·만두",
+                "feature": "담백한 국수",
+                "price": "",
+                "distance": "거리 미확인",
+                "id": "20261222-D-가볍-2",
+                "verified": false
+              },
+              {
+                "name": "비스트로사랑방",
+                "cuisine": "양식",
+                "feature": "심플한 양식",
+                "price": "",
+                "distance": "차로 8분 · 약 2.8km (네이버)",
+                "id": "20261222-D-가볍-3",
+                "verified": true
+              },
+              {
+                "name": "츠케루",
+                "cuisine": "일식",
+                "feature": "신선한 회",
+                "price": "",
+                "distance": "차로 8분 · 약 2.8km (네이버)",
+                "id": "20261222-D-가볍-4",
+                "verified": true
+              },
+              {
+                "name": "미도인 파이낸스여의도",
+                "cuisine": "한식",
+                "feature": "건강 한정식",
+                "price": "",
+                "distance": "도보 5분 (네이버)",
+                "id": "20261222-D-가볍-5",
+                "verified": true
+              }
+            ],
+            "든든하게": [
+              {
+                "name": "진중 우육면관 본점",
+                "cuisine": "아시아음식",
+                "feature": "농축된 국물",
+                "price": "",
+                "distance": "거리 미확인",
+                "id": "20261222-D-든든-1",
+                "verified": false
+              },
+              {
+                "name": "고방채 동여의도 본점",
+                "cuisine": "한식",
+                "feature": "정성 한정식",
+                "price": "",
+                "distance": "도보 8분 (네이버)",
+                "id": "20261222-D-든든-2",
+                "verified": true
+              },
+              {
+                "name": "호시우보",
+                "cuisine": "일식",
+                "feature": "숙성 한우",
+                "price": "",
+                "distance": "도보 8분 (네이버)",
+                "id": "20261222-D-든든-3",
+                "verified": true
+              },
+              {
+                "name": "솥내음 종로인사동점",
+                "cuisine": "한식",
+                "feature": "",
+                "price": "보통",
+                "distance": "거리 미확인",
+                "id": "20261222-D-든든-4",
+                "verified": false
+              },
+              {
+                "name": "트라가 가로수길점",
+                "cuisine": "스페인음식",
+                "feature": "",
+                "price": "보통",
+                "distance": "거리 미확인",
+                "id": "20261222-D-든든-5",
+                "verified": false
+              }
+            ],
+            "일식": [
+              {
+                "name": "미쁘동 본점",
+                "cuisine": "일식",
+                "feature": "신선한 일식",
+                "price": "",
+                "distance": "거리 미확인",
+                "id": "20261222-D-일식-1",
+                "verified": false
+              },
+              {
+                "name": "스시도쿠 왕십리본점",
+                "cuisine": "일식",
+                "feature": "정통 오마카세",
+                "price": "",
+                "distance": "거리 미확인",
+                "id": "20261222-D-일식-2",
+                "verified": false
+              },
+              {
+                "name": "야나기일식집 초밥스시 청담역점",
+                "cuisine": "일식",
+                "feature": "프리미엄 초밥",
+                "price": "",
+                "distance": "거리 미확인",
+                "id": "20261222-D-일식-3",
+                "verified": false
+              },
+              {
+                "name": "백소정 부천역점",
+                "cuisine": "일식",
+                "feature": "담백한 초밥",
+                "price": "",
+                "distance": "거리 미확인",
+                "id": "20261222-D-일식-4",
+                "verified": false
+              },
+              {
+                "name": "탐라도야지 교대역본점",
+                "cuisine": "육류",
+                "feature": "",
+                "price": "보통",
+                "distance": "거리 미확인",
+                "id": "20261222-D-일식-5",
+                "verified": false
+              }
+            ],
+            "한식": [
+              {
+                "name": "고방채 동여의도 본점",
+                "cuisine": "한식",
+                "feature": "정성 코스",
+                "price": "",
+                "distance": "도보 8분 (네이버)",
+                "id": "20261222-D-한식-1",
+                "verified": true
+              },
+              {
+                "name": "호시우보",
+                "cuisine": "일식",
+                "feature": "숙성 한우",
+                "price": "",
+                "distance": "도보 8분 (네이버)",
+                "id": "20261222-D-한식-2",
+                "verified": true
+              },
+              {
+                "name": "트라가 강남역점",
+                "cuisine": "스페인음식",
+                "feature": "",
+                "price": "보통",
+                "distance": "거리 미확인",
+                "id": "20261222-D-한식-3",
+                "verified": false
+              },
+              {
+                "name": "서울 오마카세 우미마토 마곡본점",
+                "cuisine": "일식",
+                "feature": "",
+                "price": "보통",
+                "distance": "거리 미확인",
+                "id": "20261222-D-한식-4",
+                "verified": false
+              },
+              {
+                "name": "트라가 역삼점",
+                "cuisine": "스페인음식",
+                "feature": "",
+                "price": "보통",
+                "distance": "거리 미확인",
+                "id": "20261222-D-한식-5",
+                "verified": false
+              }
+            ],
+            "고기": [
+              {
+                "name": "홍대 육지",
+                "cuisine": "고기요리",
+                "feature": "숯불 고기",
+                "price": "",
+                "distance": "차로 9분 · 약 3.0km (네이버)",
+                "id": "20261222-D-고기-1",
+                "verified": true
+              },
+              {
+                "name": "장인닭갈비 강남점",
+                "cuisine": "닭갈비",
+                "feature": "양념 닭갈비",
+                "price": "",
+                "distance": "거리 미확인",
+                "id": "20261222-D-고기-2",
+                "verified": false
+              },
+              {
+                "name": "탐라도야지 교대역본점",
+                "cuisine": "고기요리",
+                "feature": "돼지고기",
+                "price": "",
+                "distance": "거리 미확인",
+                "id": "20261222-D-고기-3",
+                "verified": false
+              },
+              {
+                "name": "고반식당 블랙 여의도본점",
+                "cuisine": "고기요리",
+                "feature": "프리미엄 삼겹살",
+                "price": "",
+                "distance": "거리 미확인",
+                "id": "20261222-D-고기-4",
+                "verified": false
+              },
+              {
+                "name": "이태리국시 성수",
+                "cuisine": "양식",
+                "feature": "",
+                "price": "보통",
+                "distance": "거리 미확인",
+                "id": "20261222-D-고기-5",
+                "verified": false
+              }
+            ],
+            "혼밥": [
+              {
+                "name": "진중 우육면관 본점",
+                "cuisine": "아시아음식",
+                "feature": "혼밥 편한 국수",
+                "price": "",
+                "distance": "거리 미확인",
+                "id": "20261222-D-혼밥-1",
+                "verified": false
+              },
+              {
+                "name": "백소정 부천역점",
+                "cuisine": "일식",
+                "feature": "혼밥 편함",
+                "price": "",
+                "distance": "거리 미확인",
+                "id": "20261222-D-혼밥-2",
+                "verified": false
+              },
+              {
+                "name": "트라가 삼성점",
+                "cuisine": "스페인음식",
+                "feature": "",
+                "price": "보통",
+                "distance": "거리 미확인",
+                "id": "20261222-D-혼밥-3",
+                "verified": false
+              },
+              {
+                "name": "더플레이스 스타필드 코엑스점",
+                "cuisine": "이탈리아음식",
+                "feature": "",
+                "price": "보통",
+                "distance": "거리 미확인",
+                "id": "20261222-D-혼밥-4",
+                "verified": false
+              },
+              {
+                "name": "모힝 비스트로",
+                "cuisine": "이탈리아음식",
+                "feature": "",
+                "price": "보통",
+                "distance": "거리 미확인",
+                "id": "20261222-D-혼밥-5",
+                "verified": false
+              }
+            ],
+            "와인": [
+              {
+                "name": "트라가 삼성점",
+                "cuisine": "스페인음식",
+                "feature": "와인 맞춤 타파",
+                "price": "",
+                "distance": "거리 미확인",
+                "id": "20261222-D-와인-1",
+                "verified": false
+              },
+              {
+                "name": "이태리국시 성수",
+                "cuisine": "양식",
+                "feature": "와인·파스타",
+                "price": "",
+                "distance": "거리 미확인",
+                "id": "20261222-D-와인-2",
+                "verified": false
+              },
+              {
+                "name": "트라가 역삼점",
+                "cuisine": "스페인음식",
+                "feature": "와인 바",
+                "price": "",
+                "distance": "거리 미확인",
+                "id": "20261222-D-와인-3",
+                "verified": false
+              },
+              {
+                "name": "솥내음 종로인사동점",
+                "cuisine": "한식",
+                "feature": "",
+                "price": "보통",
+                "distance": "거리 미확인",
+                "id": "20261222-D-와인-4",
+                "verified": false
+              },
+              {
+                "name": "트라가 가로수길점",
+                "cuisine": "스페인음식",
+                "feature": "",
+                "price": "보통",
+                "distance": "거리 미확인",
+                "id": "20261222-D-와인-5",
+                "verified": false
+              }
+            ],
+            "임원": [
+              {
+                "name": "고우가 여의도점",
+                "cuisine": "한우오마카세",
+                "feature": "고급 오마카세",
+                "price": "",
+                "distance": "도보 12분 (네이버)",
+                "id": "20261222-D-임원-1",
+                "verified": true
+              },
+              {
+                "name": "여의도 요정",
+                "cuisine": "한식",
+                "feature": "접대 분위기",
+                "price": "",
+                "distance": "도보 5분 (네이버)",
+                "id": "20261222-D-임원-2",
+                "verified": true
+              },
+              {
+                "name": "야나기일식집 초밥스시 청담역점",
+                "cuisine": "일식",
+                "feature": "프리미엄 초밥",
+                "price": "",
+                "distance": "거리 미확인",
+                "id": "20261222-D-임원-3",
+                "verified": false
+              },
+              {
+                "name": "트라가 강남역점",
+                "cuisine": "스페인음식",
+                "feature": "",
+                "price": "보통",
+                "distance": "거리 미확인",
+                "id": "20261222-D-임원-4",
+                "verified": false
+              },
+              {
+                "name": "서울 오마카세 우미마토 마곡본점",
+                "cuisine": "일식",
+                "feature": "",
+                "price": "보통",
+                "distance": "거리 미확인",
+                "id": "20261222-D-임원-5",
+                "verified": false
+              }
+            ]
+          }
+        },
+        "술집": {
+          "restaurants": [
+            {
+              "name": "사위식당 여의도점",
+              "cuisine": "곱창·막창·소주",
+              "feature": "고소한 곱창 구이, 신선한 간·심장·낙곱새 한판",
+              "price": "보통",
+              "distance": "도보 5분 (네이버)",
+              "id": "20261222-B-1",
+              "verified": true
+            },
+            {
+              "name": "후라토식당 여의도직영점",
+              "cuisine": "일식당·이자카야",
+              "feature": "신선한 회·생선구이, 따뜻한 소주와 잘 어울리는 안주",
+              "price": "보통",
+              "distance": "도보 5분 (네이버)",
+              "id": "20261222-B-2",
+              "verified": true
+            },
+            {
+              "name": "죠죠 더현대서울점",
+              "cuisine": "일식당·일본주",
+              "feature": "고급 오마카세, 사케와 함께하는 일본식 술자리",
+              "price": "비쌈",
+              "distance": "도보 4분 (네이버)",
+              "id": "20261222-B-3",
+              "verified": true
+            },
+            {
+              "name": "정돈프리미엄 더현대 서울점",
+              "cuisine": "돈까스·주류",
+              "feature": "고소한 돈까스, 맥주와 궁합 좋은 튀김류 안주",
+              "price": "보통",
+              "distance": "도보 3분 (네이버)",
+              "id": "20261222-B-4",
+              "verified": true
+            },
+            {
+              "name": "이타마에",
+              "cuisine": "일식당·이자카야",
+              "feature": "개별룸에서 즐기는 프리미엄 회 & 꼬치, 고급스러운 분위기",
+              "price": "비쌈",
+              "distance": "도보 8분 (네이버)",
+              "id": "20261222-B-5",
+              "verified": true
+            }
+          ],
+          "extras": [
+            {
+              "name": "여의화로 본점",
+              "cuisine": "육류·고기요리·소주",
+              "feature": "숙성 고기의 풍미, 소주 한 잔 하기 완벽한 한우 명소",
+              "price": "비쌈",
+              "distance": "도보 7분 (네이버)",
+              "tag": "근처유명",
+              "id": "20261222-B-x1",
+              "verified": true
+            },
+            {
+              "name": "향 이자카야",
+              "cuisine": "이자카야·생주",
+              "feature": "생맥주 추천, 푸짐한 사시미 & 문어 가라아게 안주",
+              "price": "보통",
+              "distance": "도보 11분 (네이버)",
+              "tag": "신규맛집",
+              "id": "20261222-B-x3",
+              "verified": true
+            }
+          ]
+        }
+      }
+    },
+    {
       "date": "2026-12-21",
       "comment": "날씨가 추워서 따뜻한 국물 요리가 좋겠네요. JB금융의 긍정적 뉴스처럼 든든하고 미래지향적인 맛집들로 추천합니다.",
       "message": "오늘은 영하의 날씨로 추운 하루가 될 예정이오니, 따뜻한 국물 요리인 사계절집밥이나 완백부대찌개꽃삼겹을 추천드립니다. 한편 금융권에서 보안 인력 확충과 AI 인재 양성에 나서고 있는 만큼, 우리 그룹도 디지털 역량 강화에 더욱 힘쓰겠습니다.",
