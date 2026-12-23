@@ -1,6 +1,825 @@
 {
   "recommendations": [
     {
+      "date": "2026-12-23",
+      "comment": "쌌쌌한 날씨에 금융권도 살살 회복 중, 따뜻한 국물과 정갈한 밥상이 마음까지 채워줄 타이밍",
+      "message": "오늘은 영하에 가까운 추운 날씨이오니 따뜻한 우동이나 마라탕으로 몸을 녹이시기를 추천드립니다. 올데이우동 동명점이나 화궁방마라탕 첨단본점에서 뜨끈한 국물 요리를 즐기시면 좋을 것 같습니다. 금융업계의 대전환 속에서도 JB금융이 혁신적인 성장을 이루어 나가고 있는 만큼, 충분한 휴식으로 오후 업무에 활력을 더하시기 바랍니다.",
+      "weather": "잔뜩 흐림 3°C (최저 0° / 최고 8°)",
+      "news": [
+        {
+          "title": "KB·신한·하나·우리, 생산적 금융 대전환…첨단산업에 돈 푼다",
+          "link": "https://www.dt.co.kr/article/12102009?ref=naver",
+          "focus": true
+        },
+        {
+          "title": "[2026결산/금융지주·은행] '순익 20조' 눈앞에도 AI 해킹·연체율 이중...",
+          "link": "https://www.smartbizn.com/news/articleView.html?idxno=162976",
+          "focus": true
+        },
+        {
+          "title": "[THE CEO] 김기홍 JB금융지주 회장",
+          "link": "http://www.the-biz.co.kr/news/articleView.html?idxno=732466",
+          "focus": false
+        }
+      ],
+      "restaurants": [
+        {
+          "name": "올데이우동 동명점",
+          "cuisine": "일식",
+          "feature": "신선한 우동과 사이드 메뉴 · 한적한 분위기",
+          "price": "보통",
+          "distance": "거리 미확인",
+          "id": "20261223-1",
+          "verified": false
+        },
+        {
+          "name": "화궁방마라탕 첨단본점",
+          "cuisine": "중식(마라탕)",
+          "feature": "진한 육수 · 맞춤형 매운맛 조절 가능",
+          "price": "보통",
+          "distance": "거리 미확인",
+          "id": "20261223-2",
+          "verified": false
+        },
+        {
+          "name": "보안식당",
+          "cuisine": "한식(칼국수)",
+          "feature": "팥칼국수 · 쫄면 · 계절 감성",
+          "price": "저렴",
+          "distance": "차로 19분 · 약 6.8km (네이버)",
+          "id": "20261223-3",
+          "verified": true
+        },
+        {
+          "name": "양자강",
+          "cuisine": "중식",
+          "feature": "얼큰한 짬뽕 · 고소한 국물맛",
+          "price": "보통",
+          "distance": "차로 18분 · 약 6.5km (네이버)",
+          "id": "20261223-4",
+          "verified": true
+        },
+        {
+          "name": "명인관",
+          "cuisine": "한정식",
+          "feature": "산채한정식 · 깔끔한 상차림",
+          "price": "비쌈",
+          "distance": "차로 17분 · 약 6.0km (네이버)",
+          "id": "20261223-5",
+          "verified": true
+        }
+      ],
+      "extras": [
+        {
+          "name": "차마루",
+          "cuisine": "전통차",
+          "feature": "수제 쌍화차 · 오후 감성 카페",
+          "price": "보통",
+          "distance": "차로 16분 · 약 5.7km (네이버)",
+          "tag": "근처유명",
+          "id": "20261223-x1",
+          "verified": true
+        },
+        {
+          "name": "초모",
+          "cuisine": "전통차",
+          "feature": "대추차 · 전통 다과 무료 제공",
+          "price": "보통",
+          "distance": "차로 19분 · 약 6.5km (네이버)",
+          "tag": "검색유명",
+          "id": "20261223-x2",
+          "verified": true
+        },
+        {
+          "name": "내장산맷돌순두부",
+          "cuisine": "한식",
+          "feature": "맷돌 순두부 · 2026 정읍맛집 선정",
+          "price": "보통",
+          "distance": "차로 10분 · 약 3.5km (네이버)",
+          "tag": "신규맛집",
+          "id": "20261223-x3",
+          "verified": true
+        }
+      ],
+      "by_condition": {
+        "해장 필요": [
+          {
+            "name": "신가네정읍국밥",
+            "cuisine": "국밥",
+            "feature": "진한 국물 · 든든한 한 끼",
+            "price": "",
+            "distance": "차로 24분 · 약 8.6km (네이버)",
+            "id": "20261223-해장-1",
+            "verified": true
+          },
+          {
+            "name": "이레소머리곰탕",
+            "cuisine": "소머리곰탕",
+            "feature": "깊고 복합적 국물맛",
+            "price": "",
+            "distance": "차로 21분 · 약 7.4km (네이버)",
+            "id": "20261223-해장-2",
+            "verified": true
+          },
+          {
+            "name": "산골냉면",
+            "cuisine": "냉면",
+            "feature": "땅콩가루 고소함",
+            "price": "",
+            "distance": "차로 15분 · 약 5.1km (네이버)",
+            "id": "20261223-해장-3",
+            "verified": true
+          },
+          {
+            "name": "연지순대",
+            "cuisine": "순대국",
+            "feature": "진한 국물과 신선한 순대",
+            "price": "",
+            "distance": "차로 21분 · 약 7.4km (네이버)",
+            "id": "20261223-해장-4",
+            "verified": true
+          },
+          {
+            "name": "해장정",
+            "cuisine": "해장국",
+            "feature": "얼큰한 국물 · 아침 해장",
+            "price": "",
+            "distance": "거리 미확인",
+            "id": "20261223-해장-5",
+            "verified": false
+          }
+        ],
+        "매콤하게": [
+          {
+            "name": "화궁방마라탕",
+            "cuisine": "마라탕",
+            "feature": "맞춤 매운맛 조절 · 진한 육수",
+            "price": "",
+            "distance": "거리 미확인",
+            "id": "20261223-매콤-1",
+            "verified": false
+          },
+          {
+            "name": "양자강",
+            "cuisine": "짬뽕",
+            "feature": "얼큰한 짬뽕 · 비빔짬뽕",
+            "price": "",
+            "distance": "차로 18분 · 약 6.5km (네이버)",
+            "id": "20261223-매콤-2",
+            "verified": true
+          },
+          {
+            "name": "김치찌개집",
+            "cuisine": "찌개",
+            "feature": "감칠맛 김치찌개",
+            "price": "",
+            "distance": "차로 17분 · 약 5.9km (네이버)",
+            "id": "20261223-매콤-3",
+            "verified": true
+          },
+          {
+            "name": "모정",
+            "cuisine": "오리불고기",
+            "feature": "양념 오리 · 주물럭",
+            "price": "",
+            "distance": "차로 76분 · 약 26.5km (네이버)",
+            "id": "20261223-매콤-4",
+            "verified": true
+          },
+          {
+            "name": "정원한우곰탕",
+            "cuisine": "곰탕",
+            "feature": "감칠맛 고기국물",
+            "price": "",
+            "distance": "거리 미확인",
+            "id": "20261223-매콤-5",
+            "verified": false
+          }
+        ],
+        "가볍게": [
+          {
+            "name": "산골냉면",
+            "cuisine": "냉면",
+            "feature": "시원한 국물과 고소함",
+            "price": "",
+            "distance": "차로 15분 · 약 5.1km (네이버)",
+            "id": "20261223-가볍-1",
+            "verified": true
+          },
+          {
+            "name": "올데이우동",
+            "cuisine": "우동",
+            "feature": "간단하고 깔끔한 우동",
+            "price": "",
+            "distance": "거리 미확인",
+            "id": "20261223-가볍-2",
+            "verified": false
+          },
+          {
+            "name": "보안식당",
+            "cuisine": "칼국수",
+            "feature": "쫄면과 손칼국수",
+            "price": "",
+            "distance": "차로 19분 · 약 6.8km (네이버)",
+            "id": "20261223-가볍-3",
+            "verified": true
+          },
+          {
+            "name": "다래원해물칼국수",
+            "cuisine": "칼국수",
+            "feature": "시원한 국물 면 요리",
+            "price": "",
+            "distance": "차로 17분 · 약 5.8km (네이버)",
+            "id": "20261223-가볍-4",
+            "verified": true
+          },
+          {
+            "name": "돌솥정",
+            "cuisine": "비빔밥",
+            "feature": "고소한 돌솥비빔밥",
+            "price": "",
+            "distance": "거리 미확인",
+            "id": "20261223-가볍-5",
+            "verified": false
+          }
+        ],
+        "든든하게": [
+          {
+            "name": "명인관",
+            "cuisine": "한정식",
+            "feature": "푸짐한 산채정식",
+            "price": "",
+            "distance": "차로 17분 · 약 6.0km (네이버)",
+            "id": "20261223-든든-1",
+            "verified": true
+          },
+          {
+            "name": "대일정",
+            "cuisine": "한정식",
+            "feature": "정갈한 한정식 · 떡갈비",
+            "price": "",
+            "distance": "차로 50분 · 약 17.4km (네이버)",
+            "id": "20261223-든든-2",
+            "verified": true
+          },
+          {
+            "name": "순정축협한우명품관",
+            "cuisine": "한우",
+            "feature": "양질의 한우 · 갈비탕",
+            "price": "",
+            "distance": "차로 15분 · 약 5.1km (네이버)",
+            "id": "20261223-든든-3",
+            "verified": true
+          },
+          {
+            "name": "내장산맷돌순두부",
+            "cuisine": "순두부",
+            "feature": "맷돌 순두부 · 맛있는 밑반찬",
+            "price": "",
+            "distance": "차로 10분 · 약 3.5km (네이버)",
+            "id": "20261223-든든-4",
+            "verified": true
+          },
+          {
+            "name": "국화회관",
+            "cuisine": "우렁이쌈밥",
+            "feature": "청국장 · 쌈밥 세트",
+            "price": "",
+            "distance": "차로 20분 · 약 7.1km (네이버)",
+            "id": "20261223-든든-5",
+            "verified": true
+          }
+        ],
+        "일식": [
+          {
+            "name": "올데이우동 동명점",
+            "cuisine": "일식우동",
+            "feature": "신선한 우동 · 소바",
+            "price": "",
+            "distance": "거리 미확인",
+            "id": "20261223-일식-1",
+            "verified": false
+          },
+          {
+            "name": "일력",
+            "cuisine": "초밥",
+            "feature": "생선초밥 · 모밀국수",
+            "price": "",
+            "distance": "차로 19분 · 약 6.8km (네이버)",
+            "id": "20261223-일식-2",
+            "verified": true
+          },
+          {
+            "name": "아리가또맘마",
+            "cuisine": "돈까스·라멘",
+            "feature": "돈까스 · 라멘",
+            "price": "",
+            "distance": "차로 16분 · 약 5.6km (네이버)",
+            "id": "20261223-일식-3",
+            "verified": true
+          },
+          {
+            "name": "하루엔소쿠",
+            "cuisine": "돈까스",
+            "feature": "일본식 돈까스",
+            "price": "",
+            "distance": "차로 19분 · 약 6.5km (네이버)",
+            "id": "20261223-일식-4",
+            "verified": true
+          },
+          {
+            "name": "강식당",
+            "cuisine": "양식",
+            "feature": "돈까스 · 경양식",
+            "price": "",
+            "distance": "차로 19분 · 약 6.5km (네이버)",
+            "id": "20261223-일식-5",
+            "verified": true
+          }
+        ],
+        "한식": [
+          {
+            "name": "대일정",
+            "cuisine": "한정식",
+            "feature": "정갈한 한정식 · 참게장",
+            "price": "",
+            "distance": "차로 50분 · 약 17.4km (네이버)",
+            "id": "20261223-한식-1",
+            "verified": true
+          },
+          {
+            "name": "국화회관",
+            "cuisine": "우렁이쌈밥",
+            "feature": "쌈밥 · 청국장",
+            "price": "",
+            "distance": "차로 20분 · 약 7.1km (네이버)",
+            "id": "20261223-한식-2",
+            "verified": true
+          },
+          {
+            "name": "정촌식당",
+            "cuisine": "한정식",
+            "feature": "가정식백반 · 정갈한 상",
+            "price": "",
+            "distance": "차로 19분 · 약 6.5km (네이버)",
+            "id": "20261223-한식-3",
+            "verified": true
+          },
+          {
+            "name": "화궁방마라탕 첨단본점",
+            "cuisine": "중식당",
+            "feature": "",
+            "price": "보통",
+            "distance": "거리 미확인",
+            "id": "20261223-한식-4",
+            "verified": false
+          }
+        ],
+        "고기": [
+          {
+            "name": "순정축협한우명품관",
+            "cuisine": "한우",
+            "feature": "양질 한우 · 갈비탕",
+            "price": "",
+            "distance": "차로 15분 · 약 5.1km (네이버)",
+            "id": "20261223-고기-1",
+            "verified": true
+          },
+          {
+            "name": "우리한우정육식당",
+            "cuisine": "한우",
+            "feature": "신선한 한우육회",
+            "price": "",
+            "distance": "차로 60분 · 약 20.9km (네이버)",
+            "id": "20261223-고기-2",
+            "verified": true
+          },
+          {
+            "name": "솔가숯불갈비",
+            "cuisine": "갈비",
+            "feature": "숯불 갈비 · 가족식",
+            "price": "",
+            "distance": "차로 15분 · 약 5.3km (네이버)",
+            "id": "20261223-고기-3",
+            "verified": true
+          },
+          {
+            "name": "모정",
+            "cuisine": "오리불고기",
+            "feature": "오리고기 · 불고기",
+            "price": "",
+            "distance": "차로 76분 · 약 26.5km (네이버)",
+            "id": "20261223-고기-4",
+            "verified": true
+          },
+          {
+            "name": "복돼지삼겹살",
+            "cuisine": "돼지고기",
+            "feature": "삼겹살 · 목살",
+            "price": "",
+            "distance": "차로 17분 · 약 5.9km (네이버)",
+            "id": "20261223-고기-5",
+            "verified": true
+          }
+        ],
+        "혼밥": [
+          {
+            "name": "신가네정읍국밥",
+            "cuisine": "국밥",
+            "feature": "한 끼 국밥 · 따뜻함",
+            "price": "",
+            "distance": "차로 24분 · 약 8.6km (네이버)",
+            "id": "20261223-혼밥-1",
+            "verified": true
+          },
+          {
+            "name": "올데이우동",
+            "cuisine": "우동",
+            "feature": "간단한 우동 · 혼밥 편함",
+            "price": "",
+            "distance": "거리 미확인",
+            "id": "20261223-혼밥-2",
+            "verified": false
+          },
+          {
+            "name": "금보야",
+            "cuisine": "짬뽕",
+            "feature": "푸짐한 짬뽕 · 혼밥 OK",
+            "price": "",
+            "distance": "차로 21분 · 약 7.4km (네이버)",
+            "id": "20261223-혼밥-3",
+            "verified": true
+          }
+        ],
+        "와인": [
+          {
+            "name": "이화담",
+            "cuisine": "생갈비전골",
+            "feature": "고급 분위기 · 와인 어울리는",
+            "price": "",
+            "distance": "차로 18분 · 약 6.4km (네이버)",
+            "id": "20261223-와인-1",
+            "verified": true
+          },
+          {
+            "name": "우리한우정육식당",
+            "cuisine": "한우",
+            "feature": "고급 한우 · 육회",
+            "price": "",
+            "distance": "차로 60분 · 약 20.9km (네이버)",
+            "id": "20261223-와인-2",
+            "verified": true
+          },
+          {
+            "name": "솔가숯불갈비",
+            "cuisine": "갈비",
+            "feature": "숯불구이 · 함께 즐기기",
+            "price": "",
+            "distance": "차로 15분 · 약 5.3km (네이버)",
+            "id": "20261223-와인-3",
+            "verified": true
+          }
+        ],
+        "임원": [
+          {
+            "name": "이화담",
+            "cuisine": "생갈비전골",
+            "feature": "세련된 분위기 · 개인실",
+            "price": "",
+            "distance": "차로 18분 · 약 6.4km (네이버)",
+            "id": "20261223-임원-1",
+            "verified": true
+          }
+        ]
+      },
+      "meals": {
+        "저녁": {
+          "restaurants": [
+            {
+              "name": "솔가숯불갈비 정읍점",
+              "cuisine": "고기/갈비",
+              "feature": "26년 장인 비법 · 최고급 간장 양념갈비 · 갈비탕도 일품",
+              "price": "보통",
+              "distance": "차로 15분 · 약 5.3km (네이버)",
+              "id": "20261223-D-1",
+              "verified": true
+            },
+            {
+              "name": "무등소갈비 정읍점",
+              "cuisine": "고기/갈비",
+              "feature": "소갈비 전문 · 질 좋은 한우 · 점심특선도 푸짐",
+              "price": "보통",
+              "distance": "차로 16분 · 약 5.6km (네이버)",
+              "id": "20261223-D-2",
+              "verified": true
+            },
+            {
+              "name": "호남한우관 정읍",
+              "cuisine": "한우/육회",
+              "feature": "푸짐한 한우육사시미 · 신선도 뛰어남 · 술안주로도 좋음",
+              "price": "보통",
+              "distance": "차로 21분 · 약 7.3km (네이버)",
+              "id": "20261223-D-3",
+              "verified": true
+            },
+            {
+              "name": "미소담",
+              "cuisine": "한식/국물",
+              "feature": "우거지갈비탕·갈비탕 전문 · 가족 식사하기 좋은 넓은 공간",
+              "price": "저렴",
+              "distance": "차로 20분 · 약 7.1km (네이버)",
+              "id": "20261223-D-4",
+              "verified": true
+            },
+            {
+              "name": "명품한우정육식당",
+              "cuisine": "한우/정육",
+              "feature": "당일 도축 한우 · 접대·회식 가능 · 1층 정육점·2층 식당",
+              "price": "비쌈",
+              "distance": "거리 미확인",
+              "id": "20261223-D-5",
+              "verified": false
+            }
+          ],
+          "extras": [
+            {
+              "name": "아리가또맘마 정읍점",
+              "cuisine": "일식/우동",
+              "feature": "미소거리 위치 · 감성 인테리어 · 냉면·라멘 맛집",
+              "price": "보통",
+              "distance": "차로 16분 · 약 5.6km (네이버)",
+              "tag": "근처유명",
+              "id": "20261223-D-x1",
+              "verified": true
+            },
+            {
+              "name": "순정축협 한우명품관 정읍",
+              "cuisine": "한우",
+              "feature": "1++ 한우 전문 · 깔끔한 공간 · 불낙전골도 추천",
+              "price": "보통",
+              "distance": "차로 15분 · 약 5.1km (네이버)",
+              "tag": "검색유명",
+              "id": "20261223-D-x2",
+              "verified": true
+            },
+            {
+              "name": "차마루",
+              "cuisine": "카페/전통찻집",
+              "feature": "쌍화차 거리 위치 · 분위기 있는 전통 한잔 · 겨울 힐링 카페",
+              "price": "저렴",
+              "distance": "차로 16분 · 약 5.7km (네이버)",
+              "tag": "신규맛집",
+              "id": "20261223-D-x3",
+              "verified": true
+            }
+          ],
+          "by_condition": {
+            "해장 필요": [
+              {
+                "name": "미소담",
+                "feature": "우거지갈비탕 · 푸짐하고 따뜻",
+                "cuisine": "",
+                "price": "",
+                "distance": "차로 20분 · 약 7.1km (네이버)",
+                "id": "20261223-D-해장-1",
+                "verified": true
+              },
+              {
+                "name": "한오백년추어탕 정읍",
+                "feature": "추어탕 전문 · 담백하고 깔끔",
+                "cuisine": "",
+                "price": "",
+                "distance": "차로 21분 · 약 7.4km (네이버)",
+                "id": "20261223-D-해장-2",
+                "verified": true
+              },
+              {
+                "name": "샘골식당",
+                "feature": "돌솥밥 · 해장에 최적의 따뜻함",
+                "cuisine": "",
+                "price": "",
+                "distance": "차로 42분 · 약 14.8km (네이버)",
+                "id": "20261223-D-해장-3",
+                "verified": true
+              },
+              {
+                "name": "화궁방마라탕 첨단본점",
+                "cuisine": "중식당",
+                "feature": "",
+                "price": "보통",
+                "distance": "거리 미확인",
+                "id": "20261223-D-해장-4",
+                "verified": false
+              },
+              {
+                "name": "올데이우동 동명점",
+                "cuisine": "일식",
+                "feature": "",
+                "price": "보통",
+                "distance": "거리 미확인",
+                "id": "20261223-D-해장-5",
+                "verified": false
+              }
+            ],
+            "매콤하게": [
+              {
+                "name": "화궁방마라탕 첨단본점",
+                "feature": "중식당 · 얼큰한 마라탕",
+                "cuisine": "",
+                "price": "",
+                "distance": "거리 미확인",
+                "id": "20261223-D-매콤-1",
+                "verified": false
+              },
+              {
+                "name": "땅스부대찌개 정읍점",
+                "feature": "부대찌개 · 얼큰한 국물 요리",
+                "cuisine": "",
+                "price": "",
+                "distance": "차로 19분 · 약 6.7km (네이버)",
+                "id": "20261223-D-매콤-2",
+                "verified": true
+              },
+              {
+                "name": "올데이우동 동명점",
+                "cuisine": "일식",
+                "feature": "",
+                "price": "보통",
+                "distance": "거리 미확인",
+                "id": "20261223-D-매콤-3",
+                "verified": false
+              }
+            ],
+            "가볍게": [
+              {
+                "name": "아리가또맘마 정읍점",
+                "feature": "냉면·라멘 · 가볍게 즐기기",
+                "cuisine": "",
+                "price": "",
+                "distance": "차로 16분 · 약 5.6km (네이버)",
+                "id": "20261223-D-가볍-1",
+                "verified": true
+              },
+              {
+                "name": "퐁치커피익스프레스 정읍점",
+                "feature": "카페·카페밥 · 간편하게",
+                "cuisine": "",
+                "price": "",
+                "distance": "차로 20분 · 약 6.9km (네이버)",
+                "id": "20261223-D-가볍-2",
+                "verified": true
+              }
+            ],
+            "든든하게": [
+              {
+                "name": "명품한우정육식당",
+                "feature": "당일 도축 한우 · 고급스럽고 푸짐",
+                "cuisine": "",
+                "price": "",
+                "distance": "거리 미확인",
+                "id": "20261223-D-든든-1",
+                "verified": false
+              },
+              {
+                "name": "솔가숯불갈비 정읍점",
+                "feature": "수제갈비 · 풍부한 반찬 구성",
+                "cuisine": "",
+                "price": "",
+                "distance": "차로 15분 · 약 5.3km (네이버)",
+                "id": "20261223-D-든든-2",
+                "verified": true
+              },
+              {
+                "name": "호남한우관 정읍",
+                "feature": "한우 모듬 · 든든한 한 끼",
+                "cuisine": "",
+                "price": "",
+                "distance": "차로 21분 · 약 7.3km (네이버)",
+                "id": "20261223-D-든든-3",
+                "verified": true
+              }
+            ],
+            "일식": [
+              {
+                "name": "아리가또맘마 정읍점",
+                "feature": "우동·라멘·돈까스 · 미소거리 명소",
+                "cuisine": "",
+                "price": "",
+                "distance": "차로 16분 · 약 5.6km (네이버)",
+                "id": "20261223-D-일식-1",
+                "verified": true
+              },
+              {
+                "name": "남바원돈카츠 정읍점",
+                "feature": "돈카츠 · 경양식 감성",
+                "cuisine": "",
+                "price": "",
+                "distance": "거리 미확인",
+                "id": "20261223-D-일식-2",
+                "verified": false
+              }
+            ],
+            "한식": [],
+            "고기": [],
+            "혼밥": [
+              {
+                "name": "퐁치커피익스프레스 정읍점",
+                "feature": "카페 혼밥 · 편안한 분위기",
+                "cuisine": "",
+                "price": "",
+                "distance": "차로 20분 · 약 6.9km (네이버)",
+                "id": "20261223-D-혼밥-1",
+                "verified": true
+              }
+            ],
+            "와인": [],
+            "임원": [
+              {
+                "name": "순정축협 한우명품관 정읍",
+                "feature": "1++ 한우 · 깔끔하고 조용함",
+                "cuisine": "",
+                "price": "",
+                "distance": "차로 15분 · 약 5.1km (네이버)",
+                "id": "20261223-D-임원-1",
+                "verified": true
+              }
+            ]
+          }
+        },
+        "술집": {
+          "restaurants": [
+            {
+              "name": "돈가스톡 본점",
+              "cuisine": "돈까스·주류",
+              "feature": "고소한 등심·안심 돈가스, 술안주로 완벽",
+              "price": "보통",
+              "distance": "차로 14분 · 약 5.0km (네이버)",
+              "id": "20261223-B-1",
+              "verified": true
+            },
+            {
+              "name": "순정축협 한우명품관",
+              "cuisine": "소고기구이",
+              "feature": "신선한 한우, 명품급 프리미엄 고기 맛",
+              "price": "비쌈",
+              "distance": "차로 15분 · 약 5.1km (네이버)",
+              "id": "20261223-B-2",
+              "verified": true
+            },
+            {
+              "name": "이자카야심술포차",
+              "cuisine": "이자카야·포차",
+              "feature": "화로 꼬치구이, 사케·소주와 어울리는 가볍지만 풍미 있는 안주",
+              "price": "보통",
+              "distance": "차로 16분 · 약 5.7km (네이버)",
+              "id": "20261223-B-3",
+              "verified": true
+            },
+            {
+              "name": "은가네 포차",
+              "cuisine": "포차·안주",
+              "feature": "포장마차 감성, 계란말이·각종 튀김 푸짐한 안주",
+              "price": "저렴",
+              "distance": "차로 16분 · 약 5.6km (네이버)",
+              "id": "20261223-B-4",
+              "verified": true
+            },
+            {
+              "name": "마실이야기",
+              "cuisine": "룸포차·안주",
+              "feature": "철판닭갈비·알탕 명품 안주, 프라이빗한 룸 분위기",
+              "price": "보통",
+              "distance": "차로 23분 · 약 8.1km (네이버)",
+              "id": "20261223-B-5",
+              "verified": true
+            }
+          ],
+          "extras": [
+            {
+              "name": "센베로 정읍상동점",
+              "cuisine": "술집·일본느낌",
+              "feature": "혼술 편한 일본식 감성, 가볍게 한 잔",
+              "price": "보통",
+              "distance": "차로 16분 · 약 5.6km (네이버)",
+              "tag": "근처유명",
+              "id": "20261223-B-x1",
+              "verified": true
+            },
+            {
+              "name": "토리키치 정읍수성점",
+              "cuisine": "이자카야·닭요리",
+              "feature": "야키토리·가라아게 일식 꼬치, 술과의 환상의 궁합",
+              "price": "보통",
+              "distance": "차로 23분 · 약 8.1km (네이버)",
+              "tag": "신규맛집",
+              "id": "20261223-B-x3",
+              "verified": true
+            }
+          ]
+        }
+      }
+    },
+    {
       "date": "2026-12-22",
       "comment": "청명한 겨울 하늘에 소박한 따뜻함이 필요한 날, JB금융의 안정적인 발걸음을 응원하며 든든한 한끼 추천합니다.",
       "message": "오늘은 영하까지 내려가는 쌀쌀한 날씨인 만큼, 따뜻한 국밥이나 칼국수로 몸과 마음을 녹이시기를 추천드립니다. 용길이네국밥집 정읍상동점이나 아양촌해물칼국수 등에서 정성스러운 한 끼를 즐기시면 좋겠습니다. 오늘 한국산업은행의 생성형 AI 업무혁신 과제 선정 소식처럼, 임직원 여러분도 따뜻한 점심시간으로 에너지를 충전하시기 바랍니다.",
